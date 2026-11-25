@@ -13,14 +13,14 @@ The rest never leaves the phone. Zellia asks for no account and no permission be
 
 ## Who publishes Zellia
 
-Zellia: Triple Tile Match is published on Google Play by Carthage Studio (Mehdi Snoussi), in Tunisia. For any question about this page, the address is [apps.contact.supports@gmail.com](mailto:apps.contact.supports@gmail.com). "We" means the publisher.
+Zellia: Zellige Tile Match is published on Google Play by Carthage Studio (Mehdi Snoussi), in Tunisia. For any question about this page, the address is [apps.contact.supports@gmail.com](mailto:apps.contact.supports@gmail.com). "We" means the publisher.
 
 ## What stays on your phone
 
 Your game is saved on the phone, in storage that belongs to Zellia alone:
 
 - your campaign level, your coins and your tesserae;
-- how much of the palace you have restored;
+- how much of the palace you have restored, and the glazes on your pattern sheet;
 - your Daily Board streak and its streak freezes, your Courtyard boards, and your progress and reward in an event such as Lantern Night;
 - your settings: sound, haptics, reduce motion, language, the daily reminder.
 
@@ -28,13 +28,13 @@ We receive none of this. Android may include it in the backup of your Google acc
 
 ## Ads
 
-Zellia has no banner. A full-screen ad can appear between two boards, never while you are playing one. Videos only play when you ask for one: to revive a full tray, to double a level's coins, or for an extra shuffle.
+Zellia has no banner. A full-screen ad can appear between two boards, never while you are playing one. Videos only play when you ask for one: to revive a full tray, to double a level's coins, or to pay for a booster (a shuffle, a hint, an undo or the hammer) in place of coins.
 
 The ads come from Google AdMob. Its software, built into the game, collects data for Google: your phone's advertising ID and app set ID, its IP address (from which Google can tell roughly where the phone is), the ads shown and tapped, when the game is opened, and diagnostics about the ad software. We do not receive any of it. Google describes [how it uses this data](https://policies.google.com/technologies/partner-sites).
 
 - In the European Economic Area, the UK and Switzerland, and in US states that require it, the game asks for your choice before personalised ads. "Ad privacy options" in Settings brings the question back.
 - Android's settings, under Google and then Ads, let you reset or delete the advertising ID.
-- After you buy Remove Ads, no ad is shown again, and the revive, the doubled coins and the extra shuffle are given without a video.
+- After you buy Remove Ads, no ad is shown again, and the revive, the doubled coins and the boosters are given without a video.
 
 ## The purchase
 

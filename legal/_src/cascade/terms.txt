@@ -10,7 +10,7 @@ summary: In short
 
 ## Agreeing to these terms
 
-Cascade: Drop & Merge Puzzle is published by Carthage Studio (Mehdi Snoussi), in Tunisia. When you install or play it, you agree to these terms with us. If you disagree with them, the way out is to uninstall the game. Downloads and payments also fall under Google Play's terms.
+Ball Merge Drop: Cascade is published by Carthage Studio (Mehdi Snoussi), in Tunisia. When you install or play it, you agree to these terms with us. If you disagree with them, the way out is to uninstall the game. Downloads and payments also fall under Google Play's terms.
 
 ## What you may do with Cascade
 
@@ -32,7 +32,7 @@ Ads from Google AdMob pay for the free game. If you play it, you will see them. 
 
 ## The purchase, coins and refunds
 
-Cascade sells one thing through Google Play, at a price shown before you confirm: "Remove ads", which ends every ad in the game, the optional videos included. You pay once. It is not a subscription.
+Cascade sells one thing through Google Play, at a price shown before you confirm: "Remove ads", which ends every ad in the game, the optional videos included. Since version 1.3.5, what a video gave is then yours without one: one Continue in a run, the doubled coins, the run's bomb and the daily reward's double. You pay once. It is not a subscription.
 
 Coins come only from playing. They have no value outside the game and cannot be bought, sold or cashed in.
 

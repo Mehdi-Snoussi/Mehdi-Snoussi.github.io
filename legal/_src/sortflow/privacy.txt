@@ -14,13 +14,14 @@ That is the whole list. SortFlow has no account, carries no analytics of ours, a
 
 ## Who publishes SortFlow
 
-SortFlow: Water Sort Puzzle is a game for Android. It is published by Carthage Studio (Mehdi Snoussi), in Tunisia, the name on its Google Play page. To reach us about anything on this page, write to [apps.contact.supports@gmail.com](mailto:apps.contact.supports@gmail.com). "We" below means the publisher.
+Liquid Sort Puzzle: SortFlow is a game for Android. It is published by Carthage Studio (Mehdi Snoussi), in Tunisia, the name on its Google Play page. To reach us about anything on this page, write to [apps.contact.supports@gmail.com](mailto:apps.contact.supports@gmail.com). "We" below means the publisher.
 
 ## What stays on your phone
 
 The game writes these to its own storage, which other apps cannot open:
 
 - the levels you cleared, their stars, your coins and power-ups;
+- the pigments you have corked so far, which fill the colour wheel;
 - the tube skins and backgrounds you bought with coins, and the ones you wear;
 - your daily challenge streak, today's free hints and wheel spins, and how far you are in an event such as Witch's Brew;
 - your settings: theme, sound, vibration, colour-blind marks, language, reminders;
@@ -30,13 +31,13 @@ None of it is sent to us. If backup is on for your Google account, Android may c
 
 ## Ads
 
-SortFlow is free because it shows ads from Google AdMob. A banner sits under the board. A full-screen ad can follow a finished level: never before level 6, never after a board you failed, and at least three minutes after the last one. Videos are always your choice. You can watch one for a hint, an undo, an extra tube, to skip a level, to double a win's coins, for another spin of the wheel, to repair a missed day of your streak, for a power-up in the shop, or to hide ads for an hour.
+SortFlow is free because it shows ads from Google AdMob. A banner sits under the board. Since version 1.3.5 no full-screen ad comes between levels. Videos are always your choice. You can watch one for a hint, an undo, an extra tube, to skip a level, to double a win's coins, for another spin of the wheel, to repair a missed day of your streak, for a power-up in the shop, or to hide ads for an hour.
 
 To show and measure ads, Google's ad software gathers data on its own account. We never receive it. It covers the phone's advertising ID and app set ID, its IP address (enough for Google to place you roughly on a map), the ads you see and tap, when the game starts, and how the ad software itself runs. Google explains [what it does with this](https://policies.google.com/technologies/partner-sites).
 
 - In the European Economic Area, the UK and Switzerland, the game asks what you agree to before it shows personalised ads. "Ad privacy options" in Settings opens that choice again.
 - In Android's settings, under Google, then Ads, you can reset or delete the advertising ID on any phone.
-- Remove Ads and the Premium Bundle take away the banner and the full-screen ads for good. What a video used to pay for is then given without one.
+- Remove Ads and the Premium Bundle take away the banner for good. What a video used to pay for is then given without one.
 
 ## Purchases
 

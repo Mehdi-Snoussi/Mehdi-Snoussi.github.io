@@ -17,10 +17,10 @@ Blue Hour: Car Screen Launcher is a home screen for car head units and for phone
 
 ## What stays on your device
 
-- **Settings**: your car's body, paint, parts and plate, the scene, the weather and unit choices, the dock, the language.
+- **Settings**: your car's body, paint, parts and plate, the scene and its lettering, the weather and unit choices, the dock (its apps, their order, names under the icons or not), the apps you hid from All apps, the language.
 - **The car book**: each drive (when, how far, how fast, and a short sketch of the way), and the odometer, fill-ups, services and costs you type in.
 - **The list of your apps**: their names and icons, read from Android to fill the dock and the drawer, and used on the device only.
-- **Counters**: the days you have used Blue Hour, for the week of Full and the rating request; how often the screen came back after going dark, for Wake guard; on head units that announce the ignition, how many times the key was turned and when last.
+- **Counters**: the days you have used Blue Hour, for the week of Full and the rating request; how often the screen came back after going dark, for Wake guard; on head units that announce the ignition, how many times the key was turned and when last; how often Blue Hour was started as the home screen or opened by its icon, and when last, to notice a unit that keeps a home screen of its own.
 - **The last forecast**, so the weather still shows without a signal.
 - **An error log**: the app's last few error messages.
 
@@ -66,17 +66,19 @@ The text that goes with a shared picture ends with a link to Blue Hour on Google
 
 ## The purchase and the week of Full
 
-Blue Hour Full is bought once, through Google Play. Google handles the payment and tells the app whether you own Full. We never see how you paid. The app keeps a yes-or-no note on the device and checks it with Google Play.
+Blue Hour Full is bought once, through Google Play. Google handles the payment and tells the app whether you own Full. We never see how you paid. The app keeps a yes-or-no note on the device and checks it with Google Play. Full belongs to your Google account, so a payment made on your phone opens it on your head unit as well.
 
 Your first seven days of use include everything in Full. Those days are counted on the device, and nothing is sent to count them.
 
+**Where Google Play cannot take a payment.** In Russia and Iran, Blue Hour Full is a gift. To know whether it applies, the app asks Google Play at each start which country your Google account belongs to. It reads nothing else for this, neither your language, your time zone, your position nor your network. The answer is kept on the device and is not sent to us.
+
 ## Problem reports and the error log
 
-The error log never leaves the device by itself. "Report a problem" in Settings prepares an email to us in your own mail app. It contains Blue Hour's version, the device's maker and model, its Android version, memory and processor count, whether Blue Hour is the home screen, has notification access and is free of battery limits, your effects and language settings, your country as the time zone gives it, and the last eight errors. You read it before it goes, and it goes only if you send it. On a device with no mail app, the same text is copied so you can paste it where you like.
+The error log never leaves the device by itself. "Report a problem" in Settings prepares an email to us in your own mail app. It contains Blue Hour's version, the device's maker and model, its Android version, memory and processor count, whether Blue Hour is the home screen, has notification access and is free of battery limits, how many times the screen came back after going dark, what the unit names as its own home screen, how often and when Blue Hour was started as the home screen or opened by its icon, your effects and language settings, your country as the time zone gives it, and the last eight errors. You read it before it goes, and it goes only if you send it. On a device with no mail app, the same text is copied so you can paste it where you like.
 
 ## Other apps and links
 
-When you open an app from the dock or the drawer, that app's own privacy policy applies from there. Wake guard may offer a link to a firmware tool's website for some head units; it opens in your browser, on a site that is not ours. Google Play shows its own rating card and update prompt inside the app from time to time.
+When you open an app from the dock or the drawer, that app's own privacy policy applies from there. Wake guard may offer a link to a firmware tool's website for some head units; it opens in your browser, on a site that is not ours. Google Play shows its own rating card and update prompt inside the app from time to time. On a car screen, "Rate Blue Hour" and "Buy on your phone" show a sign for your phone's camera. The sign holds Blue Hour's address on Google Play and nothing about you.
 
 ## What we can see
 
@@ -99,7 +101,7 @@ Ask us what we hold about you, or ask us to delete it, and we answer within 30 d
 The GDPR in the EU and the UK, and laws in California and elsewhere, give you rights to see, correct, delete and move your data, to object to its use and to withdraw a consent. You withdraw a permission in Android's settings, at any time. For the GDPR, the grounds are:
 
 - your consent, for location (its rounded use for the weather included) and for notification access;
-- a contract with you, for the purchase;
+- a contract with you, for the purchase and for the gift of Full;
 - our legitimate interest in fixing faults, for a report you send.
 
 We do not sell personal data. You can complain to the data protection authority where you live.

@@ -13,13 +13,13 @@ Your relics, your restorers and your coins stay on the phone. The game has no ac
 
 ## Who publishes Relic Revival
 
-Relic Revival: Cleaning ASMR is a game for Android, published by Carthage Studio (Mehdi Snoussi), in Tunisia, as its Google Play page shows. Write to [apps.contact.supports@gmail.com](mailto:apps.contact.supports@gmail.com) about anything on this page. "We" stands for the publisher.
+Restore ASMR: Relic Revival is a game for Android, published by Carthage Studio (Mehdi Snoussi), in Tunisia, as its Google Play page shows. Write to [apps.contact.supports@gmail.com](mailto:apps.contact.supports@gmail.com) about anything on this page. "We" stands for the publisher.
 
 ## What stays on your phone
 
 The game keeps its records on the phone, where only it can read them:
 
-- your coins and the relics you have revealed;
+- your coins, the relics you have revealed, and which senders' notes have already come with one;
 - your museum sets, the restorers you hired and their levels;
 - the time you last played, so your restorers' work while you were away can be counted;
 - your daily reward streak, and your place in the Cursed Collection or another event;

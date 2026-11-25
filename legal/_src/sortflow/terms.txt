@@ -10,7 +10,7 @@ summary: In short
 
 ## Agreeing to these terms
 
-These terms are between you and Carthage Studio (Mehdi Snoussi), in Tunisia, which publishes SortFlow: Water Sort Puzzle. By installing or playing the game you accept them. If you would rather not, uninstall it. Google Play's own terms cover the download and anything you buy through it.
+These terms are between you and Carthage Studio (Mehdi Snoussi), in Tunisia, which publishes Liquid Sort Puzzle: SortFlow. By installing or playing the game you accept them. If you would rather not, uninstall it. Google Play's own terms cover the download and anything you buy through it.
 
 ## What you may do with SortFlow
 
@@ -30,14 +30,14 @@ SortFlow has no sign-up. Your levels, coins and settings are stored on your phon
 
 ## Ads
 
-The free game is paid for by ads from Google AdMob, and playing it means seeing a banner under the board and a full-screen ad after some levels. Videos are optional and are only shown when you ask for what they give.
+The free game is paid for by ads from Google AdMob, and playing it means seeing a banner under the board. No full-screen ad comes between levels. Videos are optional and are only shown when you ask for what they give.
 
 ## Purchases, coins and refunds
 
 Google Play sells two things in SortFlow and shows the price before you confirm:
 
 | What | What you get | How often |
-| Remove Ads | No banner and no full-screen ads, for good | Once |
+| Remove Ads | No banner, for good, and what a video used to pay for is given without one | Once |
 | Premium Bundle | The same, plus 500 coins | Once |
 
 Neither is a subscription. The coins of a bundle are granted when you buy it and are not granted again when you restore it on another phone.

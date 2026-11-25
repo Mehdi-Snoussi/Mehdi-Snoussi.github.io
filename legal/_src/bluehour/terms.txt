@@ -50,9 +50,12 @@ Blue Hour is free to use and shows no ads. It sells one thing through Google Pla
 | The car | The sedan, six paints, every country's plate | Every body, paint, tail light and garage part, and a plate of your own |
 | Car book | One car, the last seven days of drives | Several cars, every drive |
 | Postcards | The latest drive | Every drive |
+| Lettering | Original and Easy to read | Rounded as well |
 | Sharing | With the Blue Hour mark | Without it |
 
-Full is one payment. It is not a subscription and never renews. Blue Hour sells no random items.
+Full is one payment. It is not a subscription and never renews. Blue Hour sells no random items. Full belongs to the Google account that paid for it: bought on your phone, it opens on a head unit signed in to the same account.
+
+**Where Google Play cannot take a payment.** Google Play takes no payment from accounts in Russia and Iran, so there Blue Hour Full is given at no charge. The gift follows the country Google Play names for your account and is checked at each start. If that country changes to one where Play can sell, the gift ends and Full can be bought as anywhere else; nothing you made is deleted. The list of countries follows what Google Play can do, so it may change.
 
 Your first seven days of use include everything in Full, at no charge and with nothing to cancel. Only days on which you use the app count. After the seventh, Blue Hour asks once whether you want to keep Full, and then carries on as the free version if you do not. Nothing you made is deleted: a look or a drive that belongs to Full waits until you have it.
 
@@ -64,7 +67,7 @@ Blue Hour opens the apps you have installed and, when you ask, sends play, pause
 
 ## Head units
 
-Aftermarket head units vary a great deal, and some firmware closes apps when the car is switched off. Wake guard reads what Android reports and gives setup advice for the platforms it recognises. That advice is given as it is. A tool it points to, such as a firmware utility, comes from its own author and is used at your own risk. We cannot guarantee that Blue Hour starts, stays open or behaves the same on every unit.
+Aftermarket head units vary a great deal, and some firmware closes apps when the car is switched off. Wake guard reads what Android reports and gives setup advice for the platforms it recognises. Some units keep a home screen setting of their own, and Blue Hour can only show you the steps to change it. That advice is given as it is. A tool it points to, such as a firmware utility, comes from its own author and is used at your own risk. We cannot guarantee that Blue Hour starts, stays open or behaves the same on every unit.
 
 ## Fair use
 
