@@ -1,0 +1,132 @@
+title: Privacy policy
+description: Front Room has no ads and no account. Your set-up, your pictures and what waits in the letterbox stay on the tablet; the purchase goes through Google Play.
+summary: What leaves your tablet
+---
+| What | Where it goes | When | How to stop it |
+| The purchase of the whole house | Google Play | When you buy it, or tap "I already paid" | Nothing is sent until you do |
+| Words you typed in the search field | The search or browser app your tablet opens | Only when you press Enter on words no app answers to | Pick an app from the list, or clear the field |
+| A copy of your set-up | The folder you choose in Android's file dialog | Only when you tap "Save a copy" | Don't save one |
+| A backup of your set-up and of the pictures you chose | Your own Google account | While Android's backup is on | Turn the backup off in Android's settings |
+| A letter to the maker | Our support mailbox | Only if you send it | Leave the draft unsent |
+
+Front Room shows no ads. It has no account, no advertising ID, no analytics and no crash reporting, and we run no server of our own. It never asks for your position.
+
+## Who publishes Front Room
+
+Tablet Launcher: Front Room is a home screen for Android tablets. It is published by Carthage Studio (Mehdi Snoussi), in Tunisia, the name on its Google Play page. For anything about this page, write to [apps.contact.supports@gmail.com](mailto:apps.contact.supports@gmail.com). "We" means the publisher, and "tablet" means the device Front Room runs on.
+
+## What stays on your tablet
+
+- **Your set-up**: the door's colour, your rooms and their order, which app sits in which room, the apps you hid, the lock, the language, the hand you hold it with, the town you typed, the choices for the stand and the night, the letterbox and the quiet game.
+- **The list of your apps**: their names and icons, read from Android to fill the wheels and All apps. An app's own shortcuts, where Android keeps some (a conversation, for instance), are read the same way to show in "Carry on".
+- **What you opened last**: for each room, the apps you opened from Front Room and when, so "Carry on" can offer them again.
+- **Counters**: the days you have used Front Room, for the open week and for the rating request; how many times the tablet was picked up from its rest, how many timers you set and which room you opened most, for the one sheet that comes a week in.
+- **The pictures you chose** for the resting face: copies, made smaller, in Front Room's own folder.
+- **Your widget**: which widget of which app you gave room to.
+- **For a child's turn**: the names you typed, the apps you chose for each, and the turn in progress, so a restart comes back to it. Of the grown-ups' PIN only a scrambled mark is kept. The PIN itself is not written anywhere.
+
+None of this is sent to us. [[Saved copies and backups]] says what can hold a copy.
+
+## The town and the sunset
+
+Front Room never asks for your position. If you want the sunset on the stand, you type the name of a town. It is looked up in a list of towns that ships inside the app, and the hour of the sunset is worked out on the tablet from that town's place on the map. The town's name is not sent anywhere.
+
+This version shows no weather and asks no weather service for anything.
+
+## The room's light
+
+The night face comes by the hour. If you choose "When the room is dark" instead, Front Room reads the tablet's light sensor while its door or its screen saver is on the glass, to know whether the room is lit. Android asks no permission for that sensor. The reading is one number, held in memory and replaced by the next. It is not stored and not sent. Turn the choice off and the sensor is left alone.
+
+## Your calendar
+
+If you allow it, Front Room reads the next entry in the tablet's calendar: its title, its start and whether it lasts all day. It reads them on the tablet whenever the stand or the screen saver shows "Next". It does not store them, change them or send them. Say no, or take the permission back in Android's settings, and there is no "Next" line.
+
+## Notifications: what is playing, and the letterbox
+
+Two parts of Front Room need what Android calls notification access. You grant it yourself in the system settings, and you can take it back there.
+
+**What is playing.** Front Room reads the media session of the app that is playing: the title, the artist and the app's name. It sends play and pause to that app when you tap them.
+
+**The letterbox, and the quiet while a game is open.** Front Room keeps the tablet silent with one Do Not Disturb rule of its own, which Android lists in its settings under the name Front Room. While that rule is on, Front Room notes which notifications arrive. When you open the letterbox it shows them: the app, the heading and the first line. The closed door and the screen saver show only how many are waiting. A notification that arrived while the rule was off is not read at all.
+
+The people you starred in your contacts come straight through. That is Android's own Do Not Disturb doing its work: Front Room does not read your contacts and holds no permission to.
+
+All of this is held in memory while Front Room runs. It is not written to the tablet's storage and it is not sent anywhere. Nothing is deleted either: every notification stays in Android's own shade, where you find it as always.
+
+## Your pictures
+
+You choose pictures in Android's own photo picker, and Front Room is handed only the ones you chose. It asks for no access to your gallery. It keeps a smaller copy of each in its own folder and shows them on the resting face. "Change" replaces the old copies with the new ones; "Add" keeps them and adds to them, up to twenty.
+
+## Timers
+
+A timer you start is handed to the tablet's own Clock app, which counts it and rings it. Front Room passes on its length and a short label, such as "10 minutes", and nothing else.
+
+## Your own widget
+
+The widget you give room to belongs to another app. That app draws it and fills it, and its own privacy policy applies to what it shows. Front Room keeps only which widget it is.
+
+## Handing it to a child
+
+A grown-up types a child's name, picks a few apps and a length of time. The name, the apps and the minutes stay on the tablet. Front Room collects nothing from the child and nothing about what the child does in those apps.
+
+This feature is not parental control and not a lock. For that, Android has profiles and Google has Family Link.
+
+## The purchase and the open week
+
+The whole house is bought once, through Google Play. Google handles the payment and tells the app whether your account owns it. We never see how you paid. The app keeps a yes-or-no note on the tablet and checks it with Google Play. The purchase belongs to your Google account, so it opens the whole house on every tablet signed in to that account.
+
+Your first seven days of use have every room open. Those days are counted on the tablet, and nothing is sent to count them.
+
+**Where Google Play cannot take a payment.** In Russia and Iran the whole house is a gift. To know whether it applies, the app asks Google Play at each start which country your Google account belongs to. It reads nothing else for this: not your language, not your time zone, not your network. The answer is kept on the tablet and is not sent to us.
+
+## Saved copies and backups
+
+"Save a copy" writes your set-up to a file, in the folder you choose in Android's file dialog. The file holds what [[What stays on your tablet]] lists under "Your set-up", and the names and apps you entered for a child's turn. It does not hold your pictures or the PIN. Where that file goes afterwards is up to you.
+
+If Android's backup is on for a Google account on the tablet, Android can store a copy of Front Room's data in that account: the set-up, the counters and the pictures you chose. That copy is Google's to keep under your account's terms. We cannot see it.
+
+## Writing to the maker
+
+"Write to the maker" opens a draft in your own mail app, addressed to us. It starts with one line: Front Room's version, the tablet's maker and model, and its Android version. You read it before it goes, and it goes only if you send it.
+
+## Other apps and links
+
+When you open an app from a wheel, from All apps or from "Carry on", that app's own privacy policy applies from there. Pressing Enter on words that no app answers to hands those words to the search or browser app your tablet uses, and that app's policy applies to them. Google Play shows its own rating card and update prompt inside Front Room from time to time.
+
+## What we can see
+
+Google Play gives us totals for Front Room: installs, uninstalls, ratings, sales, and crash rates from tablets that share diagnostics with Google. They identify no one. We cannot see your apps, your rooms, your pictures or your notifications.
+
+## Children
+
+Front Room is made for the adults who own and set up a tablet. It is not directed at children under 13, and we do not knowingly collect personal data from them. The names a parent types for a child's turn never leave the tablet, except inside a copy or a backup the parent makes.
+
+## Keeping and deleting
+
+Everything stays on the tablet until you uninstall Front Room or clear its data in Android's settings. Either one erases all of it, the pictures and the PIN's mark included. A saved copy lives where you put it. A backup lives in your Google account until you turn backup off or delete it there.
+
+We hold nothing about you, apart from emails you sent us. They stay in the support mailbox until the matter is closed or you ask us to delete them.
+
+## Your rights
+
+Ask us what we hold about you, or ask us to delete it, and we answer within 30 days. With no account and no server, there is nothing for us to look up beyond your emails.
+
+The GDPR in the EU and the UK, and laws in California and elsewhere, give you rights to see, correct, delete and move your data, to object to its use and to withdraw a consent. You withdraw a permission in Android's settings, whenever you like. For the GDPR, the grounds are:
+
+- your consent, for the calendar and for notification access;
+- a contract with you, for the purchase and for the gift of the whole house;
+- our legitimate interest in answering you, for a letter you send.
+
+We do not sell personal data. You can complain to the data protection authority where you live.
+
+## Security
+
+The purchase travels over HTTPS, and Google Play verifies it. Everything else stays in the app's private storage on the tablet. A tablet at home is often shared and left unlocked: anyone who can use it can see the home screen, the letterbox and the pictures you chose.
+
+## Changes to this policy
+
+When a new version of Front Room handles data differently, we change this page and the date at its top. A change that matters is also named in the app's notes on Google Play.
+
+## Contact
+
+Carthage Studio (Mehdi Snoussi), Tunisia. [apps.contact.supports@gmail.com](mailto:apps.contact.supports@gmail.com)

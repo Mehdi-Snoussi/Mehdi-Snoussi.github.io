@@ -1,0 +1,41 @@
+/* Front Room: lib/core/theme/doors.dart (the yellow door, its iron ink, the white wall of the room) and
+   lib/core/widgets/plates.dart (the plate: an ink outline with barely rounded corners; the row of nail heads
+   between two parts of a list). The head is the door closed, its nails round it, as the tablet rests.
+   The app's rule holds here: one ink, nothing grey, nothing underlined. On the tablet a nail is what you
+   press, so a link in the text carries a nail before it, and fills with ink under the pointer the way a
+   chosen plate does. Section numbers are nails too: the white numeral on iron of an app's letter. */
+:root{--bg:#FFFFFF;--ink:#17140C;--muted:#17140C;--link:#17140C;--door:#FFC42E;--rule:#17140C;--focus:#17140C;
+  --body:"Atkinson","Segoe UI",system-ui,sans-serif;--title:"Anybody","Arial Black","Segoe UI",sans-serif;
+  --size:1.09rem;--lead:1.6;
+  --nail:radial-gradient(circle,var(--ink) 0 2.4px,transparent 2.9px);
+  --nails:radial-gradient(circle,var(--ink) 0 1.7px,transparent 2.2px) 0 0/14px 5px repeat-x}
+a{text-decoration:none;font-weight:700;border-radius:2px}
+a:hover{background:var(--ink);color:var(--bg);box-shadow:0 0 0 2px var(--ink)}
+article a::before,.summary a::before{content:"";display:inline-block;width:.42em;height:.42em;margin-right:.28em;
+  border-radius:50%;background:currentColor;vertical-align:.12em}
+.top [aria-current]{background:var(--ink);color:var(--bg);padding:.12rem .5rem;border-radius:4px}
+.door{position:relative;margin-top:.3rem;background:var(--door);border-radius:4px;padding:2.7rem 2.3rem 2.4rem}
+.door::before{content:"";position:absolute;inset:.85rem;pointer-events:none;background:
+  var(--nail) left top/20px 6px round no-repeat,var(--nail) left bottom/20px 6px round no-repeat,
+  var(--nail) left top/6px 20px no-repeat round,var(--nail) right top/6px 20px no-repeat round}
+.app{margin:0;display:flex;align-items:center;gap:.7rem;font-weight:700;line-height:1.25}
+.app img{border-radius:10px;flex:none;outline:2px solid var(--ink)}
+h1,h2,thead th,.contents li::marker{font-weight:800}
+h1{margin-top:1.3rem;font-size:clamp(2.3rem,10vw,3.9rem);line-height:.96;letter-spacing:-.035em;font-variation-settings:"wdth" 132}
+.dates{margin:1.1rem 0 0}
+h2{font-size:1.4rem;letter-spacing:-.01em}
+article h2{display:flex;align-items:center;gap:.7rem}
+.n{flex:none;display:inline-grid;place-items:center;width:2.15rem;height:2.15rem;border-radius:50%;background:var(--ink);
+  color:#fff;font:800 .95rem/1 var(--title)}
+h3{font-family:var(--body);font-weight:700}
+article section{margin-top:2.4rem;padding-top:1.9rem;background:var(--nails)}
+.summary{margin-top:2rem;border:2px solid var(--ink);border-radius:4px;padding:1.2rem 1.15rem 1.25rem}
+thead th{font:800 .86rem/1.3 var(--title);letter-spacing:.01em}
+td::before{font-weight:700}
+.contents ol{padding-left:1.7rem}
+.contents a{font-weight:400}
+.contents li::marker{font-family:var(--title);font-size:.86em}
+.note{padding-left:.95rem;border-left:5px solid var(--door)}
+.foot{border-top:0;background:var(--nails)}
+@media (max-width:42rem){.door{padding:2.3rem 1.6rem 2rem}.door::before{inset:.6rem}.summary{padding-inline:1rem}}
+@media print{.door::before,article a::before,.summary a::before{display:none}article section,.foot{padding-top:0}}

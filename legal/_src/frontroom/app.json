@@ -1,0 +1,15 @@
+{
+  "name": "Front Room",
+  "store_title": "Tablet Launcher: Front Room",
+  "package": "com.carthage.frontroom",
+  "effective": "27 November 2026",
+  "theme_color": "#FFC42E",
+  "scheme": "light",
+  "pages": ["privacy", "terms"],
+  "md_copy": "frontroom/store/PRIVACY_POLICY.md",
+  "colophon": "Set in Anybody and Atkinson Hyperlegible Next, the two faces on the tablet. The yellow is the door's, and the dots are its nails. As in the app there is one ink: nothing on this page is grey, and nothing is underlined.",
+  "fonts": [
+    ["Anybody", "800", "normal", "frontroom/assets/fonts/Anybody.ttf", null, {"wdth": [100, 132], "wght": 800}],
+    ["Atkinson", "400 700", "normal", "frontroom/assets/fonts/Atkinson.ttf", null, {"wght": [400, 700]}]
+  ]
+}

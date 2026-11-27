@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of service for Front Room</title>
+<meta name="description" content="The terms for Front Room: what a home screen can and cannot promise, why handing it to a child is not a lock, and what the one payment for the whole house gives you.">
+<meta name="theme-color" content="#FFC42E">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="../../assets/apps/frontroom.webp">
+<style>
+@font-face{font-family:"Anybody";src:url(../fonts/Anybody.woff2) format("woff2");font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:"Atkinson";src:url(../fonts/Atkinson.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+/* What every legal page shares: how it reads. How it looks is each app's theme.css. */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:1.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--size,1.0625rem)/var(--lead,1.62) var(--body);overflow-wrap:break-word}
+img{max-width:100%;display:block}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--focus,var(--link));outline-offset:3px}
+.skip{position:absolute;left:-999rem}
+.skip:focus{left:1rem;top:1rem;z-index:9;background:var(--bg);color:var(--ink);padding:.5rem .8rem}
+.top,.head,main,.foot{max-width:var(--measure,43rem);margin-inline:auto;padding-inline:1.125rem}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem 1.25rem;flex-wrap:wrap;padding-block:1rem .9rem;font-size:.95rem}
+.top .pages{display:flex;gap:1.15rem;flex-wrap:wrap}
+.top [aria-current]{color:var(--ink);font-weight:700;text-decoration:none}
+h1,h2,h3{font-family:var(--title);line-height:1.18;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,2.8rem)}
+h2{font-size:1.42rem}
+h3{font-size:1.1rem;margin-top:1.6rem}
+p,ul,table{margin:.85rem 0 0}
+ul{padding-left:1.15rem}
+li+li{margin-top:.42rem}
+strong{font-weight:700}
+article section{margin-top:2.7rem}
+.summary{margin-top:2.2rem}
+.contents{margin-top:2.4rem}
+.contents ol{margin:.7rem 0 0;padding-left:1.5rem;columns:2 15rem;column-gap:2.5rem}
+.contents li{break-inside:avoid}
+.contents li+li{margin-top:.28rem}
+.note{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.96rem;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:.62rem .9rem .62rem 0;border-top:1px solid var(--rule);font-weight:400}
+th:last-child,td:last-child{padding-right:0}
+thead th{border-top:0;font-weight:700;padding-top:0}
+tbody th{font-weight:700}
+@media (max-width:42rem){
+  table,tbody,tr,th,td{display:block}
+  thead{position:absolute;left:-999rem}
+  tr{border-top:1px solid var(--rule);padding:.75rem 0 .8rem}
+  .summary h2+table tbody tr:first-child{border-top:0}
+  th,td{border:0;padding:0}
+  tbody th{font-size:1.02rem}
+  td{margin-top:.3rem}
+  td::before{content:attr(data-th) ": ";font-weight:700}
+}
+.foot{margin-top:3.6rem;padding-block:1.4rem 3.2rem;border-top:1px solid var(--rule);font-size:.95rem}
+.foot p{margin:0 0 .55rem}
+.foot .links{display:flex;flex-wrap:wrap;gap:.3rem 1.25rem}
+.foot .colophon{color:var(--muted);margin-top:1rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{
+  :root{--bg:#fff;--ink:#000;--muted:#333;--link:#000;--rule:#999}
+  body{background:#fff!important;color:#000;font-size:10.5pt}
+  .top,.skip,.contents,.head .deco,.switch{display:none!important}
+  .head,main,.foot{max-width:none;padding:0}
+  *{background-image:none!important;box-shadow:none!important;text-shadow:none!important}
+  .head *,.summary,.summary *{background:#fff!important;color:#000!important}
+  h2,h3{break-after:avoid}
+  tr,li{break-inside:avoid}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:8.5pt}
+}
+
+/* Front Room: lib/core/theme/doors.dart (the yellow door, its iron ink, the white wall of the room) and
+   lib/core/widgets/plates.dart (the plate: an ink outline with barely rounded corners; the row of nail heads
+   between two parts of a list). The head is the door closed, its nails round it, as the tablet rests.
+   The app's rule holds here: one ink, nothing grey, nothing underlined. On the tablet a nail is what you
+   press, so a link in the text carries a nail before it, and fills with ink under the pointer the way a
+   chosen plate does. Section numbers are nails too: the white numeral on iron of an app's letter. */
+:root{--bg:#FFFFFF;--ink:#17140C;--muted:#17140C;--link:#17140C;--door:#FFC42E;--rule:#17140C;--focus:#17140C;
+  --body:"Atkinson","Segoe UI",system-ui,sans-serif;--title:"Anybody","Arial Black","Segoe UI",sans-serif;
+  --size:1.09rem;--lead:1.6;
+  --nail:radial-gradient(circle,var(--ink) 0 2.4px,transparent 2.9px);
+  --nails:radial-gradient(circle,var(--ink) 0 1.7px,transparent 2.2px) 0 0/14px 5px repeat-x}
+a{text-decoration:none;font-weight:700;border-radius:2px}
+a:hover{background:var(--ink);color:var(--bg);box-shadow:0 0 0 2px var(--ink)}
+article a::before,.summary a::before{content:"";display:inline-block;width:.42em;height:.42em;margin-right:.28em;
+  border-radius:50%;background:currentColor;vertical-align:.12em}
+.top [aria-current]{background:var(--ink);color:var(--bg);padding:.12rem .5rem;border-radius:4px}
+.door{position:relative;margin-top:.3rem;background:var(--door);border-radius:4px;padding:2.7rem 2.3rem 2.4rem}
+.door::before{content:"";position:absolute;inset:.85rem;pointer-events:none;background:
+  var(--nail) left top/20px 6px round no-repeat,var(--nail) left bottom/20px 6px round no-repeat,
+  var(--nail) left top/6px 20px no-repeat round,var(--nail) right top/6px 20px no-repeat round}
+.app{margin:0;display:flex;align-items:center;gap:.7rem;font-weight:700;line-height:1.25}
+.app img{border-radius:10px;flex:none;outline:2px solid var(--ink)}
+h1,h2,thead th,.contents li::marker{font-weight:800}
+h1{margin-top:1.3rem;font-size:clamp(2.3rem,10vw,3.9rem);line-height:.96;letter-spacing:-.035em;font-variation-settings:"wdth" 132}
+.dates{margin:1.1rem 0 0}
+h2{font-size:1.4rem;letter-spacing:-.01em}
+article h2{display:flex;align-items:center;gap:.7rem}
+.n{flex:none;display:inline-grid;place-items:center;width:2.15rem;height:2.15rem;border-radius:50%;background:var(--ink);
+  color:#fff;font:800 .95rem/1 var(--title)}
+h3{font-family:var(--body);font-weight:700}
+article section{margin-top:2.4rem;padding-top:1.9rem;background:var(--nails)}
+.summary{margin-top:2rem;border:2px solid var(--ink);border-radius:4px;padding:1.2rem 1.15rem 1.25rem}
+thead th{font:800 .86rem/1.3 var(--title);letter-spacing:.01em}
+td::before{font-weight:700}
+.contents ol{padding-left:1.7rem}
+.contents a{font-weight:400}
+.contents li::marker{font-family:var(--title);font-size:.86em}
+.note{padding-left:.95rem;border-left:5px solid var(--door)}
+.foot{border-top:0;background:var(--nails)}
+@media (max-width:42rem){.door{padding:2.3rem 1.6rem 2rem}.door::before{inset:.6rem}.summary{padding-inline:1rem}}
+@media print{.door::before,article a::before,.summary a::before{display:none}article section,.foot{padding-top:0}}
+
+</style>
+</head>
+<body class="terms">
+<a class="skip" href="#main">Skip to the text</a>
+<nav class="top" aria-label="Legal pages">
+<a href="../index.html">All eight apps</a>
+<span class="pages"><a href="privacy.html">Privacy</a><a href="terms.html" aria-current="page">Terms</a></span>
+</nav>
+<header class="head">
+<div class="door">
+<p class="app"><img src="../../assets/apps/frontroom.webp" alt="" width="40" height="40"><span>Tablet Launcher: Front Room</span></p>
+<h1>Terms of service</h1>
+<p class="dates">In force since 27 November 2026. Last changed 27 November 2026. Published by Carthage Studio.</p>
+</div>
+</header>
+<main id="main">
+<section class="summary" aria-labelledby="sum">
+<h2 id="sum">In short</h2>
+<ul><li>Front Room replaces your tablet’s home screen for as long as you choose. Android’s settings bring the old one back.</li><li>It is free and has no ads. The whole house is one payment, once; your first seven days of use have every room open.</li><li>The letterbox holds notifications back on purpose. If something must reach you at once, set it to “As they come”.</li><li>Handing it to a child is not a lock and not parental control.</li><li>There is no account. Your set-up is on your tablet.</li><li>Google Play decides refunds. Tunisian law applies, with your own country’s consumer law.</li></ul>
+</section>
+<nav class="contents" aria-labelledby="con">
+<h2 id="con">On this page</h2>
+<ol><li><a href="#s1">Agreeing to these terms</a></li><li><a href="#s2">What you may do with Front Room</a></li><li><a href="#s3">A home screen, and the way back</a></li><li><a href="#s4">What it shows</a></li><li><a href="#s5">The letterbox and Do Not Disturb</a></li><li><a href="#s6">Handing it to a child</a></li><li><a href="#s7">The app and what belongs to others</a></li><li><a href="#s8">No account</a></li><li><a href="#s9">Free, the whole house and refunds</a></li><li><a href="#s10">Other apps and services</a></li><li><a href="#s11">Tablets differ</a></li><li><a href="#s12">Fair use</a></li><li><a href="#s13">No warranty</a></li><li><a href="#s14">Limit of our liability</a></li><li><a href="#s15">Changes and ending</a></li><li><a href="#s16">Law that applies</a></li><li><a href="#s17">Contact</a></li></ol>
+</nav>
+<article>
+<section id="s1"><h2><span class="n">1</span> Agreeing to these terms</h2>
+<p>Tablet Launcher: Front Room is published by Carthage Studio (Mehdi Snoussi), in Tunisia. These terms are the agreement between you and us. You accept them by installing or using Front Room, and if you do not accept them you should uninstall it. Google Play’s terms apply as well, to the download and to the purchase.</p>
+</section>
+<section id="s2"><h2><span class="n">2</span> What you may do with Front Room</h2>
+<p>You may install Front Room on tablets that you own or control, and use it for yourself and your household. That permission is personal. You may not sell it, publish the app elsewhere, take it apart to reuse it, or hand on a changed copy, except where the law gives you that right whatever a licence says. We can end the permission if you break these terms.</p>
+</section>
+<section id="s3"><h2><span class="n">3</span> A home screen, and the way back</h2>
+<p>Front Room is a launcher. When you make it the home app, the Home button and the Home gesture open it and no longer open the home screen your tablet came with. Nothing of that older home screen is deleted. To go back, open Android’s settings, find the default home app and choose the other one. Uninstalling Front Room does the same.</p>
+</section>
+<section id="s4"><h2><span class="n">4</span> What it shows</h2>
+<ul><li>The time and the date are the tablet’s own.</li><li>A timer is counted and rung by the tablet’s Clock app. If that app is missing or silenced, nothing rings.</li><li>“Next” is read from the tablet’s calendar, and shows what that calendar holds.</li><li>The sunset is worked out from the town you typed. It is close, not exact.</li><li>“Playing” repeats what your music or video app reports.</li></ul>
+<p>Any of these can be late, incomplete or wrong. They are there for convenience. Do not rely on Front Room for something that matters to your safety, your health or your money: an oven, a medicine, an appointment you cannot miss.</p>
+</section>
+<section id="s5"><h2><span class="n">5</span> The letterbox and Do Not Disturb</h2>
+<p>The letterbox keeps the tablet silent between its deliveries, and the quiet game does the same while a game is open. Front Room does this with one Do Not Disturb rule, which Android lists in its own settings and which you can switch off there. While the rule is on, the tablet shows Do Not Disturb, as it would for any other rule.</p>
+<p>What gets through is decided by Android and by the app that sends the notification: alarms and timers, and the people you starred in your contacts. We cannot promise that a call or an urgent message gets through on every tablet and from every app. If something must reach you at once, set the letterbox to “As they come”, or leave it off. Nothing that waits is deleted: it stays in Android’s notifications.</p>
+</section>
+<section id="s6"><h2><span class="n">6</span> Handing it to a child</h2>
+<p>You choose a few apps and a length of time, and Front Room shows only those apps until the time is up. Then it comes back to the front, says so, and asks for your PIN.</p>
+<p>This is made for a small child on a shared tablet, with a grown-up nearby. It is not a lock and not parental control. Android’s own buttons and gestures still work during a child’s turn, and the apps you chose behave as they always do, their own links, shops and ads included. You remain responsible for what a child does with the tablet. For a real barrier, give the child a profile of their own, or use Google’s Family Link.</p>
+<p>If you forget the PIN, clearing Front Room’s data in Android’s settings removes it, together with your set-up unless you saved a copy first.</p>
+</section>
+<section id="s7"><h2><span class="n">7</span> The app and what belongs to others</h2>
+<p>Front Room, its doors, its drawings and its interface belong to the publisher. The names and icons of the apps on your tablet belong to their owners, and so does any widget you give room to. Front Room shows them because they are installed on your tablet; it is not connected to their publishers and speaks for none of them.</p>
+</section>
+<section id="s8"><h2><span class="n">8</span> No account</h2>
+<p>Front Room never asks you to sign up. Your set-up is kept on your tablet. If you uninstall the app, clear its data or change tablet, it is gone unless a copy you saved or Android’s backup brings it back, and we have no copy. “I already paid” returns the whole house through Google Play.</p>
+</section>
+<section id="s9"><h2><span class="n">9</span> Free, the whole house and refunds</h2>
+<p>Front Room is free to use and shows no ads. It sells one thing through Google Play, at a price shown before you confirm.</p>
+<table><thead><tr><th scope="col"></th><th scope="col">Free</th><th scope="col">The whole house</th></tr></thead><tbody><tr><th scope="row">The door</th><td data-th="Free">Both wheels, search, All apps, the six colours, the lock</td><td data-th="The whole house">The same</td></tr><tr><th scope="row">Rooms</th><td data-th="Free">The first two, in the order you set</td><td data-th="The whole house">Every room</td></tr><tr><th scope="row">In the room</th><td data-th="Free">Your own widget, and quiet while a game is open</td><td data-th="The whole house">“Carry on” as well</td></tr><tr><th scope="row">On its stand</th><td data-th="Free">The clock, the date and the sunset, and the dim night face</td><td data-th="The whole house">Also what is next, your timers, what is playing and the letterbox</td></tr><tr><th scope="row">Looks</th><td data-th="Free">Icons in their own colours</td><td data-th="The whole house">Also icons in one ink, and your pictures on the resting face</td></tr><tr><th scope="row">Handing it to a child</th><td data-th="Free">Not included</td><td data-th="The whole house">Included</td></tr><tr><th scope="row">A copy of your set-up</th><td data-th="Free">Included</td><td data-th="The whole house">Included</td></tr></tbody></table>
+<p>The whole house is one payment. It is not a subscription and never renews. Front Room sells no random items. The purchase belongs to the Google account that paid for it: it opens the whole house on every tablet signed in to that account.</p>
+<p><strong>Where Google Play cannot take a payment.</strong> Google Play takes no payment from accounts in Russia and Iran, so there the whole house is given at no charge. The gift follows the country Google Play names for your account and is checked at each start. If that country changes to one where Play can sell, the gift ends and the whole house can be bought as anywhere else; nothing you set up is deleted. The list of countries follows what Google Play can do, so it may change.</p>
+<p>Your first seven days of use have every room open, at no charge and with nothing to cancel. Only days on which you use the tablet count. After the seventh, Front Room asks once whether you want to keep the whole house, and carries on with the free rooms if you do not. Nothing you set up is deleted: a room or a choice that belongs to the whole house waits, as you left it, until you have it.</p>
+<p>Refunds are handled under <a href="https://support.google.com/googleplay/answer/2479637">Google Play’s refund policy</a>. We can support a request you make, and Google decides. If you live in the EU or the UK, your legal rights over digital purchases are unchanged by these terms.</p>
+</section>
+<section id="s10"><h2><span class="n">10</span> Other apps and services</h2>
+<p>Front Room opens the apps you have installed, hands a timer to your Clock app, sends play and pause to your player, and hands the words you typed to your search app when you press Enter on them. Those apps and the services behind them belong to their own publishers and run under their own terms. We are not responsible for what they show, for whether they are available, or for their accuracy.</p>
+</section>
+<section id="s11"><h2><span class="n">11</span> Tablets differ</h2>
+<p>Tablet makers change Android in their own ways. Some keep a taskbar or a home setting of their own, some close apps that sit in the background, and the screen saver, the Do Not Disturb rule and widgets do not behave the same on every model or every Android version. Where Android refuses something, Front Room says so on the screen and carries on without it. We cannot guarantee that every part works the same on every tablet.</p>
+<p>Front Room is made for tablets. It can be installed on a phone, where it is not at its best.</p>
+</section>
+<section id="s12"><h2><span class="n">12</span> Fair use</h2>
+<ul><li>Use Front Room within the law.</li><li>Do not tamper with the app or with its purchase.</li></ul>
+</section>
+<section id="s13"><h2><span class="n">13</span> No warranty</h2>
+<p>Front Room is provided “as is” and “as available”. We may change it or stop offering it. We do not promise that Front Room is free of faults or fits a particular purpose.</p>
+</section>
+<section id="s14"><h2><span class="n">14</span> Limit of our liability</h2>
+<p>As far as the law allows, we are not liable for indirect or consequential loss, for a lost set-up, for a notification you saw late, for a timer that did not ring, or for what a child did with the tablet. Our total liability for any claim is limited to what you paid us in the twelve months before it.</p>
+<p>Nothing in these terms limits liability that the law does not let us limit, and nothing removes a right the consumer law of your country gives you.</p>
+</section>
+<section id="s15"><h2><span class="n">15</span> Changes and ending</h2>
+<p>We may change these terms, for instance when Front Room gains a feature. The date at the top of this page marks the current version, and a change that matters is named in the app’s notes on Google Play. Using Front Room after a change means you accept it.</p>
+<p>You can stop whenever you like by uninstalling the app. We can end your permission to use it if you break these terms.</p>
+</section>
+<section id="s16"><h2><span class="n">16</span> Law that applies</h2>
+<p>These terms follow the law of Tunisia, where the publisher lives. If you are a consumer, the mandatory protections of your own country’s law still apply to you, and you may bring a claim in your local courts where that law provides for it.</p>
+</section>
+<section id="s17"><h2><span class="n">17</span> Contact</h2>
+<p>Carthage Studio (Mehdi Snoussi), Tunisia. <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a></p>
+</section>
+</article>
+</main>
+<footer class="foot">
+<p>Front Room is published by Carthage Studio (Mehdi Snoussi), Tunisia. Write to <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a>.</p>
+<p class="links"><a href="privacy.html">Privacy policy</a><a href="../index.html">All eight apps</a><a href="https://play.google.com/store/apps/details?id=com.carthage.frontroom">Front Room on Google Play</a></p>
+<p class="colophon">Set in Anybody and Atkinson Hyperlegible Next, the two faces on the tablet. The yellow is the door's, and the dots are its nails. As in the app there is one ink: nothing on this page is grey, and nothing is underlined.</p>
+</footer>
+
+</body>
+</html>

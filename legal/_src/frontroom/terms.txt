@@ -1,0 +1,114 @@
+title: Terms of service
+description: The terms for Front Room: what a home screen can and cannot promise, why handing it to a child is not a lock, and what the one payment for the whole house gives you.
+summary: In short
+---
+- Front Room replaces your tablet's home screen for as long as you choose. Android's settings bring the old one back.
+- It is free and has no ads. The whole house is one payment, once; your first seven days of use have every room open.
+- The letterbox holds notifications back on purpose. If something must reach you at once, set it to "As they come".
+- Handing it to a child is not a lock and not parental control.
+- There is no account. Your set-up is on your tablet.
+- Google Play decides refunds. Tunisian law applies, with your own country's consumer law.
+
+## Agreeing to these terms
+
+Tablet Launcher: Front Room is published by Carthage Studio (Mehdi Snoussi), in Tunisia. These terms are the agreement between you and us. You accept them by installing or using Front Room, and if you do not accept them you should uninstall it. Google Play's terms apply as well, to the download and to the purchase.
+
+## What you may do with Front Room
+
+You may install Front Room on tablets that you own or control, and use it for yourself and your household. That permission is personal. You may not sell it, publish the app elsewhere, take it apart to reuse it, or hand on a changed copy, except where the law gives you that right whatever a licence says. We can end the permission if you break these terms.
+
+## A home screen, and the way back
+
+Front Room is a launcher. When you make it the home app, the Home button and the Home gesture open it and no longer open the home screen your tablet came with. Nothing of that older home screen is deleted. To go back, open Android's settings, find the default home app and choose the other one. Uninstalling Front Room does the same.
+
+## What it shows
+
+- The time and the date are the tablet's own.
+- A timer is counted and rung by the tablet's Clock app. If that app is missing or silenced, nothing rings.
+- "Next" is read from the tablet's calendar, and shows what that calendar holds.
+- The sunset is worked out from the town you typed. It is close, not exact.
+- "Playing" repeats what your music or video app reports.
+
+Any of these can be late, incomplete or wrong. They are there for convenience. Do not rely on Front Room for something that matters to your safety, your health or your money: an oven, a medicine, an appointment you cannot miss.
+
+## The letterbox and Do Not Disturb
+
+The letterbox keeps the tablet silent between its deliveries, and the quiet game does the same while a game is open. Front Room does this with one Do Not Disturb rule, which Android lists in its own settings and which you can switch off there. While the rule is on, the tablet shows Do Not Disturb, as it would for any other rule.
+
+What gets through is decided by Android and by the app that sends the notification: alarms and timers, and the people you starred in your contacts. We cannot promise that a call or an urgent message gets through on every tablet and from every app. If something must reach you at once, set the letterbox to "As they come", or leave it off. Nothing that waits is deleted: it stays in Android's notifications.
+
+## Handing it to a child
+
+You choose a few apps and a length of time, and Front Room shows only those apps until the time is up. Then it comes back to the front, says so, and asks for your PIN.
+
+This is made for a small child on a shared tablet, with a grown-up nearby. It is not a lock and not parental control. Android's own buttons and gestures still work during a child's turn, and the apps you chose behave as they always do, their own links, shops and ads included. You remain responsible for what a child does with the tablet. For a real barrier, give the child a profile of their own, or use Google's Family Link.
+
+If you forget the PIN, clearing Front Room's data in Android's settings removes it, together with your set-up unless you saved a copy first.
+
+## The app and what belongs to others
+
+Front Room, its doors, its drawings and its interface belong to the publisher. The names and icons of the apps on your tablet belong to their owners, and so does any widget you give room to. Front Room shows them because they are installed on your tablet; it is not connected to their publishers and speaks for none of them.
+
+## No account
+
+Front Room never asks you to sign up. Your set-up is kept on your tablet. If you uninstall the app, clear its data or change tablet, it is gone unless a copy you saved or Android's backup brings it back, and we have no copy. "I already paid" returns the whole house through Google Play.
+
+## Free, the whole house and refunds
+
+Front Room is free to use and shows no ads. It sells one thing through Google Play, at a price shown before you confirm.
+
+| | Free | The whole house |
+| The door | Both wheels, search, All apps, the six colours, the lock | The same |
+| Rooms | The first two, in the order you set | Every room |
+| In the room | Your own widget, and quiet while a game is open | "Carry on" as well |
+| On its stand | The clock, the date and the sunset, and the dim night face | Also what is next, your timers, what is playing and the letterbox |
+| Looks | Icons in their own colours | Also icons in one ink, and your pictures on the resting face |
+| Handing it to a child | Not included | Included |
+| A copy of your set-up | Included | Included |
+
+The whole house is one payment. It is not a subscription and never renews. Front Room sells no random items. The purchase belongs to the Google account that paid for it: it opens the whole house on every tablet signed in to that account.
+
+**Where Google Play cannot take a payment.** Google Play takes no payment from accounts in Russia and Iran, so there the whole house is given at no charge. The gift follows the country Google Play names for your account and is checked at each start. If that country changes to one where Play can sell, the gift ends and the whole house can be bought as anywhere else; nothing you set up is deleted. The list of countries follows what Google Play can do, so it may change.
+
+Your first seven days of use have every room open, at no charge and with nothing to cancel. Only days on which you use the tablet count. After the seventh, Front Room asks once whether you want to keep the whole house, and carries on with the free rooms if you do not. Nothing you set up is deleted: a room or a choice that belongs to the whole house waits, as you left it, until you have it.
+
+Refunds are handled under [Google Play's refund policy](https://support.google.com/googleplay/answer/2479637). We can support a request you make, and Google decides. If you live in the EU or the UK, your legal rights over digital purchases are unchanged by these terms.
+
+## Other apps and services
+
+Front Room opens the apps you have installed, hands a timer to your Clock app, sends play and pause to your player, and hands the words you typed to your search app when you press Enter on them. Those apps and the services behind them belong to their own publishers and run under their own terms. We are not responsible for what they show, for whether they are available, or for their accuracy.
+
+## Tablets differ
+
+Tablet makers change Android in their own ways. Some keep a taskbar or a home setting of their own, some close apps that sit in the background, and the screen saver, the Do Not Disturb rule and widgets do not behave the same on every model or every Android version. Where Android refuses something, Front Room says so on the screen and carries on without it. We cannot guarantee that every part works the same on every tablet.
+
+Front Room is made for tablets. It can be installed on a phone, where it is not at its best.
+
+## Fair use
+
+- Use Front Room within the law.
+- Do not tamper with the app or with its purchase.
+
+## No warranty
+
+Front Room is provided "as is" and "as available". We may change it or stop offering it. We do not promise that Front Room is free of faults or fits a particular purpose.
+
+## Limit of our liability
+
+As far as the law allows, we are not liable for indirect or consequential loss, for a lost set-up, for a notification you saw late, for a timer that did not ring, or for what a child did with the tablet. Our total liability for any claim is limited to what you paid us in the twelve months before it.
+
+Nothing in these terms limits liability that the law does not let us limit, and nothing removes a right the consumer law of your country gives you.
+
+## Changes and ending
+
+We may change these terms, for instance when Front Room gains a feature. The date at the top of this page marks the current version, and a change that matters is named in the app's notes on Google Play. Using Front Room after a change means you accept it.
+
+You can stop whenever you like by uninstalling the app. We can end your permission to use it if you break these terms.
+
+## Law that applies
+
+These terms follow the law of Tunisia, where the publisher lives. If you are a consumer, the mandatory protections of your own country's law still apply to you, and you may bring a claim in your local courts where that law provides for it.
+
+## Contact
+
+Carthage Studio (Mehdi Snoussi), Tunisia. [apps.contact.supports@gmail.com](mailto:apps.contact.supports@gmail.com)
