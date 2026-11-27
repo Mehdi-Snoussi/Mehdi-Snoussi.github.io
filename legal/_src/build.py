@@ -1,4 +1,4 @@
-"""Builds the legal pages of the eight apps from the text in this folder.
+"""Builds the legal pages of the nine apps from the text in this folder.
 
     py -I legal/_src/build.py            every page (and the copies kept in the app repos)
     py -I legal/_src/build.py dhikr      one app
@@ -28,7 +28,9 @@ SRC = Path(__file__).resolve().parent
 LEGAL = SRC.parent
 SITE = LEGAL.parent
 PROJECTS = SITE.parent
-UPDATED = "27 November 2026"   # the day these pages go live; change it on the day of the push
+UPDATED = "27 November 2026"   # the list's date; change it on the day of the push
+# Each app's pages carry the day their words last changed: "updated" in its app.json. Set it
+# to the day of the push when that app's words change, and leave the other apps' alone.
 PUBLISHER = "Carthage Studio (Mehdi Snoussi), Tunisia"
 MAIL = "apps.contact.supports@gmail.com"
 BASE_URL = "https://mehdi-snoussi.github.io/legal"
@@ -213,7 +215,7 @@ class Page:
     def markdown(self):
         app, out = self.app, []
         out.append(f"# {self.meta['title']} for {app['name']}\n")
-        out.append(f"{app['store_title']}. In force since {app['effective']}. Last changed {UPDATED}.\n")
+        out.append(f"{app['store_title']}. In force since {app['effective']}. Last changed {app.get('updated', UPDATED)}.\n")
         out.append(f"This file is a copy of {BASE_URL}/{app['slug']}/{self.kind}.html, written by "
                    "`legal/_src/build.py` in the site's repo. Change the words there, not here.\n")
         out.append(f"## {self.meta['summary']}\n")
@@ -249,13 +251,14 @@ def render(app, kind, page, base_css):
     summary, contents, sections = page.body()
     title = page.meta["title"]
     theme = (SRC / slug / "theme.css").read_text(encoding="utf-8")
+    updated = app.get("updated", UPDATED)
     fill = {"title": title, "name": app["name"], "store_title": html.escape(app["store_title"]),
-            "effective": app["effective"], "updated": UPDATED, "day": UPDATED.split()[0],
-            "month_year": " ".join(UPDATED.split()[1:]), "icon": f"../../assets/apps/{slug}.webp",
+            "effective": app["effective"], "updated": updated, "day": updated.split()[0],
+            "month_year": " ".join(updated.split()[1:]), "icon": f"../../assets/apps/{slug}.webp",
             "kind": kind}
     # A page that is not a policy (Mini Me's account deletion) has no "in force since" date of its own.
     since = "" if kind == "delete-account" else f"In force since {app['effective']}. "
-    fill["dates"] = f"{since}Last changed {UPDATED}. Published by Carthage Studio."
+    fill["dates"] = f"{since}Last changed {updated}. Published by Carthage Studio."
     head = (SRC / slug / "head.html").read_text(encoding="utf-8")
     for k, v in fill.items():
         head = head.replace("{{" + k + "}}", v)
@@ -284,7 +287,7 @@ def render(app, kind, page, base_css):
 <body class="{kind}">
 <a class="skip" href="#main">Skip to the text</a>
 <nav class="top" aria-label="Legal pages">
-<a href="../index.html">All eight apps</a>
+<a href="../index.html">All nine apps</a>
 <span class="pages">{pages}</span>
 </nav>
 <header class="head">
@@ -305,7 +308,7 @@ def render(app, kind, page, base_css):
 </main>
 <footer class="foot">
 <p>{app['name']} is published by {PUBLISHER}. Write to <a href="mailto:{MAIL}">{MAIL}</a>.</p>
-<p class="links">{others}<a href="../index.html">All eight apps</a><a href="{play}">{app['name']} on Google Play</a></p>
+<p class="links">{others}<a href="../index.html">All nine apps</a><a href="{play}">{app['name']} on Google Play</a></p>
 <p class="colophon">{app['colophon']}</p>
 </footer>
 {script}

@@ -3,6 +3,7 @@
   "store_title": "Blue Hour: Car Screen Launcher",
   "package": "com.carthage.bluehour",
   "effective": "4 October 2026",
+  "updated": "25 November 2026",
   "theme_color": "#0D1118",
   "scheme": "dark",
   "pages": ["privacy", "terms"],

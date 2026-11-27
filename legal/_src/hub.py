@@ -1,4 +1,4 @@
-"""The list at /legal/: the eight apps, each with its pages. Called by build.py.
+"""The list at /legal/: the nine apps, each with its pages. Called by build.py.
 
 Each app's name is set in the face and colour of its own legal pages, from a font file that holds
 only the letters of that name (legal/fonts/hub-<app>.woff2, cut here when missing). The rest of the
@@ -26,6 +26,9 @@ ROWS = {
     "dhikr": ("Tasbih counter, azkar, prayer times, Qibla and the Quran, with a Wear OS watch app.",
               "dhikr/assets/fonts/Amiri-Bold.ttf", None,
               "font-weight:700;font-size:1.72rem;color:#0F4D3A"),
+    "frontroom": ("A home screen for tablets: a closed door with the time when it rests, your apps on two wheels when you pick it up.",
+                  "frontroom/assets/fonts/Anybody.ttf", {"wdth": 118, "wght": 800},
+                  "font-weight:800;color:#17140C;display:inline-block;background:#FFC42E;padding:0 .32em .04em"),
     "minime": ("A tiny you that lives on your phone, your home screen and your watch.",
                "minime/assets/fonts/grandstander/Grandstander-Variable.ttf", {"wght": 800},
                "font-weight:800;color:#1F1B2D;text-decoration:underline #FF5FA2 3px;text-underline-offset:.2em"),
@@ -97,7 +100,7 @@ def build_hub(apps, font_faces, updated, publisher, mail):
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy and terms for Carthage Studio's apps</title>
-<meta name="description" content="The privacy policy and the terms of service of each of the eight apps Carthage Studio publishes on Google Play: AI Mystic, Blue Hour, Cascade, Dhikr, Mini Me, Relic Revival, SortFlow and Zellia.">
+<meta name="description" content="The privacy policy and the terms of service of each of the nine apps Carthage Studio publishes on Google Play: AI Mystic, Blue Hour, Cascade, Dhikr, Front Room, Mini Me, Relic Revival, SortFlow and Zellia.">
 <meta name="theme-color" content="#E7E8E2">
 <meta name="color-scheme" content="light">
 <style>
@@ -131,7 +134,7 @@ footer p{{margin:0 0 .4rem}}
 <body>
 <header>
 <h1>Privacy and terms</h1>
-<p>Carthage Studio publishes eight apps on Google Play. Each one has its own privacy policy and its own terms of service, written from what that app does with your data. Pick the app you installed.</p>
+<p>Carthage Studio publishes nine apps on Google Play. Each one has its own privacy policy and its own terms of service, written from what that app does with your data. Pick the app you installed.</p>
 </header>
 <main>
 <ul class="apps">
@@ -143,7 +146,7 @@ footer p{{margin:0 0 .4rem}}
 </section>
 </main>
 <footer>
-<p>The eight apps are published by {publisher}.</p>
+<p>The nine apps are published by {publisher}.</p>
 <p>This list was last changed on {updated}. Each page carries its own date. <a href="/">The developer's site</a></p>
 </footer>
 </body>

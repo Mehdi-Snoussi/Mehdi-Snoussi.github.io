@@ -1,9 +1,9 @@
 # The legal pages
 
-Privacy policies and terms of service for the eight apps on Google Play, served under `/legal/`
+Privacy policies and terms of service for the nine apps on Google Play, served under `/legal/`
 on the `Mehdi-Snoussi.github.io` GitHub Pages site (the portfolio stays at the root).
 
-- The list of all eight: <https://mehdi-snoussi.github.io/legal/>
+- The list of all nine: <https://mehdi-snoussi.github.io/legal/>
 - `app-ads.txt` lives at the **site root** (`/app-ads.txt`, not under `/legal/`) so AdMob can find it.
 - Branch: `master` (this repo's default).
 
@@ -20,10 +20,10 @@ py -I legal/_src/build.py --fonts    # cut the fonts again (needs fonttools and 
 
 | In `legal/_src/` | What it is |
 |---|---|
-| `build.py` | The builder. `UPDATED` near its top is the "last changed" date on every page: set it on the day the pages go live |
+| `build.py` | The builder. `UPDATED` near its top is the list's date. Each page's "last changed" date is `updated` in its app's `app.json`: set it to the day of the push when that app's words change, and leave the others alone |
 | `base.css` | How every page reads: measure, tables that turn into rows on a phone, print |
 | `hub.py` | The list at `/legal/` |
-| `<app>/app.json` | Store title, package, date in force, pages, fonts |
+| `<app>/app.json` | Store title, package, date in force, date last changed, pages, fonts |
 | `<app>/privacy.txt`, `terms.txt` | The words, in plain text (the marks are explained at the top of `build.py`) |
 | `<app>/theme.css`, `head.html` | That app's look: its own colours, its own fonts, one thing taken from the app |
 
@@ -38,8 +38,8 @@ Rules the pages keep:
 - **The URLs never change.** Play Console and the apps link to them.
 - The builder refuses long dashes, middle-dot strings and a short list of stock phrases.
 
-Five app repos keep a copy of their privacy policy at `store/PRIVACY_POLICY.md` (AI Mystic, Blue
-Hour, Cascade, Mini Me, Zellia). The builder writes those copies too.
+Six app repos keep a copy of their privacy policy at `store/PRIVACY_POLICY.md` (AI Mystic, Blue
+Hour, Cascade, Front Room, Mini Me, Zellia). The builder writes those copies too.
 
 ## Play Console URLs
 
@@ -57,6 +57,7 @@ Set each app's **developer website** in the store listing to `https://mehdi-snou
 | Relic Revival | `com.carthage.relicrevival` | `https://mehdi-snoussi.github.io/legal/relicrevival/privacy.html` | `https://mehdi-snoussi.github.io/legal/relicrevival/terms.html` |
 | Blue Hour | `com.carthage.bluehour` | `https://mehdi-snoussi.github.io/legal/bluehour/privacy.html` | `https://mehdi-snoussi.github.io/legal/bluehour/terms.html` |
 | Mini Me | `com.carthage.minime` | `https://mehdi-snoussi.github.io/legal/minime/privacy.html` | `https://mehdi-snoussi.github.io/legal/minime/terms.html` |
+| Front Room | `com.carthage.frontroom` | `https://mehdi-snoussi.github.io/legal/frontroom/privacy.html` | `https://mehdi-snoussi.github.io/legal/frontroom/terms.html` |
 
 Mini Me also has `https://mehdi-snoussi.github.io/legal/minime/delete-account.html`, the page Play
 Console's Data safety form asks for under account deletion.

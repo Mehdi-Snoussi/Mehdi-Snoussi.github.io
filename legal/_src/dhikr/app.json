@@ -1,8 +1,9 @@
 {
   "name": "Dhikr",
-  "store_title": "Dhikr: Tasbih Counter & Azkar",
+  "store_title": "Dhikr Carthage: Tasbih & Azkar",
   "package": "com.carthage.dhikr",
   "effective": "4 June 2026",
+  "updated": "27 November 2026",
   "theme_color": "#F4ECD9",
   "scheme": "light",
   "pages": ["privacy", "terms"],

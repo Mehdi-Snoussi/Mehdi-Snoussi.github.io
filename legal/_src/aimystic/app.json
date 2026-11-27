@@ -3,6 +3,7 @@
   "store_title": "Yes or No Tarot: AI Mystic",
   "package": "com.carthage.aimystic",
   "effective": "4 June 2026",
+  "updated": "25 November 2026",
   "theme_color": "#0B0B1E",
   "scheme": "dark",
   "pages": ["privacy", "terms"],

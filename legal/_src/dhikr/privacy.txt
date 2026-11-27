@@ -16,7 +16,7 @@ Everything else stays on the phone: your counts, the prayers you mark, what you 
 
 ## Who publishes Dhikr
 
-Dhikr: Tasbih Counter & Azkar is an app for Android phones and Wear OS watches. Its publisher is Carthage Studio (Mehdi Snoussi), in Tunisia, the name on its Google Play page. Questions about anything here go to [apps.contact.supports@gmail.com](mailto:apps.contact.supports@gmail.com).
+Dhikr Carthage: Tasbih & Azkar is an app for Android phones and Wear OS watches. Its publisher is Carthage Studio (Mehdi Snoussi), in Tunisia, the name on its Google Play page. Questions about anything here go to [apps.contact.supports@gmail.com](mailto:apps.contact.supports@gmail.com).
 
 In this policy "Dhikr" means the phone app and the watch app together, and "we" means the publisher.
 
