@@ -4,6 +4,7 @@ summary: What leaves your tablet
 ---
 | What | Where it goes | When | How to stop it |
 | The purchase of the whole house | Google Play | When you buy it, or tap "I already paid" | Nothing is sent until you do |
+| Your town's place on the map, to about a kilometre | MET Norway, Norway's public weather service, for the forecast | While Front Room is on the screen with a town chosen, and again only when the last forecast runs out | Forget the town ("Your town", then "Forget") |
 | Words you typed in the search field | The search or browser app your tablet opens | Only when you press Enter on words no app answers to | Pick an app from the list, or clear the field |
 | A copy of your set-up | The folder you choose in Android's file dialog | Only when you tap "Save a copy" | Don't save one |
 | A backup of your set-up and of the pictures you chose | Your own Google account | While Android's backup is on | Turn the backup off in Android's settings |
@@ -27,15 +28,19 @@ Tablet Launcher: Front Room is a home screen for Android tablets. It is publishe
 
 None of this is sent to us. [[Saved copies and backups]] says what can hold a copy.
 
-## The town and the sunset
+## The town, the sunset and the weather
 
-Front Room never asks for your position. If you want the sunset on the stand, you type the name of a town. It is looked up in a list of towns that ships inside the app, and the hour of the sunset is worked out on the tablet from that town's place on the map. The town's name is not sent anywhere.
+Front Room never asks for your position. If you want the sunset and the weather on the stand, you type the name of a town. It is looked up in a list of towns that ships inside the app, and the hour of the sunset is worked out on the tablet from that town's place on the map. The town's name is not sent anywhere.
 
-This version shows no weather and asks no weather service for anything.
+For the weather, Front Room asks MET Norway (the Norwegian Meteorological Institute, at api.met.no) for the forecast at that town's place, cut to two decimals: about a kilometre, and the same answer for everyone near it. Each request also names the app and our website, as MET Norway's terms ask. Like any website, MET Norway sees the internet address your tablet uses. Front Room asks only while it is on the screen, and only when the forecast it already holds has run out; between times the forecast is kept on the tablet. Nothing else goes with the request: not the town's name, not your set-up, nothing about you.
+
+To stop it, forget the town: open "Your town" (on the first minute's fourth page, or in Make it yours under "Town, calendar, music") and press "Forget". The sunset and the weather then leave the stand, and nothing more is asked. The forecasts are MET Norway's, under the CC BY 4.0 licence, and the town names are GeoNames', under the same licence.
 
 ## The room's light
 
-The night face comes by the hour. If you choose "When the room is dark" instead, Front Room reads the tablet's light sensor while its door or its screen saver is on the glass, to know whether the room is lit. Android asks no permission for that sensor. The reading is one number, held in memory and replaced by the next. It is not stored and not sent. Turn the choice off and the sensor is left alone.
+The night face comes by the hour. If you choose "In the dark" instead, Front Room reads the tablet's light sensor while its door or its screen saver is on the glass, to know whether the room is lit. Android asks no permission for that sensor. The reading is one number, held in memory and replaced by the next. It is not stored and not sent. Turn the choice off and the sensor is left alone.
+
+By day, ten minutes after the door comes to rest, Front Room lowers its own screen to 40% of the brightness you set for the tablet. To know that brightness it reads the tablet's own setting, without changing it. That reading is not stored and not sent. "Dims by day", in Make it yours, turns this off.
 
 ## Your calendar
 
@@ -60,6 +65,8 @@ You choose pictures in Android's own photo picker, and Front Room is handed only
 ## Timers
 
 A timer you start is handed to the tablet's own Clock app, which counts it and rings it. Front Room passes on its length and a short label, such as "10 minutes", and nothing else.
+
+On a tablet with no Clock app, Front Room can ring the timer itself, if you allow two things in Android's settings: notifications, so it can ring from behind any app, and "Alarms & reminders", so Android wakes it at the timer's end. It asks for them only on such a tablet, and only when you start a timer. The alarm holds the timer's end and its label, and it stays on the tablet. Say no and the timer is counted on Front Room's screen only.
 
 ## Your own widget
 
