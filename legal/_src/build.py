@@ -28,7 +28,7 @@ SRC = Path(__file__).resolve().parent
 LEGAL = SRC.parent
 SITE = LEGAL.parent
 PROJECTS = SITE.parent
-UPDATED = "27 November 2026"   # the list's date; change it on the day of the push
+UPDATED = "29 November 2026"   # the list's date; change it on the day of the push
 # Each app's pages carry the day their words last changed: "updated" in its app.json. Set it
 # to the day of the push when that app's words change, and leave the other apps' alone.
 PUBLISHER = "Carthage Studio (Mehdi Snoussi), Tunisia"

@@ -55,7 +55,7 @@ Blue Hour is free to use and shows no ads. It sells one thing through Google Pla
 
 Full is one payment. It is not a subscription and never renews. Blue Hour sells no random items. Full belongs to the Google account that paid for it: bought on your phone, it opens on a head unit signed in to the same account.
 
-**Where Google Play cannot take a payment.** Google Play takes no payment from accounts in Russia and Iran, so there Blue Hour Full is given at no charge. The gift follows the country Google Play names for your account and is checked at each start. If that country changes to one where Play can sell, the gift ends and Full can be bought as anywhere else; nothing you made is deleted. The list of countries follows what Google Play can do, so it may change.
+**Where Google Play cannot take a payment.** Google Play takes no payment from accounts in Russia, Belarus and Iran, so there Blue Hour Full is given at no charge. The gift follows the country Google Play names for your account and is checked at each start. If that country changes to one where Play can sell, the gift ends and Full can be bought as anywhere else; nothing you made is deleted. The list of countries follows what Google Play can do, so it may change.
 
 Your first seven days of use include everything in Full, at no charge and with nothing to cancel. Only days on which you use the app count. After the seventh, Blue Hour asks once whether you want to keep Full, and then carries on as the free version if you do not. Nothing you made is deleted: a look or a drive that belongs to Full waits until you have it.
 

@@ -16,7 +16,7 @@ Your steps, sleep, water, cycle log, check-ins, moods, workouts and coins are ne
 
 ## Who publishes Mini Me
 
-Mini Me: Avatar Pet & Widget is an Android app with a Wear OS watch app and a watch face. Carthage Studio (Mehdi Snoussi), in Tunisia, publishes it; that is the name on its Google Play page. You can write to us at [apps.contact.supports@gmail.com](mailto:apps.contact.supports@gmail.com). On this page "Mini Me" covers the phone app, the watch app and the watch face, and "we" is the publisher.
+Mini Me: Avatar Pet & Widget is an Android app with a Wear OS watch app. Carthage Studio (Mehdi Snoussi), in Tunisia, publishes it; that is the name on its Google Play page. You can write to us at [apps.contact.supports@gmail.com](mailto:apps.contact.supports@gmail.com). On this page "Mini Me" covers the phone app and the watch app, and "we" is the publisher.
 
 ## What stays on your phone
 
@@ -51,7 +51,7 @@ Health Connect is Android's own store for health data, on your phone. Mini Me as
 
 What Mini Me reads from Health Connect is held in memory while it is on screen, and read again each time you come back. It is not stored by the app, not put in a backup or an export file, and never sent to us or to anyone else. No person reads it. There is one exception, and it is yours to make: if you tap "It ended" while period days from Health Connect run up to today, Mini Me writes those days into your own cycle log, as if you had marked them.
 
-If you use Mini Me on a Wear OS watch, today's step count is also sent to that watch, your own device, so its tile and face can show it. The watch keeps only today's count, until the next one replaces it. Your sleep, workouts and period dates never go to the watch. It is told only whether today is a cosy day.
+If you use Mini Me on a Wear OS watch, today's step count is also sent to that watch, your own device, so its tile, and the complication you may put on your watch face, can show it. The watch keeps only today's count, until the next one replaces it. Your sleep, workouts and period dates never go to the watch. It is told only whether today is a cosy day.
 
 Mini Me's use of information received from Health Connect adheres to the [Health Connect Permissions policy](https://support.google.com/googleplay/android-developer/answer/12991134), including the Limited Use requirements. Health data is never used for advertising, never sold, never transferred to anyone (today's steps and the cosy-day yes or no go only to your own watch, as above), and never used to decide creditworthiness or for lending.
 
@@ -93,7 +93,7 @@ Mini Me draws twelve sticker pictures of your mini on your phone. When you tap "
 
 ## Mini Me on your watch
 
-The Wear OS app, with its tile, its complications and its watch face, is optional. If you install it on a watch paired with your phone, the phone sends it what it needs to show your mini:
+The Wear OS app, with its tile and its complications, is optional. If you install it on a watch paired with your phone, the phone sends it what it needs to show your mini:
 
 - your mini's pictures, needs, coins and level;
 - today's mood and your streak;
@@ -104,7 +104,7 @@ The Wear OS app, with its tile, its complications and its watch face, is optiona
 
 What you do on the watch (a check-in, a status, a workout, a focus session, playing with your mini) goes back to your phone, which saves it as if you had done it there.
 
-All of this travels between your own phone and your own watch, over the Wear OS link that Google Play services provides. It never reaches us. The watch keeps only the latest copy, and "Delete everything" on your phone clears the watch too. The Mini Me watch face holds no data of its own: it shows what the watch app gives it.
+All of this travels between your own phone and your own watch, over the Wear OS link that Google Play services provides. It never reaches us. The watch keeps only the latest copy, and "Delete everything" on your phone clears the watch too.
 
 ## Friends and Duo
 

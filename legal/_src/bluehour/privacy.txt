@@ -70,7 +70,7 @@ Blue Hour Full is bought once, through Google Play. Google handles the payment a
 
 Your first seven days of use include everything in Full. Those days are counted on the device, and nothing is sent to count them.
 
-**Where Google Play cannot take a payment.** In Russia and Iran, Blue Hour Full is a gift. To know whether it applies, the app asks Google Play at each start which country your Google account belongs to. It reads nothing else for this, neither your language, your time zone, your position nor your network. The answer is kept on the device and is not sent to us.
+**Where Google Play cannot take a payment.** In Russia, Belarus and Iran, Blue Hour Full is a gift. To know whether it applies, the app asks Google Play at each start which country your Google account belongs to. It reads nothing else for this, neither your language, your time zone, your position nor your network. The answer is kept on the device and is not sent to us.
 
 ## Problem reports and the error log
 
