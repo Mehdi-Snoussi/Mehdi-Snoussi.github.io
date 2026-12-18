@@ -13,8 +13,8 @@ MAIL = 'apps.contact.supports@gmail.com'
 CHANNELS = [('YouTube', 'youtube', 'https://www.youtube.com/@carthage_studio_apps'), ('TikTok', 'tiktok', 'https://www.tiktok.com/@carthage_studio_apps'),
             ('Instagram', 'instagram', 'https://www.instagram.com/carthage_studio_apps/')]
 STUDIO = {'@type': 'Organization', 'name': 'Carthage Studio', 'url': SITE + '/', 'sameAs': [c[2] for c in CHANNELS]}
-NAMES = {'en': 'English', 'es': 'Español', 'pt': 'Português', 'fr': 'Français', 'de': 'Deutsch', 'id': 'Indonesia', 'ru': 'Русский', 'tr': 'Türkçe', 'it': 'Italiano', 'pl': 'Polski', 'ar': 'العربية'}
-BLOG = {'en': 'Blog', 'es': 'Blog (en inglés)', 'pt': 'Blog (em inglês)', 'fr': 'Blog (en anglais)', 'de': 'Blog (auf Englisch)', 'id': 'Blog (bahasa Inggris)', 'ru': 'Блог (на английском)',
+NAMES = {'ja': '日本語', 'en': 'English', 'es': 'Español', 'pt': 'Português', 'fr': 'Français', 'de': 'Deutsch', 'id': 'Indonesia', 'ru': 'Русский', 'tr': 'Türkçe', 'it': 'Italiano', 'pl': 'Polski', 'ar': 'العربية'}
+BLOG = {'ja': 'ブログ（英語）', 'en': 'Blog', 'es': 'Blog (en inglés)', 'pt': 'Blog (em inglês)', 'fr': 'Blog (en anglais)', 'de': 'Blog (auf Englisch)', 'id': 'Blog (bahasa Inggris)', 'ru': 'Блог (на английском)',
         'tr': 'Blog (İngilizce)', 'it': 'Blog (in inglese)', 'pl': 'Blog (po angielsku)', 'ar': 'المدونة (بالإنجليزية)'}
 e = html.escape
 attr = lambda s: e(s, quote=True)
