@@ -4,3 +4,5 @@ _*
 !_brand/
 # kept (and not published, for the same reason): the words and the builder of the legal pages
 !legal/_src/
+# kept (and not published, for the same reason): what the app pages share
+!_src/

@@ -11,6 +11,8 @@ page carries its own CSS and script.
 | `/apps/` | One column of the nine apps with their Play links, for the TikTok and Instagram bios; `?src=tiktok\|instagram\|youtube` tags the Play links so installs show their source in Play Console |
 | `/tt/`, `/ig/` | Short links for bios: redirect to `/apps/` with the platform tag |
 | `/blue-hour/` | Blue Hour for owners of Android head units, in seven languages (`es/`, `pt/`, `fr/`, `id/`, `ru/`, `ar/`). Built in `bluehour/page/`; never edit it here |
+| `/front-room/` | Front Room for Android tablets, in seven languages, with a clock any tablet can open (`clock/`) and a blog of eight articles (`blog/`). Built in `frontroom/page/`; never edit it here |
+| `_src/` | Not published: what the apps' page builders share (`kit.py`), how a build comes into the site (`bring.py`), the sitemap (`sitemap.py`) |
 | `/blue-hour/blog/` | Its blog: eight articles in English, wallpapers and boot logos to download. Built in `bluehour/page/blog/`; never edit it here |
 | `/blue-hour-now/` | Blue hour around the world, city by city: Blue Hour's own page, in its own design. Built in `bluehour/now/`; never edit it here |
 | `/legal/` | The legal centre: each app's privacy policy and terms, in that app's own design (see `legal/README.md`) |
