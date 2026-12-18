@@ -1,0 +1,29 @@
+/* An article: the text on the leaf, its sources in the margin beside the lines they support. */
+main { --text: 37em; }
+.sura { margin: 10px var(--edge) 0; background: var(--field); border: 1px solid var(--gold); outline: 2px solid var(--gold); outline-offset: 4px; padding: clamp(28px, 4vw, 60px) clamp(20px, 5vw, 90px); text-align: center; } .sura h1 { color: var(--fieldgold); max-width: 20em; margin: 0 auto; }
+.by { margin: 26px var(--edge) 0; text-align: center; color: var(--goldink); font-size: 18px; } .by time { margin-inline-end: 10px; }
+article { display: grid; grid-template-columns: minmax(0, var(--text)) 250px; column-gap: clamp(26px, 3.6vw, 62px); justify-content: center; padding: clamp(26px, 3vw, 46px) var(--edge) 20px; font-size: 21px; }
+article > * { grid-column: 1; } article > p { margin-top: 20px; } article h2 { margin-top: 52px; font-size: clamp(26px, 2.3vw, 35px); color: var(--red); } article h2 + p { margin-top: 10px; }
+article > .gloss { grid-column: 2; align-self: start; margin-top: 24px; } .gloss span { display: block; } .gloss span + span { margin-top: 10px; } .gloss span:target { background: var(--leaf); box-shadow: 0 0 0 6px var(--leaf); }
+sup { line-height: 0; font-size: .68em; } sup a { color: var(--red); text-decoration: none; padding: 6px 3px; font-weight: 700; }
+article > .fig { grid-column: 1 / -1; margin-top: 34px; } article > .cap { color: var(--goldink); font-size: 18px; margin-top: 14px; } article ol { padding-inline-start: 1.3em; margin-top: 16px; } article li { margin-top: 10px; padding-inline-start: 6px; } article li::marker { color: var(--red); font-weight: 700; }
+article .note { grid-column: 1; }
+
+.scroll { overflow-x: auto; } table { width: 100%; border-collapse: collapse; font-variant-numeric: lining-nums tabular-nums; border-block: 2px solid var(--gold); background: var(--leaf); } th, td { text-align: start; padding: 10px 16px; white-space: nowrap; } tbody tr { border-top: 1px solid var(--hair); } thead th { font-weight: 400; color: var(--goldink); font-size: 18px; } tbody th { font: 700 20px/1.4 var(--head); color: var(--green); }
+.white td svg { display: inline-block; vertical-align: -4px; margin-inline-end: 9px; } .white .not { color: var(--red); } .white .not svg { opacity: .35; }
+
+/* Dawn over New York: the later the star, the lighter the sky it stands in. */
+.dawns > div { display: grid; grid-template-columns: 15.5em 3em minmax(120px, 1fr) 3em 5.6em; gap: 16px; align-items: center; padding: 7px 0; border-top: 1px solid var(--hair); } .dawns > div:last-child { border-bottom: 1px solid var(--hair); } .dawns .sky { position: relative; height: 34px; background: linear-gradient(90deg, #101833, #26366B 45%, #7F84A6 76%, #E9C9A0); } .dawns .star { position: absolute; left: var(--x); top: 8px; margin: 0 0 0 -8px; color: #F7E3AA; filter: drop-shadow(0 0 2px #101833); } .dawns b, .dawns .isha { font-variant-numeric: lining-nums tabular-nums; } .dawns .deg, .dawns .isha { color: var(--goldink); }
+.roses { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 26px 18px; } .roses figure { margin: 0; text-align: center; } .roses svg { width: 100%; max-width: 150px; margin: 0 auto; display: block; } .roses text { font: 700 11px var(--head); fill: var(--goldink); } .roses figcaption { line-height: 1.3; margin-top: 8px; } .roses b { display: block; }
+.dhikr { background: var(--leaf); border: 1px solid var(--hair); padding: clamp(20px, 3vw, 40px); text-align: center; } .dhikr .ayah { font: 400 clamp(25px, 2.7vw, 37px)/2 var(--ar); } .dhikr p + p { margin-top: 10px; }
+article .unwan { margin: 4px 6px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; } article .unwan > :is(p, dl) { width: 100%; order: 2; } article .unwan #third { order: 1; font: 700 clamp(24px, 2.6vw, 38px)/1.35 var(--head); color: var(--fieldgold); margin-top: 18px; } article .unwan dl { margin: 18px 0; border-top: 1px solid #E8C87755; padding-top: 16px; } article .unwan dd { font-size: 24px; }
+
+.tell { margin: 34px var(--edge) 0; text-align: center; font-size: 18px; } .ours { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 22px 50px; border-top: 1px solid var(--hair); margin-top: 54px; } .ours p { max-width: 36em; margin-top: 6px; }
+.more { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--hair); } .more a { padding: 38px var(--edge) 44px; text-decoration: none; color: var(--ink); } .more a + a { border-inline-start: 1px solid var(--hair); } .more .star { margin-bottom: 12px; display: block; } .more strong { display: block; font: 700 26px/1.3 var(--head); color: var(--green); } .more a:hover strong { color: var(--red); } .more span { display: block; margin-top: 8px; }
+
+@media (max-width: 1060px) { article { display: block; max-width: 720px; margin: 0 auto; } article > .gloss { margin: 12px 0 0; } }
+@media (max-width: 880px) { article { font-size: 19px; } .sura, .by, .tell { margin-inline: 20px; } .roses { grid-template-columns: repeat(3, minmax(0, 1fr)); } .more { grid-template-columns: 1fr; } .more a + a { border: 0; border-top: 1px solid var(--hair); } .dawns > div { grid-template-columns: 1fr auto auto auto; gap: 4px 12px; } .dawns .sky { grid-column: 1 / -1; grid-row: 2; height: 24px; } .dawns .star { top: 3px; } }
+@media (max-width: 700px) { /* each row of a table becomes an entry: the name, and its days or hours under it */
+  table, tbody { display: block; } thead { display: none; } tbody tr { display: grid; grid-template-columns: repeat(2, 1fr); padding: 10px 12px 12px; } tbody th { grid-column: 1 / -1; padding: 0 0 3px; } td { padding: 1px 0; font-size: 18px; } .white tbody tr { grid-template-columns: repeat(3, 1fr); } .white td svg { display: none; } .white .not { white-space: normal; line-height: 1.25; }
+  .hours td:nth-of-type(odd)::before { content: attr(data-day) " "; color: var(--goldink); }
+}
