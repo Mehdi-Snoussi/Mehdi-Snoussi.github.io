@@ -66,8 +66,9 @@ main a, main button, main input { pointer-events: auto; }
 .small { position: absolute; bottom: 1.6vh; display: flex; gap: 1.2em; align-items: center; font: 400 max(11px, calc(var(--u) * 1.05))/1.3 var(--read); transition: opacity .25s; }
 .left .small { right: var(--edge); flex-direction: row-reverse; } .right .small { left: var(--edge); }
 .small button { white-space: nowrap; font-weight: 600; padding: .55em .9em; border-radius: .5em; background: var(--deep); }
+.social { display: flex; gap: .5em; } .social a { padding: .35em; line-height: 0; } .social svg { width: 1.7em; height: 1.7em; }
 .driving .foot, .driving .brand, .driving .small { opacity: 0; pointer-events: none; }
-.driving .foot a, .driving .foot button, .driving .small button { pointer-events: none; }
+.driving .foot a, .driving .foot button, .driving .small button, .driving .small a { pointer-events: none; }
 
 /* Held upright: the sign in the sky, the car low, the buttons in reach. */
 @media (max-aspect-ratio: 95/100) {
