@@ -127,3 +127,49 @@ def picture(src, dst, size=None, quality=82, box=None, **how):
 def write(path, text):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w', encoding='utf-8', newline='\n') as f: f.write(text)
+
+
+WIDTHS = (320, 340, 360, 375, 384, 390, 402, 412, 430, 480, 540, 600, 700, 768, 820, 881, 960, 1024, 1081, 1101, 1180, 1280, 1366, 1440, 1536, 1680, 1920)
+
+
+def settle(out, address):
+    """Stops the pages from jumping while they load (Google's layout shift). In every page of [out], served at /[address]/:
+    the fonts its first screen uses are asked for at once; and a part that a script fills, marked data-late, keeps the room it
+    will take, measured here at WIDTHS. The script ends the wait with removeAttribute('data-late'). Run it after the pages are
+    written: it adds its lines to their heads."""
+    import functools, http.server, threading
+    from concurrent.futures import ThreadPoolExecutor
+    from playwright.sync_api import sync_playwright
+
+    class Files(http.server.SimpleHTTPRequestHandler):
+        extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map, '.mjs': 'text/javascript', '.woff2': 'font/woff2'}
+        def translate_path(self, path): return super().translate_path(path[len(address) + 1:] or '/') if path.startswith(f'/{address}/') else os.path.join(out, 'nothing')
+        def log_message(self, *a): pass
+
+    class Server(http.server.ThreadingHTTPServer):
+        request_queue_size = 256
+        def handle_error(self, *a): pass  # the browser closed a connection: nothing to say
+
+    server = Server(('127.0.0.1', 0), functools.partial(Files, directory=out)); threading.Thread(target=server.serve_forever, daemon=True).start()
+    pages = [os.path.join(h, f) for h, _, fs in os.walk(out) for f in fs if f == 'index.html']; base = f'http://127.0.0.1:{server.server_address[1]}/{address}/'
+
+    def some(mine):
+        with sync_playwright() as p:
+            b = p.chromium.launch(channel='chrome')
+            for path in mine:
+                t = re.sub(r'<!-- settled -->.*?<!-- /settled -->\n', '', open(path, encoding='utf-8').read(), flags=re.S); late = 'data-late' in t; c = b.new_context(viewport={'width': 390, 'height': 800}, reduced_motion='reduce'); g = c.new_page()
+                g.goto(base + os.path.relpath(os.path.dirname(path), out).replace(os.sep, '/').strip('.') + '/', wait_until='load') if os.path.dirname(path) != out else g.goto(base, wait_until='load')
+                g.evaluate('document.fonts.ready'); fonts = g.evaluate("performance.getEntriesByType('resource').filter(r => r.name.endsWith('.woff2')).map(r => new URL(r.name).pathname)")[:3]
+                add = ''.join(f'<link rel="preload" href="{f}" as="font" type="font/woff2" crossorigin>\n' for f in fonts)
+                if late:
+                    g.wait_for_function("!document.querySelector('[data-late]')", timeout=15000); kept = re.search(r'id="([\w-]+)"[^>]*data-late', t)[1]; rules, last = '', None
+                    for w in WIDTHS:
+                        g.set_viewport_size({'width': w, 'height': 800 if w < 900 else 860}); g.wait_for_timeout(90); h = int(g.evaluate("id => Math.floor(document.getElementById(id).getBoundingClientRect().height)", kept))
+                        if h != last: r = f'#{kept}[data-late]{{min-height:{h}px}}'; rules += r if last is None else f'@media(min-width:{w}px){{{r}}}'; last = h
+                    add += f'<style>[data-late]{{visibility:hidden}}{rules}</style><noscript><style>[data-late]{{display:none}}</style></noscript>\n'
+                write(path, t.replace('</head>', f'<!-- settled -->\n{add}<!-- /settled -->\n</head>', 1)); c.close()
+            b.close()
+
+    n = 4
+    with ThreadPoolExecutor(n) as pool: list(pool.map(some, [pages[i::n] for i in range(n)]))
+    server.shutdown()

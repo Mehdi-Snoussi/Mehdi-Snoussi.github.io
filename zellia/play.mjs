@@ -5,11 +5,11 @@ const box = document.querySelector('#game'), T = JSON.parse(box.querySelector('s
 const wall = [...document.querySelectorAll('.dado path')], LEVELS = [[24, 6], [33, 8], [42, 10], [54, 12], [60, 13], [72, 14]], keep = (k, v) => { try { return v === undefined ? localStorage.getItem(k) : localStorage.setItem(k, v); } catch { return null; } };
 for (const [i, p] of wall.entries()) { p.dataset.glaze = p.getAttribute('fill'); p.dataset.at = (Math.sin(i * 12.9898) * 43758.5453) % 1; } const laid = wall.slice().sort((a, b) => a.getBBox().x + a.getBBox().width / 2 - b.getBBox().x - b.getBBox().width / 2);
 
-let level = Math.min(LEVELS.length - 1, +(keep('zellia-level') ?? 0)), game, n, cols, rows, busy = false, seed = Math.floor(Math.random() * 1e6);
+let level = Math.min(LEVELS.length - 1, +(keep('zellia-level') ?? 0)), game, n, cols, rows, busy = false, seed = 2026; // the first board is always the same, so the page knows its size before it is dealt
 const pic = k => `<img src="${new URL(`${k}.webp`, base)}" width="192" height="192" alt="" draggable="false">`, name = (i, f) => `${T.tile} ${game.board.kind[i] + 1}${f ? '' : ', ' + T.under}`;
 
 function start(next = 0) {
-  level = Math.max(0, Math.min(LEVELS.length - 1, level + next)); keep('zellia-level', level); const [tiles, kinds] = LEVELS[level]; n = tiles; game = new Play(deal(n, kinds, ++seed)); const s = game.board.slots; cols = Math.max(...s.map(p => p.x)) + 1; rows = Math.max(...s.map(p => p.y)) + 1; const x0 = Math.min(...s.map(p => p.x)), y0 = Math.min(...s.map(p => p.y)); cols -= x0; rows -= y0;
+  level = Math.max(0, Math.min(LEVELS.length - 1, level + next)); if (game) seed = Math.floor(Math.random() * 1e6); keep('zellia-level', level); const [tiles, kinds] = LEVELS[level]; n = tiles; game = new Play(deal(n, kinds, ++seed)); const s = game.board.slots; cols = Math.max(...s.map(p => p.x)) + 1; rows = Math.max(...s.map(p => p.y)) + 1; const x0 = Math.min(...s.map(p => p.x)), y0 = Math.min(...s.map(p => p.y)); cols -= x0; rows -= y0;
   const b = $('.board'); b.style.setProperty('--cols', cols); b.style.aspectRatio = `${cols}/${rows}`; b.innerHTML = s.map((p, i) => `<button type="button" data-i="${i}" style="left:${((p.x - x0) / cols) * 100}%;top:${((p.y - y0) / rows) * 100}%;z-index:${p.z + 1}">${pic(game.board.kind[i])}</button>`).join(''); show();
 }
 function show() {
@@ -26,4 +26,4 @@ async function take(b) {
 }
 $('.board').addEventListener('click', e => { const b = e.target.closest('button'); if (b) take(b); });
 $('[name=undo]').addEventListener('click', () => { if (!busy && game.undo()) show(); }); $('[name=new]').addEventListener('click', () => { if (!busy) start(game.won ? 1 : 0); });
-box.hidden = false; start(); window.zellia = { get game() { return game; } }; // for trying things out in the console
+box.removeAttribute('data-late'); start(); window.zellia = { get game() { return game; } }; // for trying things out in the console

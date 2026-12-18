@@ -42,4 +42,4 @@ $('[name=clear]').addEventListener('click', () => { board = board.map(() => []);
 $('[name=more]').addEventListener('click', () => { board = [...board, []]; edit(); });
 $('[name=less]').addEventListener('click', () => { const e = board.findLastIndex(t => !t.length); board = board.filter((_, i) => i !== (e < 0 ? board.length - 1 : e)); edit(); });
 $('[name=example]').addEventListener('click', () => { for (let s = Date.now() % 1e6; ; s++) { board = deal(7, 2, dice(s)); if (solve(board).shortest) break; } edit(); });
-box.hidden = false; edit(); new ResizeObserver(() => { if (!busy) (answer ? step() : rack.show(board)); }).observe(rack.el);
+box.removeAttribute('data-late'); edit(); new ResizeObserver(() => { if (!busy) (answer ? step() : rack.show(board)); }).observe(rack.el);

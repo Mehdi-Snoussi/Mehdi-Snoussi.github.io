@@ -41,4 +41,4 @@ box.addEventListener('click', async e => {
   else if (b.name === 'png') (await picture()).toBlob(p => save(p, 'mini-me.png')); else if (b.name === 'svg') save(new Blob([drawing(1024)], { type: 'image/svg+xml' }), 'mini-me.svg');
 });
 $('[name=edge]').addEventListener('change', e => { edge = e.target.checked; show(false); });
-const walker = new Walker(document.querySelector('#walker'), mini, T); box.hidden = false; show(); walker.start();
+const walker = new Walker(document.querySelector('#walker'), mini, T); box.removeAttribute('data-late'); show(); walker.start();

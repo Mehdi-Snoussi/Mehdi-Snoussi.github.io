@@ -20,4 +20,4 @@ box.addEventListener('click', e => {
   else if (b.name === 'any') { const pick = a => a[Math.floor(Math.random() * a.length)], g = all('[data-part=star] button').map(x => x.value), w = pick(Object.keys(RANGE)), star = pick(g.filter(c => c !== '#F1EBDD')); now = { ...now, wall: w, angle: Math.round(RANGE[w][0] + Math.random() * (RANGE[w][1] - RANGE[w][0])), star, small: pick(g.filter(c => c !== star)), between: Math.random() < 0.6 ? '#F1EBDD' : pick(g.filter(c => c !== star)) }; show(); }
 });
 $('[name=angle]').addEventListener('input', e => { now.angle = +e.target.value; show(); }); $('[name=hand]').addEventListener('input', e => { now.hand = +e.target.value; show(); });
-box.hidden = false; show();
+box.removeAttribute('data-late'); show();

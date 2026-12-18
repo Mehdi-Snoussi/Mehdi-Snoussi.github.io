@@ -57,6 +57,6 @@ canvas.addEventListener('keydown', e => {
 });
 for (const b of box.querySelectorAll('[name=again]')) b.addEventListener('click', () => { bin = new Bin(); wait = 0; rest = 0; dots = []; paint(); hud(); canvas.focus({ preventScroll: true }); });
 $('[name=numbers]').addEventListener('click', e => { numbers = !numbers; keep('cascade-numbers', numbers ? '1' : '0'); e.currentTarget.setAttribute('aria-pressed', numbers); paint(); }); $('[name=numbers]').setAttribute('aria-pressed', numbers);
-box.hidden = false; size(); hud(); addEventListener('resize', size); for (const i of [...body, ...line]) i.addEventListener('load', paint);
+box.removeAttribute('data-late'); size(); hud(); addEventListener('resize', size); for (const i of [...body, ...line]) i.addEventListener('load', paint);
 new IntersectionObserver(e => { seen = e[0].isIntersecting; }, { threshold: 0.05 }).observe(canvas); requestAnimationFrame(t => { last = t; frame(t); });
 window.cascade = { get bin() { return bin; } }; // for trying things out in the console

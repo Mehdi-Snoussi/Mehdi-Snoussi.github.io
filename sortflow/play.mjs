@@ -31,4 +31,4 @@ $('[name=again]').addEventListener('click', () => { if (busy) return; board = ma
 $('[name=new]').addEventListener('click', () => { if (busy) return; no += 1000; size = Math.min(8, size + 1); set(no, size); });
 $('[name=signs]').addEventListener('click', e => { rack.look.signs = !rack.look.signs; keep('sortflow-signs', rack.look.signs ? '1' : '0'); e.currentTarget.setAttribute('aria-pressed', rack.look.signs); show(); });
 $('[name=signs]').setAttribute('aria-pressed', rack.look.signs);
-box.hidden = false; set(no, size); new ResizeObserver(() => { if (!busy) show(); }).observe(rack.el);
+box.removeAttribute('data-late'); set(no, size); new ResizeObserver(() => { if (!busy) show(); }).observe(rack.el);

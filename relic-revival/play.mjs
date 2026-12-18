@@ -68,4 +68,4 @@ box.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; if (b.name === 'tool') { tool = b.value; say(); } else if (b.name === 'help') help(); else if (b.name === 'next') bring(shelf.next(now)); else if (b.name === 'pick' && !helping) bring(+b.value);
   else if (b.name === 'sound') { loud = !loud; b.setAttribute('aria-pressed', loud); play('shimmer', 0.4); }
 });
-Promise.all(['brush', 'sponge', 'swab', 'gold'].map(async t => { tools[t] = await load('relics/tool-' + t); })); box.hidden = false; stand(); bring(shelf.next()); window.relic = { get state() { return { now, phase, tool, share, gold: mend?.share, kept: shelf.kept }; } }; // for trying things out in the console
+Promise.all(['brush', 'sponge', 'swab', 'gold'].map(async t => { tools[t] = await load('relics/tool-' + t); })); document.querySelector('#table').removeAttribute('data-late'); stand(); bring(shelf.next()); window.relic = { get state() { return { now, phase, tool, share, gold: mend?.share, kept: shelf.kept }; } }; // for trying things out in the console
