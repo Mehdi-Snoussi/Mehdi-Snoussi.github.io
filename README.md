@@ -10,8 +10,11 @@ page carries its own CSS and script.
 | `/` (`index.html`) | Portfolio: services, the shelf of nine apps (each with its screens, version, Play, privacy and terms links), client work, FAQ, about, contact |
 | `/apps/` | One column of the nine apps with their Play links, for the TikTok and Instagram bios; `?src=tiktok\|instagram\|youtube` tags the Play links so installs show their source in Play Console |
 | `/tt/`, `/ig/` | Short links for bios: redirect to `/apps/` with the platform tag |
+| `/blue-hour/` | Blue Hour for owners of Android head units, in seven languages (`es/`, `pt/`, `fr/`, `id/`, `ru/`, `ar/`). Built in `bluehour/page/`; never edit it here |
 | `/blue-hour-now/` | Blue hour around the world, city by city: Blue Hour's own page, in its own design. Built in `bluehour/now/`; never edit it here |
 | `/legal/` | The legal centre: each app's privacy policy and terms, in that app's own design (see `legal/README.md`) |
+| `/sitemap.xml`, `/robots.txt` | For search engines. Built in `bluehour/page/` too: a new page of the site goes into its `OTHERS` list |
+| `/googlefcf996ae44529fcd.html` | Proves to Google Search Console that the site is ours; never delete it |
 | `/app-ads.txt` | AdMob's seller file; it must stay at the domain root |
 
 ## The apps

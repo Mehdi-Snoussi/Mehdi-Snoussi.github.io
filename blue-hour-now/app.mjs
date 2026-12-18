@@ -138,7 +138,6 @@ function sign() {
   for (const r of face.querySelectorAll('.next')) if (cut(r.firstChild)) r.querySelector('i')?.remove(); // the city matters, its country less
   for (const r of face.querySelectorAll('.next, .you')) if (cut(r.firstChild)) fit(r, 2.05, 1.4, r.firstChild);
   const c = shown().city;
-  document.title = c && !home ? me.say('share', { city: nameOf(c) }).replace(/[.。]$/, '') : 'Blue Hour';
   body.classList.toggle('right', !!c && left.has(c.cc)); body.classList.toggle('left', !c || !left.has(c.cc));
 }
 
@@ -192,6 +191,8 @@ function tick() {
 
 // ---- The foot, and the start ----
 
+if (me.lang !== 'en') document.title = me.say('line'); // in English the page's own title stands, the one a search shows
+if (['ar', 'es', 'fr', 'id', 'pt', 'ru'].includes(me.lang)) $('brand').href = `../blue-hour/${me.lang}/`;
 document.documentElement.lang = me.lang; document.documentElement.dir = me.rtl ? 'rtl' : 'ltr';
 $('line').textContent = me.say('line'); $('what').textContent = me.say('what'); $('credits').textContent = me.say('credits');
 const play = $('play');

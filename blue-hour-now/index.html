@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>It is always blue hour somewhere</title>
-<meta name="description" content="A road that follows blue hour around the world, city by city, with the minutes until it reaches yours.">
+<title>Blue hour now: where it is in the world and when it reaches you</title>
+<meta name="description" content="Where is it blue hour right now, and at what time is it blue hour where you are today? A road follows it around the world through 1,407 cities.">
 <meta name="theme-color" content="#0B1236">
 <link rel="canonical" href="https://mehdi-snoussi.github.io/blue-hour-now/">
 <meta property="og:type" content="website">
@@ -24,14 +24,14 @@
 <body class="left">
 <div id="road" aria-hidden="true"></div>
 <main>
-  <div class="brand"><img src="icon.png" alt="" width="48" height="48"><span dir="ltr">Blue Hour</span></div>
+  <a class="brand" id="brand" href="../blue-hour/"><img src="icon.png" alt="" width="48" height="48"><span dir="ltr">Blue Hour</span></a>
   <div class="pass" id="pass">
-    <section class="sign" id="sign" aria-live="polite"><div class="face" id="face"></div></section>
+    <section class="sign" id="sign" aria-live="polite"><div class="face" id="face"><p class="now">Blue hour is the few minutes after sunset and before sunrise when the sun stands four to six degrees under the horizon.</p></div></section>
   </div>
   <section class="foot">
-    <p class="line" id="line"></p>
-    <p class="what" id="what"></p>
-    <div class="act"><a class="go" id="play"></a><button class="send" id="send" type="button"></button></div>
+    <h1 class="line" id="line">It is always blue hour somewhere. This road follows it.</h1>
+    <p class="what" id="what">Blue Hour is a free home screen for Android car screens, and a live wallpaper for Android phones. There, the sky is the one outside your window.</p>
+    <div class="act"><a class="go" id="play" href="https://play.google.com/store/apps/details?id=com.carthage.bluehour">Get it on Google Play</a><button class="send" id="send" type="button">Send this sky</button></div>
   </section>
   <p class="small"><button id="roll" type="button"></button><span id="credits"></span></p>
 </main>
