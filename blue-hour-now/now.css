@@ -1,0 +1,86 @@
+@font-face { font-family: Saira; src: url(fonts/saira.woff2); font-display: swap; }
+@font-face { font-family: Barlow; src: url(fonts/barlow-regular.woff2); font-weight: 400; font-display: swap; }
+@font-face { font-family: Barlow; src: url(fonts/barlow-medium.woff2); font-weight: 500; font-display: swap; }
+@font-face { font-family: Barlow; src: url(fonts/barlow-semibold.woff2); font-weight: 600; font-display: swap; }
+@font-face { font-family: Tajawal; src: url(fonts/tajawal-regular.woff2); font-weight: 400; unicode-range: U+600-6FF, U+750-77F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: Tajawal; src: url(fonts/tajawal-medium.woff2); font-weight: 500; unicode-range: U+600-6FF, U+750-77F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: Tajawal; src: url(fonts/tajawal-bold.woff2); font-weight: 600 700; unicode-range: U+600-6FF, U+750-77F, U+FB50-FDFF, U+FE70-FEFF; }
+
+/* The app's own colours: its direction-sign blue, its lamp orange, its night. */
+:root {
+  --sign: #1B3C86; --deep: #0B1236; --lamp: #FF9F43; --ink: #F2F4F7; --onlamp: #1A1206; --post: #6C7FB4;
+  --read: Barlow, Tajawal, system-ui, sans-serif; --show: Saira, Tajawal, system-ui, sans-serif;
+  --u: min(1vw, 1.78vh); --edge: calc(var(--u) * 3);
+  /* The end of the road, where signs come from (the scene's own vanishing point). */
+  --vx: 41.3%; --vy: 52%;
+}
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; }
+body { overflow: hidden; background: var(--deep); color: var(--ink); font: 400 16px/1.4 var(--read); }
+button, input { font: inherit; color: inherit; border: 0; background: none; }
+button, a { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 3px solid var(--lamp); outline-offset: 3px; }
+body.right { --vx: 58.7%; }
+
+/* Until the scene is there, and where it cannot run: the same sky and ground, still. */
+#road { position: fixed; inset: 0; background: linear-gradient(var(--zenith, #0B1236), var(--horizon, #3B4E98) 52%, #14161D 52%); }
+main { position: fixed; inset: 0; pointer-events: none; }
+main a, main button, main input { pointer-events: auto; }
+
+.brand { position: absolute; top: calc(var(--u) * 2.4); display: flex; align-items: center; gap: calc(var(--u) * .9); font: 400 calc(var(--u) * 1.8)/1 var(--show); transition: opacity .25s; }
+.brand img { width: calc(var(--u) * 3); height: calc(var(--u) * 3); border-radius: calc(var(--u) * .7); display: block; }
+.left .brand { right: var(--edge); } .right .brand { left: var(--edge); }
+
+/* The sign stands on the verge the car is not on. */
+.pass { position: absolute; inset: 0; transform-origin: var(--vx) var(--vy); }
+.sign { position: absolute; top: 6vh; width: calc(var(--u) * 38); background: var(--sign); border-radius: var(--u); padding: calc(var(--u) * .45); }
+.sign::before, .sign::after { content: ""; position: absolute; top: 100%; width: calc(var(--u) * .75); height: 10vh; background: var(--post); }
+.sign::before { left: 16%; } .sign::after { right: 16%; }
+.left .sign, .left .foot { left: var(--edge); } .right .sign, .right .foot { right: var(--edge); }
+.face { border: calc(var(--u) * .28) solid var(--ink); border-radius: calc(var(--u) * .7); padding: calc(var(--u) * 1.1) calc(var(--u) * 1.5) calc(var(--u) * 1.2); }
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: calc(var(--u) * 1.4); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.row > :first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.city { font: 600 calc(var(--u) * 4.5)/1.14 var(--read); }
+.city > :first-child { overflow: visible; min-width: max-content; }
+.now { font: 500 calc(var(--u) * 1.75)/1.3 var(--read); margin: calc(var(--u) * .1) 0 calc(var(--u) * .9); }
+.next { font: 600 calc(var(--u) * 2.15)/1.42 var(--read); }
+.next i { font-style: normal; font-weight: 400; }
+.next button { font-weight: 600; background: var(--deep); border-radius: calc(var(--u) * .5); padding: 0 calc(var(--u) * 1); }
+.you { display: flex; width: 100%; justify-content: space-between; align-items: baseline; gap: calc(var(--u) * 1.4); margin-top: var(--u); background: var(--ink); color: var(--sign); border-radius: calc(var(--u) * .5);
+       padding: calc(var(--u) * .5) var(--u); font: 600 calc(var(--u) * 2.05)/1.3 var(--read); white-space: nowrap; text-align: start; font-variant-numeric: tabular-nums; }
+.you > :first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.find { margin-top: calc(var(--u) * .6); }
+.find input { width: 100%; background: var(--ink); color: var(--sign); font: 600 calc(var(--u) * 2.05)/1.3 var(--read); border-radius: calc(var(--u) * .5); padding: calc(var(--u) * .5) var(--u); }
+.find input::placeholder { color: var(--sign); opacity: .75; }
+.find button { display: flex; width: 100%; justify-content: space-between; gap: var(--u); text-align: start; font: 600 calc(var(--u) * 1.9)/1.5 var(--read); padding: 0 var(--u); border-radius: calc(var(--u) * .4); white-space: nowrap; }
+.find button i { font-style: normal; font-weight: 400; } .find button[aria-selected=true], .find button:hover { background: var(--deep); }
+.find p { font: 500 calc(var(--u) * 1.6)/1.35 var(--read); padding: calc(var(--u) * .5) var(--u) 0; }
+
+.foot { position: absolute; bottom: 6vh; width: calc(var(--u) * 38); transition: opacity .25s; }
+.line { font: 400 calc(var(--u) * 2.3)/1.24 var(--show); }
+.what { font: 400 calc(var(--u) * 1.5)/1.4 var(--read); margin-top: calc(var(--u) * .7); }
+.act { display: flex; gap: var(--u); margin-top: calc(var(--u) * 1.3); }
+.act > * { font: 600 calc(var(--u) * 1.6)/1 var(--read); padding: calc(var(--u) * 1.15) calc(var(--u) * 1.7); border-radius: calc(var(--u) * .6); white-space: nowrap; text-align: center; }
+.go { background: var(--lamp); color: var(--onlamp); } .send { background: var(--ink); color: var(--sign); }
+.small { position: absolute; bottom: 1.6vh; display: flex; gap: 1.2em; align-items: center; font: 400 max(11px, calc(var(--u) * 1.05))/1.3 var(--read); transition: opacity .25s; }
+.left .small { right: var(--edge); flex-direction: row-reverse; } .right .small { left: var(--edge); }
+.small button { white-space: nowrap; font-weight: 600; padding: .55em .9em; border-radius: .5em; background: var(--deep); }
+.driving .foot, .driving .brand, .driving .small { opacity: 0; pointer-events: none; }
+.driving .foot a, .driving .foot button, .driving .small button { pointer-events: none; }
+
+/* Held upright: the sign in the sky, the car low, the buttons in reach. */
+@media (max-aspect-ratio: 95/100) {
+  :root { --u: min(2.35vw, 1.1vh); --edge: 5vw; --vx: 31.2%; --vy: 50%; }
+  body.right { --vx: 68.8%; }
+  .sign, .left .sign, .right .sign { left: var(--edge); right: var(--edge); width: auto; top: 10.5vh; }
+  .sign::before, .sign::after { height: 6vh; }
+  .brand, .left .brand, .right .brand { left: var(--edge); right: auto; top: 3vh; font-size: calc(var(--u) * 2); }
+  .foot, .left .foot, .right .foot { left: 0; right: 0; bottom: 0; width: auto; padding: 1.8vh var(--edge) calc(1.6vh + env(safe-area-inset-bottom) + 2.4em); background: var(--deep); }
+  .what { display: none; } .line { font-size: calc(var(--u) * 2); } .act { margin-top: 1.4vh; }
+  .act > * { flex: 1; font-size: calc(var(--u) * 1.75); padding: calc(var(--u) * 1.6) calc(var(--u) * .4); }
+  .small, .left .small, .right .small { left: var(--edge); right: var(--edge); bottom: calc(.7vh + env(safe-area-inset-bottom)); flex-direction: row; justify-content: space-between; font-size: 11px; }
+  .small button { padding: .3em .8em; background: var(--sign); }
+}
+/* A low, wide car screen: the words give way to the sign. */
+@media (max-height: 520px) and (min-aspect-ratio: 95/100) { .what { display: none; } }
