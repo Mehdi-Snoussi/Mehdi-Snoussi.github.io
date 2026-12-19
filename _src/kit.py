@@ -143,7 +143,7 @@ def settle(out, address):
 
     class Files(http.server.SimpleHTTPRequestHandler):
         extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map, '.mjs': 'text/javascript', '.woff2': 'font/woff2'}
-        def translate_path(self, path): return super().translate_path(path[len(address) + 1:] or '/') if path.startswith(f'/{address}/') else os.path.join(out, 'nothing')
+        def translate_path(self, path): return super().translate_path(path[len(address) + 1:] or '/') if path.startswith(f'/{address}/') else os.path.join(ROOT, *[x for x in path.split('?')[0].split('/') if x and x != '..'])
         def log_message(self, *a): pass
 
     class Server(http.server.ThreadingHTTPServer):

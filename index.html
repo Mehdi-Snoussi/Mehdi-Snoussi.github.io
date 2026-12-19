@@ -19,6 +19,10 @@
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="/assets/fonts/plexmono-400.woff2" as="font" type="font/woff2" crossorigin />
 <style>
+/* Stand-ins with the measures of the real fonts, so that nothing moves when those arrive. */
+@font-face{font-family:'Archivo Stand-in';font-weight:400 500;src:local('Arial'),local('Helvetica Neue'),local('Roboto');size-adjust:98.30%;ascent-override:89.32%;descent-override:21.36%;line-gap-override:0.00%;unicode-range:U+20-17F,U+2010-2026}
+@font-face{font-family:'Archivo Stand-in';font-weight:600 700;src:local('Arial Bold'),local('Helvetica Neue Bold'),local('Roboto Bold');size-adjust:97.92%;ascent-override:89.66%;descent-override:21.45%;line-gap-override:0.00%;unicode-range:U+20-17F,U+2010-2026}
+@font-face{font-family:'Plex Stand-in';font-weight:400 600;src:local('Courier New'),local('Menlo');size-adjust:99.98%;ascent-override:102.52%;descent-override:27.50%;line-gap-override:0.00%;unicode-range:U+20-17F,U+2010-2026}
 @font-face{font-family:'Archivo';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/archivo.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/plexmono-400.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/plexmono-500.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
@@ -28,8 +32,8 @@
   --ink:#14161A; --ink-2:#4E545C; --ink-3:#63686F;
   --rule:#C4C7BF; --hair:#D4D6CF;
   --signal:#1A33DC; --signal-2:#0E1F97; --ok:#0B7A45;
-  --sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --sans:"Archivo","Archivo Stand-in",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono","Plex Stand-in",ui-monospace,SFMono-Regular,Menlo,monospace;
   --maxw:1180px; --gut:26px;
 }
 *{margin:0;padding:0;box-sizing:border-box}

@@ -16,6 +16,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2314161A'/%3E%3Crect x='8' y='8' width='84' height='84' fill='none' stroke='%231A33DC' stroke-width='5'/%3E%3Ctext x='50' y='68' font-family='monospace' font-size='52' font-weight='700' fill='%23E7E8E2' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+/* Stand-ins with the measures of the real fonts, so that nothing moves when those arrive. */
+@font-face{font-family:'Archivo Stand-in';font-weight:400 500;src:local('Arial'),local('Helvetica Neue'),local('Roboto');size-adjust:98.30%;ascent-override:89.32%;descent-override:21.36%;line-gap-override:0.00%;unicode-range:U+20-17F,U+2010-2026}
+@font-face{font-family:'Archivo Stand-in';font-weight:600 700;src:local('Arial Bold'),local('Helvetica Neue Bold'),local('Roboto Bold');size-adjust:97.92%;ascent-override:89.66%;descent-override:21.45%;line-gap-override:0.00%;unicode-range:U+20-17F,U+2010-2026}
 @font-face{font-family:'Archivo';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/archivo.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 /* /apps/ — the link in the TikTok and Instagram bios. One column, made for
    a phone opened from a short: each app's own icon carries its colour, the
@@ -24,7 +27,7 @@
 :root{
   --paper:#E7E8E2; --card:#F3F4EF; --ink:#14161A; --ink-2:#4E545C; --ink-3:#63686F;
   --rule:#C4C7BF; --hair:#D4D6CF; --signal:#1A33DC;
-  --sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sans:"Archivo","Archivo Stand-in",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
