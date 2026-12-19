@@ -9,7 +9,7 @@ const door = $('.door'), move = $('.moves');
 function draw() {
   const d = new Date(), t = face(d, set.twelve), dark = night(d, set.night), [x, y] = drift(d);
   $('.time').textContent = t; $('.time').classList.toggle('long', t.length > 4);
-  $('.date').textContent = d.toLocaleDateString(navigator.language, { weekday: 'long', day: 'numeric', month: 'long' });
+  $('.date').textContent = d.toLocaleDateString(root.lang === 'en' ? navigator.language : root.lang === 'ar' ? 'ar-u-nu-latn' : root.lang, { weekday: 'long', day: 'numeric', month: 'long' });
   root.dataset.door = set.door; root.classList.toggle('dark', dark); move.style.translate = `${x}px ${y}px`;
   for (const b of all('.paints button')) b.setAttribute('aria-pressed', b.value === set.door);
   for (const b of all('[name=night]')) b.setAttribute('aria-pressed', b.value === set.night);
@@ -26,21 +26,21 @@ for (const b of all('[name=hours]')) b.addEventListener('click', () => { set.twe
 let lock = null;
 const stay = $('#stay');
 async function hold() {
-  if (!('wakeLock' in navigator)) { stay.textContent = 'This browser can’t keep the screen on. Set the tablet’s screen timeout to the longest it has.'; return; }
+  if (!('wakeLock' in navigator)) { stay.textContent = stay.dataset.cant; return; }
   try {
     lock = await navigator.wakeLock.request('screen');
-    stay.textContent = 'The screen will stay on while this page is open.';
+    stay.textContent = stay.dataset.stays;
     lock.addEventListener('release', () => { lock = null; });
-  } catch { stay.textContent = 'Touch the door once, and the screen will stay on.'; }
+  } catch { stay.textContent = stay.dataset.touch; }
 }
 hold();
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { draw(); if (!lock) hold(); } });
 
-const full = $('#full'), can = document.fullscreenEnabled || document.webkitFullscreenEnabled;
+const full = $('#full'), enter = full.textContent, can = document.fullscreenEnabled || document.webkitFullscreenEnabled;
 if (!can) full.hidden = true;
 const isFull = () => document.fullscreenElement ?? document.webkitFullscreenElement;
 full.addEventListener('click', () => isFull() ? (document.exitFullscreen ?? document.webkitExitFullscreen).call(document) : (door.requestFullscreen ?? door.webkitRequestFullscreen).call(door));
-for (const e of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(e, () => { full.textContent = isFull() ? 'Leave full screen' : 'Full screen'; });
+for (const e of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(e, () => { full.textContent = isFull() ? full.dataset.leave : enter; });
 
 // Nobody near: only the door.
 let idle;
