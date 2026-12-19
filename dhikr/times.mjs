@@ -4,7 +4,7 @@
 const R = Math.PI / 180, MIN = 6e4, DAY = 864e5;
 const turn = a => a - 360 * Math.floor(a / 360), one = a => a - Math.floor(a), half = a => (a >= -180 && a <= 180 ? a : a - 360 * Math.round(a / 360));
 
-function sunOf(jd) {
+export function sunOf(jd) {
   const T = (jd - 2451545) / 36525, l0 = turn(280.4664567 + 36000.76983 * T + 0.0003032 * T * T), lp = turn(218.3165 + 481267.8813 * T);
   const node = turn(125.04452 - 1934.136261 * T + 0.0020708 * T * T + T ** 3 / 450000), M = turn(357.52911 + 35999.05029 * T - 0.0001537 * T * T) * R;
   const C = (1.914602 - 0.004817 * T - 0.000014 * T * T) * Math.sin(M) + (0.019993 - 0.000101 * T) * Math.sin(2 * M) + 0.000289 * Math.sin(3 * M);
