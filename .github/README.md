@@ -5,7 +5,7 @@ The pages of <https://mehdi-snoussi.github.io>: Mehdi Snoussi's portfolio and th
 ## Privacy: what happens when you visit
 
 The site counts its visits with [GoatCounter](https://www.goatcounter.com), a small open source counter, to see which pages
-people open and whether they go on to Google Play. It is not switched on yet (21 December 2026).
+people open and whether they go on to Google Play. It has been on since 21 December 2026.
 
 It sets no cookie and keeps no profile. When you open a counted page, your browser tells GoatCounter:
 
