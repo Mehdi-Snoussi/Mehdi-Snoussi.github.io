@@ -1,0 +1,55 @@
+@font-face { font-family: Anybody; src: url(/front-room/fonts/anybody.woff2); font-weight: 400 900; font-stretch: 100% 150%; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(/front-room/fonts/atkinson.woff2); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: Alexandria; src: url(/front-room/fonts/alexandria.woff2); font-weight: 400 900; font-display: swap; unicode-range: U+600-6FF, U+750-77F, U+FB50-FDFF, U+FE70-FEFF; }
+
+/* The app's rules: one ink and no grey, nothing underlined, what is chosen is filled (lib/core/theme/doors.dart). */
+:root { --paint: #FFC42E; --on: #17140C; --stud: #17140C; --ink: #17140C; --wall: #FFFFFF; --night: #12142A; --lamp: #C19438;
+  --show: Anybody, Alexandria, sans-serif; --read: Atkinson, Alexandria, system-ui, sans-serif; --edge: clamp(22px, 5.2vw, 100px); }
+[data-door=yellow] { --paint: #FFC42E; --on: #17140C; --stud: #17140C; } [data-door=blue] { --paint: #1463B4; --on: #FFFFFF; --stud: #0A1322; } [data-door=green] { --paint: #1F6B4A; --on: #FFFFFF; --stud: #08170F; }
+[data-door=red] { --paint: #A63A24; --on: #FFFFFF; --stud: #1F0A06; } [data-door=white] { --paint: #FFFFFF; --on: #17140C; --stud: #17140C; } [data-door=iron] { --paint: #17140C; --on: #FFC42E; --stud: #FFC42E; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--wall); color: var(--ink); font: 400 20px/1.55 var(--read); }
+a { color: inherit; text-decoration: none; } img { display: block; max-width: 100%; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1, h2, h3, .label { font-family: var(--show); font-weight: 800; font-stretch: 125%; } [lang=ar] :is(h1, h2, h3, .label) { font-stretch: 100%; }
+h2 { font-size: clamp(27px, 3.5vw, 54px); line-height: 1.1; text-wrap: balance; } p { text-wrap: pretty; }
+.btn { display: inline-block; font: 800 18px/1 var(--show); font-stretch: 110%; padding: 19px 24px; background: var(--ink); color: var(--wall); border: 2px solid var(--ink); }
+.btn.open { background: none; color: var(--ink); }
+
+/* The nail heads round a closed door. */
+.studs { background-image: radial-gradient(circle, var(--nail, var(--stud)) 3px, #0000 3.6px), radial-gradient(circle, var(--nail, var(--stud)) 3px, #0000 3.6px), radial-gradient(circle, var(--nail, var(--stud)) 3px, #0000 3.6px), radial-gradient(circle, var(--nail, var(--stud)) 3px, #0000 3.6px);
+  background-size: 34px 34px; background-position: 0 0, 0 100%, 0 0, 100% 0; background-repeat: round no-repeat, round no-repeat, no-repeat round, no-repeat round; background-color: var(--paint); color: var(--on); }
+
+/* The door, then the room behind it: the paint draws back into the two wheels of the app. */
+.porch { position: relative; } .stage { position: relative; min-height: 100vh; min-height: 100svh; overflow: hidden; background: var(--wall); }
+.door { position: relative; z-index: 2; min-height: 100vh; min-height: 100svh; padding: clamp(44px, 6vh, 64px) max(var(--edge), 42px) clamp(44px, 6vh, 60px); display: flex; flex-direction: column; }
+.door .head { display: flex; justify-content: space-between; align-items: center; gap: 16px 30px; flex-wrap: wrap; } .door .date { font: 800 clamp(19px, 2.2vw, 34px)/1.2 var(--show); font-stretch: 110%; }
+.paints { display: flex; align-items: center; gap: 10px; font-size: 17px; white-space: nowrap; } .paints button { width: 34px; height: 34px; border-radius: 50%; border: 3px solid var(--on); background: var(--c); cursor: pointer; padding: 0; } .paints button[aria-pressed=true] { box-shadow: 0 0 0 4px var(--paint), 0 0 0 7px var(--on); } .paints span { margin-inline-end: 6px; }
+.time { flex: 1; display: flex; align-items: center; font: 900 min(27.5vw, 55svh)/.8 var(--show); font-stretch: 150%; letter-spacing: -.035em; white-space: nowrap; direction: ltr; font-variant-numeric: lining-nums; } .time.long { font-size: min(21.5vw, 55svh); } [dir=rtl] .time { justify-content: flex-end; }
+.slate { border-top: 3px solid currentColor; padding-top: 20px; display: flex; justify-content: space-between; align-items: end; gap: 22px 60px; flex-wrap: wrap; }
+.slate h1 { font: 800 clamp(24px, 2.5vw, 40px)/1.15 var(--read); } .slate p { margin-top: 6px; } .slate .btn { background: var(--on); color: var(--paint); border-color: var(--on); } .slate .go { text-align: center; } .slate .go small { display: block; font-size: 16px; margin-top: 8px; }
+.room { display: none; }
+.opens .porch { height: 240vh; height: 240svh; } .opens .stage { position: sticky; top: 0; height: 100vh; height: 100svh; } .opens .door { position: absolute; inset: 0; }
+.opens .room { display: block; position: absolute; left: 0; top: 50%; width: 100%; height: auto; transform: translateY(-50%); } .opens .room.up { display: none; }
+@media (max-aspect-ratio: 1/1) { .opens .room.wide { display: none; } .opens .room.up { display: block; } }
+
+main:not(.read) > section { padding: clamp(60px, 8vw, 120px) var(--edge); } .dots { background: radial-gradient(circle, var(--ink) 1.6px, #0000 2.1px) 0 0 / 12px 5px repeat-x; background-repeat: round no-repeat; }
+.say { font: 700 clamp(25px, 2.9vw, 44px)/1.28 var(--read); max-width: 27em; } .first { padding-bottom: clamp(30px, 4vw, 60px) !important; }
+.pair { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 34px clamp(34px, 6vw, 110px); align-items: center; } .pair.turn > div { order: 2; } .pair p { margin-top: 18px; max-width: 34em; } .pair img { width: 100%; height: auto; border: 9px solid var(--ink); border-radius: 20px; }
+.cite { font-size: 16px; }
+.nightly { background: var(--night); color: var(--lamp); } .nightly img { border-color: #05060F; }
+.things { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(34px, 6vw, 110px); } .things div { padding: 30px 0 34px; } h3 { font-size: 23px; line-height: 1.2; } .things p { margin-top: 10px; max-width: 34em; }
+.how { background: var(--paint); color: var(--on); } ol { list-style: none; padding: 0; counter-reset: n; } .how li { counter-increment: n; display: grid; grid-template-columns: 62px 1fr; font-size: 23px; line-height: 1.42; padding-bottom: 24px; } .how li::before { content: counter(n); font: 900 44px/1 var(--show); font-stretch: 130%; } .how p { margin: 12px 0 0 62px; max-width: 36em; } [dir=rtl] .how p { margin: 12px 62px 0 0; } .how .pair { align-items: start; }
+.price ul { list-style: none; padding: 0; margin-top: 14px; } .price li { padding: 9px 0; background: radial-gradient(circle, var(--ink) 1.6px, #0000 2.1px) 0 100% / 12px 5px repeat-x; } .price .pair { align-items: start; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 46px; } .price .week { margin: 40px 0 24px; font-weight: 700; }
+dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px clamp(34px, 6vw, 110px); margin-top: 46px; } dt { font: 800 22px/1.3 var(--read); } dd { margin: 8px 0 0; }
+.try { min-height: 62vh; display: flex; flex-direction: column; justify-content: center; align-items: start; } .try p { margin: 16px 0 26px; max-width: 30em; } .try .btn { background: var(--on); color: var(--paint); border-color: var(--on); } [data-door=iron] .try.studs, [data-door=iron] .how { color: var(--on); }
+.reads ul { list-style: none; padding: 0; margin-top: 34px; columns: 2; column-gap: clamp(34px, 6vw, 110px); } .reads li { break-inside: avoid; padding: 13px 0 15px; font-weight: 700; line-height: 1.35; background: radial-gradient(circle, var(--ink) 1.6px, #0000 2.1px) 0 100% / 12px 5px repeat-x; }
+.reads a:hover, footer a:hover { background: var(--ink); color: var(--wall); box-shadow: 0 0 0 5px var(--ink); } footer a:hover { background: var(--wall); color: var(--ink); box-shadow: 0 0 0 5px var(--wall); }
+[dir=rtl] .social { justify-content: flex-end; }
+.name p { max-width: 36em; margin-top: 16px; }
+footer { background: var(--ink); color: var(--wall); padding: 44px var(--edge) 60px; display: grid; gap: 22px; font-weight: 700; font-size: 18px; } footer nav { display: flex; flex-wrap: wrap; gap: 10px 28px; } footer [aria-current] { background: var(--wall); color: var(--ink); box-shadow: 0 0 0 5px var(--wall); } .social a { display: inline-flex; align-items: center; gap: 10px; }
+
+@media (max-width: 860px) {
+  body { font-size: 18px; } .pair, .things, dl, .price .pair { grid-template-columns: 1fr; } .pair.turn > div { order: 0; } .reads ul { columns: 1; } .how li { font-size: 20px; grid-template-columns: 48px 1fr; } .how li::before { font-size: 34px; } .how p { margin-inline-start: 48px !important; } .pair img { border-width: 6px; border-radius: 14px; }
+  .slate .go { text-align: start; } .time { font-size: 25vw; } .time.long { font-size: 19vw; } .paints { gap: 8px; } .paints button { width: 28px; height: 28px; }
+}

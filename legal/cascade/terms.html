@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of service for Cascade</title>
+<meta name="description" content="The terms for playing Cascade: it is free with ads, one payment removes them, coins are earned and never sold, and Tunisian law applies.">
+<meta name="theme-color" content="#141A2E">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="../../assets/apps/cascade.webp">
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(../fonts/BricolageGrotesque-Regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Bricolage Grotesque";src:url(../fonts/BricolageGrotesque-SemiBold.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Bricolage Grotesque";src:url(../fonts/BricolageGrotesque-ExtraBold.woff2) format("woff2");font-weight:800;font-style:normal;font-display:swap}
+/* What every legal page shares: how it reads. How it looks is each app's theme.css. */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:1.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--size,1.0625rem)/var(--lead,1.62) var(--body);overflow-wrap:break-word}
+img{max-width:100%;display:block}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--focus,var(--link));outline-offset:3px}
+.skip{position:absolute;left:-999rem}
+.skip:focus{left:1rem;top:1rem;z-index:9;background:var(--bg);color:var(--ink);padding:.5rem .8rem}
+.top,.head,main,.foot{max-width:var(--measure,43rem);margin-inline:auto;padding-inline:1.125rem}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem 1.25rem;flex-wrap:wrap;padding-block:1rem .9rem;font-size:.95rem}
+.top .pages{display:flex;gap:1.15rem;flex-wrap:wrap}
+.top [aria-current]{color:var(--ink);font-weight:700;text-decoration:none}
+h1,h2,h3{font-family:var(--title);line-height:1.18;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,2.8rem)}
+h2{font-size:1.42rem}
+h3{font-size:1.1rem;margin-top:1.6rem}
+p,ul,table{margin:.85rem 0 0}
+ul{padding-left:1.15rem}
+li+li{margin-top:.42rem}
+strong{font-weight:700}
+article section{margin-top:2.7rem}
+.summary{margin-top:2.2rem}
+.contents{margin-top:2.4rem}
+.contents ol{margin:.7rem 0 0;padding-left:1.5rem;columns:2 15rem;column-gap:2.5rem}
+.contents li{break-inside:avoid}
+.contents li+li{margin-top:.28rem}
+.note{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.96rem;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:.62rem .9rem .62rem 0;border-top:1px solid var(--rule);font-weight:400}
+th:last-child,td:last-child{padding-right:0}
+thead th{border-top:0;font-weight:700;padding-top:0}
+tbody th{font-weight:700}
+@media (max-width:42rem){
+  table,tbody,tr,th,td{display:block}
+  thead{position:absolute;left:-999rem}
+  tr{border-top:1px solid var(--rule);padding:.75rem 0 .8rem}
+  .summary h2+table tbody tr:first-child{border-top:0}
+  th,td{border:0;padding:0}
+  tbody th{font-size:1.02rem}
+  td{margin-top:.3rem}
+  td::before{content:attr(data-th) ": ";font-weight:700}
+}
+.foot{margin-top:3.6rem;padding-block:1.4rem 3.2rem;border-top:1px solid var(--rule);font-size:.95rem}
+.foot p{margin:0 0 .55rem}
+.foot .links{display:flex;flex-wrap:wrap;gap:.3rem 1.25rem}
+.foot .colophon{color:var(--muted);margin-top:1rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{
+  :root{--bg:#fff;--ink:#000;--muted:#333;--link:#000;--rule:#999}
+  body{background:#fff!important;color:#000;font-size:10.5pt}
+  .top,.skip,.contents,.head .deco,.switch{display:none!important}
+  .head,main,.foot{max-width:none;padding:0}
+  *{background-image:none!important;box-shadow:none!important;text-shadow:none!important}
+  .head *,.summary,.summary *{background:#fff!important;color:#000!important}
+  h2,h3{break-after:avoid}
+  tr,li{break-inside:avoid}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:8.5pt}
+}
+
+/* Cascade: lib/ui/riso.dart, a risograph print at night. Flat inks on navy paper, a halftone screen for
+   shading, and a second ink printed a few pixels off where other games put a glow. The summary is one
+   Riso.block (a hard offset block of ink behind it); section numbers are orbs printed flat, one ink each. */
+:root{--bg:#141A2E;--deep:#0E1324;--panel:#1E2742;--edge:#27324F;--ink:#F4EEDC;--muted:#B9BED3;--link:#5FD9CD;
+  --pink:#FF5C9E;--yellow:#FFD23F;--teal:#2EC4B6;--blue:#5B8CFF;--off:#070A14;--rule:rgba(244,238,220,.17);--focus:#FFD23F;
+  --body:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--title:var(--body);--size:1.06rem;--lead:1.62}
+.print{padding-top:.8rem}
+.app{margin:0;display:flex;align-items:center;gap:.7rem;font-weight:600;line-height:1.25}
+.app img{border-radius:10px;flex:none}
+h1{margin-top:1.4rem;font-weight:800;font-size:clamp(2.5rem,10vw,3.7rem);line-height:1.02;color:var(--yellow);text-shadow:3px 3px 0 var(--pink)}
+.dates{margin:1.1rem 0 0;color:var(--muted)}
+.screen{height:30px;margin-top:1.5rem;
+  background:radial-gradient(circle,var(--pink) 0 3.1px,transparent 3.4px) 0 0/10px 10px,radial-gradient(circle,var(--pink) 0 3.1px,transparent 3.4px) 5px 5px/10px 10px;
+  -webkit-mask:linear-gradient(90deg,#000 0,rgba(0,0,0,.55) 45%,transparent 92%);mask:linear-gradient(90deg,#000 0,rgba(0,0,0,.55) 45%,transparent 92%)}
+h2{font-weight:800;font-size:1.42rem;letter-spacing:-.01em}
+h3{font-weight:600}
+strong{font-weight:600;color:#fff}
+.summary{margin-top:2rem;background:var(--panel);border:1.5px solid var(--edge);border-radius:14px;box-shadow:5px 5px 0 var(--off);padding:1.25rem 1.2rem 1.3rem}
+.summary h2{color:var(--yellow)}
+.summary tbody th{color:var(--ink);font-weight:600}
+thead th{color:var(--muted);font-weight:600;font-size:.9rem}
+article h2{display:flex;align-items:center;gap:.65rem}
+.n{flex:none;display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--c,var(--pink));
+  color:#141A2E;font-weight:800;font-size:.95rem;box-shadow:2.5px 2.5px 0 var(--off)}
+article section:nth-of-type(4n+2) .n{--c:var(--yellow)}
+article section:nth-of-type(4n+3) .n{--c:var(--teal)}
+article section:nth-of-type(4n) .n{--c:var(--blue)}
+.contents a{text-decoration:none}
+.contents a:hover{text-decoration:underline}
+.contents li::marker{color:var(--muted);font-weight:600}
+ul{list-style:none;padding-left:0}
+article li,.summary li{position:relative;padding-left:1.25rem}
+article li::before,.summary li::before{content:"";position:absolute;left:.05rem;top:.62em;width:.5rem;height:.5rem;border-radius:50%;background:var(--teal)}
+.note{border-left:3px solid var(--pink);padding-left:.85rem}
+.foot{color:var(--ink)}
+@media (max-width:42rem){.summary{padding-inline:1rem}}
+
+</style>
+</head>
+<body class="terms">
+<a class="skip" href="#main">Skip to the text</a>
+<nav class="top" aria-label="Legal pages">
+<a href="../index.html">All nine apps</a>
+<span class="pages"><a href="privacy.html">Privacy</a><a href="terms.html" aria-current="page">Terms</a></span>
+</nav>
+<header class="head">
+<div class="print">
+<p class="app"><img src="../../assets/apps/cascade.webp" alt="" width="40" height="40"><span>Ball Merge Drop: Cascade</span></p>
+<h1>Terms of service</h1>
+<p class="dates">In force since 18 June 2026. Last changed 25 November 2026. Published by Carthage Studio.</p>
+<div class="screen deco" aria-hidden="true"></div>
+</div>
+</header>
+<main id="main">
+<section class="summary" aria-labelledby="sum">
+<h2 id="sum">In short</h2>
+<ul><li>Cascade is free, with ads. “Remove ads” is one payment and never renews.</li><li>Coins are earned by playing. They are not sold and cannot become money.</li><li>You play without an account, and your save is on your phone.</li><li>Google Play decides refunds.</li><li>Tunisian law applies; your own country’s consumer law still protects you.</li></ul>
+</section>
+<nav class="contents" aria-labelledby="con">
+<h2 id="con">On this page</h2>
+<ol><li><a href="#s1">Agreeing to these terms</a></li><li><a href="#s2">What you may do with Cascade</a></li><li><a href="#s3">The game and its events</a></li><li><a href="#s4">No account</a></li><li><a href="#s5">Ads</a></li><li><a href="#s6">The purchase, coins and refunds</a></li><li><a href="#s7">Fair play</a></li><li><a href="#s8">Who can play</a></li><li><a href="#s9">No warranty</a></li><li><a href="#s10">Limit of our liability</a></li><li><a href="#s11">Changes and ending</a></li><li><a href="#s12">Law that applies</a></li><li><a href="#s13">Contact</a></li></ol>
+</nav>
+<article>
+<section id="s1"><h2><span class="n">1</span> Agreeing to these terms</h2>
+<p>Ball Merge Drop: Cascade is published by Carthage Studio (Mehdi Snoussi), in Tunisia. When you install or play it, you agree to these terms with us. If you disagree with them, the way out is to uninstall the game. Downloads and payments also fall under Google Play’s terms.</p>
+</section>
+<section id="s2"><h2><span class="n">2</span> What you may do with Cascade</h2>
+<p>You may install Cascade on Android devices you own or control, and play it for yourself. You may not sell or transfer that permission, put the game on other stores, take it apart to copy it, or hand on an altered version, except as far as the law allows this in spite of a licence. If you break these terms, we can end the permission.</p>
+</section>
+<section id="s3"><h2><span class="n">3</span> The game and its events</h2>
+<p>The game, its artwork, its sounds and its orb skins are the publisher’s. Each run is made on your phone for your own play.</p>
+<p>Events, for instance Halloween Night, start and stop on set dates. A skin you win during one is yours to keep when it is over.</p>
+</section>
+<section id="s4"><h2><span class="n">4</span> No account</h2>
+<p>You never sign up. Your score, coins, skins and settings are saved on your phone, and they go if you uninstall the game or clear its data. We hold no copy and cannot restore them, though Android’s backup may. “Restore Purchases” in Settings brings back Remove ads.</p>
+</section>
+<section id="s5"><h2><span class="n">5</span> Ads</h2>
+<p>Ads from Google AdMob pay for the free game. If you play it, you will see them. Videos are never forced on you.</p>
+</section>
+<section id="s6"><h2><span class="n">6</span> The purchase, coins and refunds</h2>
+<p>Cascade sells one thing through Google Play, at a price shown before you confirm: “Remove ads”, which ends every ad in the game, the optional videos included. Since version 1.3.5, what a video gave is then yours without one: one Continue in a run, the doubled coins, the run’s bomb and the daily reward’s double. You pay once. It is not a subscription.</p>
+<p>Coins come only from playing. They have no value outside the game and cannot be bought, sold or cashed in.</p>
+<p>For a refund, Google Play applies <a href="https://support.google.com/googleplay/answer/2479637">its refund policy</a>. We will back a fair request, but the decision is Google’s. If you are in the EU or the UK, these terms leave your statutory rights over digital purchases as they are.</p>
+</section>
+<section id="s7"><h2><span class="n">7</span> Fair play</h2>
+<ul><li>Keep to the law of the country you are in.</li><li>Leave the game’s code, its save and its purchase untampered.</li></ul>
+</section>
+<section id="s8"><h2><span class="n">8</span> Who can play</h2>
+<p>Cascade suits a general audience. Children should have a parent’s agreement before they play.</p>
+</section>
+<section id="s9"><h2><span class="n">9</span> No warranty</h2>
+<p>Cascade comes “as is” and “as available”. We repair faults we learn of, but give no guarantee that the game will be free of them or will work on every device.</p>
+</section>
+<section id="s10"><h2><span class="n">10</span> Limit of our liability</h2>
+<p>As far as the law permits, we accept no liability for indirect or consequential loss or for a lost save, and our whole liability for any claim stops at the amount you paid us in the twelve months before it.</p>
+<p>Where the law forbids such a limit, it does not apply, and nothing here cuts into the rights consumer law gives you in your country.</p>
+</section>
+<section id="s11"><h2><span class="n">11</span> Changes and ending</h2>
+<p>These terms may change as the game does. We change the date at the top of the page, and say so in the game or in its Google Play notes when a change matters. If you go on playing, you accept the new terms.</p>
+<p>You are free to stop at any time: uninstall the game. We may end your permission if these terms are broken.</p>
+</section>
+<section id="s12"><h2><span class="n">12</span> Law that applies</h2>
+<p>The law of Tunisia, the publisher’s country, governs these terms. Consumers keep the mandatory protection of their own country’s law and can use their local courts where that law gives them the right.</p>
+</section>
+<section id="s13"><h2><span class="n">13</span> Contact</h2>
+<p>Carthage Studio (Mehdi Snoussi), Tunisia. <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a></p>
+</section>
+</article>
+</main>
+<footer class="foot">
+<p>Cascade is published by Carthage Studio (Mehdi Snoussi), Tunisia. Write to <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a>.</p>
+<p class="links"><a href="privacy.html">Privacy policy</a><a href="../index.html">All nine apps</a><a href="https://play.google.com/store/apps/details?id=com.carthage.cascade">Cascade on Google Play</a></p>
+<p class="colophon">Set in Bricolage Grotesque, the game's own face, in its four inks on its night paper. The title is printed twice, a little out of register, as the game prints its name.</p>
+</footer>
+
+</body>
+</html>

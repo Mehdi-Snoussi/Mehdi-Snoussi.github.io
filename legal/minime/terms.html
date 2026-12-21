@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of service for Mini Me</title>
+<meta name="description" content="The terms for Mini Me: it is a game for people aged 13 and over, not a medical app; coins are earned, never sold; Mini Me Plus is optional; and Friends has a few rules of kindness.">
+<meta name="theme-color" content="#FFF0F6">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="../../assets/apps/minime.webp">
+<style>
+@font-face{font-family:"Grandstander";src:url(../fonts/Grandstander-Variable.woff2) format("woff2");font-weight:700 800;font-style:normal;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(../fonts/DMSans-Variable.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Lilita One";src:url(../fonts/LilitaOne-Regular.ttf) format("truetype");font-weight:400;font-style:normal;font-display:swap}
+/* What every legal page shares: how it reads. How it looks is each app's theme.css. */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:1.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--size,1.0625rem)/var(--lead,1.62) var(--body);overflow-wrap:break-word}
+img{max-width:100%;display:block}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--focus,var(--link));outline-offset:3px}
+.skip{position:absolute;left:-999rem}
+.skip:focus{left:1rem;top:1rem;z-index:9;background:var(--bg);color:var(--ink);padding:.5rem .8rem}
+.top,.head,main,.foot{max-width:var(--measure,43rem);margin-inline:auto;padding-inline:1.125rem}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem 1.25rem;flex-wrap:wrap;padding-block:1rem .9rem;font-size:.95rem}
+.top .pages{display:flex;gap:1.15rem;flex-wrap:wrap}
+.top [aria-current]{color:var(--ink);font-weight:700;text-decoration:none}
+h1,h2,h3{font-family:var(--title);line-height:1.18;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,2.8rem)}
+h2{font-size:1.42rem}
+h3{font-size:1.1rem;margin-top:1.6rem}
+p,ul,table{margin:.85rem 0 0}
+ul{padding-left:1.15rem}
+li+li{margin-top:.42rem}
+strong{font-weight:700}
+article section{margin-top:2.7rem}
+.summary{margin-top:2.2rem}
+.contents{margin-top:2.4rem}
+.contents ol{margin:.7rem 0 0;padding-left:1.5rem;columns:2 15rem;column-gap:2.5rem}
+.contents li{break-inside:avoid}
+.contents li+li{margin-top:.28rem}
+.note{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.96rem;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:.62rem .9rem .62rem 0;border-top:1px solid var(--rule);font-weight:400}
+th:last-child,td:last-child{padding-right:0}
+thead th{border-top:0;font-weight:700;padding-top:0}
+tbody th{font-weight:700}
+@media (max-width:42rem){
+  table,tbody,tr,th,td{display:block}
+  thead{position:absolute;left:-999rem}
+  tr{border-top:1px solid var(--rule);padding:.75rem 0 .8rem}
+  .summary h2+table tbody tr:first-child{border-top:0}
+  th,td{border:0;padding:0}
+  tbody th{font-size:1.02rem}
+  td{margin-top:.3rem}
+  td::before{content:attr(data-th) ": ";font-weight:700}
+}
+.foot{margin-top:3.6rem;padding-block:1.4rem 3.2rem;border-top:1px solid var(--rule);font-size:.95rem}
+.foot p{margin:0 0 .55rem}
+.foot .links{display:flex;flex-wrap:wrap;gap:.3rem 1.25rem}
+.foot .colophon{color:var(--muted);margin-top:1rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{
+  :root{--bg:#fff;--ink:#000;--muted:#333;--link:#000;--rule:#999}
+  body{background:#fff!important;color:#000;font-size:10.5pt}
+  .top,.skip,.contents,.head .deco,.switch{display:none!important}
+  .head,main,.foot{max-width:none;padding:0}
+  *{background-image:none!important;box-shadow:none!important;text-shadow:none!important}
+  .head *,.summary,.summary *{background:#fff!important;color:#000!important}
+  h2,h3{break-after:avoid}
+  tr,li{break-inside:avoid}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:8.5pt}
+}
+
+/* Mini Me: design-kit/design-tokens/tokens.json. Two worlds, as in the app: Mimi's candy (pink and yellow on
+   ink #1F1B2D, Grandstander) and Kai's street (orange and yellow on navy #14213D, Lilita One). Sticker
+   rules from the kit: 2.5px ink borders, hard offset shadows, no gradients, no glow, plain ground. The switch
+   in the header is the app's first screen, choosing Mimi or Kai, and repaints the page without a script. */
+:root{--bg:#FFF0F6;--ink:#1F1B2D;--muted:#4A4560;--s1:#FFFFFF;--s3:#FFE3EF;--acc:#FF5FA2;--sel:#FFE45C;--link:#1F1B2D;
+  --rule:rgba(31,27,45,.22);--focus:#1F1B2D;--r:24px;--bw:2.5px;
+  --body:"DM Sans","Segoe UI",system-ui,sans-serif;--title:"Grandstander","DM Sans",sans-serif;--tw:800;--size:1.04rem;--lead:1.62}
+:root:has(#w-kai:checked){--bg:#EEF4FF;--ink:#14213D;--muted:#4A5675;--s3:#DCE7FF;--acc:#FF7A1A;--sel:#FFD23F;--link:#14213D;
+  --rule:rgba(20,33,61,.22);--focus:#14213D;--r:22px;--title:"Lilita One","DM Sans",sans-serif;--tw:400}
+a{text-decoration-color:var(--acc);text-decoration-thickness:2px}
+a:hover{text-decoration-thickness:3px}
+.top [aria-current]{background:var(--sel);border:var(--bw) solid var(--ink);border-radius:999px;padding:.05rem .6rem}
+.top{align-items:center}
+.sticker,.summary{background:var(--s1);border:var(--bw) solid var(--ink);border-radius:var(--r);box-shadow:4px 4px 0 var(--ink)}
+.sticker{margin-top:.4rem;padding:1.3rem 1.25rem 1.2rem}
+.app{margin:0;display:flex;align-items:center;gap:.7rem;font-weight:700;line-height:1.25}
+.app img{border-radius:12px;border:var(--bw) solid var(--ink);flex:none}
+h1,h2{font-weight:var(--tw)}
+h1{margin-top:1.1rem;font-size:clamp(2rem,8vw,2.8rem);line-height:1.08}
+.dates{margin:.6rem 0 0;color:var(--muted)}
+.switch{margin:1.1rem 0 0;padding:0;border:0;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .6rem}
+.switch legend{float:left;padding:0;margin-right:.3rem;font-weight:700;font-size:.95rem}
+.switch label{position:relative;display:inline-block;cursor:pointer}
+.switch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.switch span{display:inline-block;padding:.5rem .95rem;border:var(--bw) solid var(--ink);border-radius:999px;background:var(--s1);font-weight:700;font-size:.95rem;line-height:1.3}
+.switch input:checked+span{background:var(--sel);box-shadow:3px 3px 0 var(--ink);transform:translate(-1px,-2px)}
+.switch input:focus-visible+span{outline:3px solid var(--ink);outline-offset:3px}
+h2{font-size:1.45rem}
+article h2{display:flex;align-items:center;gap:.65rem}
+.n{flex:none;display:inline-grid;place-items:center;min-width:2.1rem;height:2.1rem;padding:0 .4rem;background:var(--acc);color:var(--ink);
+  border:var(--bw) solid var(--ink);border-radius:999px;box-shadow:2px 2px 0 var(--ink);font:var(--tw) 1rem/1 var(--title)}
+h3{font-family:var(--body);font-weight:800;font-size:1.06rem}
+strong,tbody th,thead th{font-weight:700}
+.summary{margin-top:2.1rem;padding:1.25rem 1.2rem 1.3rem}
+thead th{color:var(--muted);font-size:.9rem}
+th,td{border-top-width:2px}
+.contents ol{padding-left:1.6rem}
+.contents a{text-decoration:none}
+.contents a:hover{text-decoration:underline;text-decoration-color:var(--acc)}
+.contents li::marker{font-weight:800;color:var(--ink)}
+ul{list-style:none;padding-left:0}
+article li,.summary li{position:relative;padding-left:1.35rem}
+article li::before,.summary li::before{content:"";position:absolute;left:.05rem;top:.5em;width:.5rem;height:.5rem;border-radius:50%;background:var(--acc);border:2px solid var(--ink)}
+.note{background:var(--s3);border:var(--bw) solid var(--ink);border-radius:18px;padding:.75rem 1rem;color:var(--ink)}
+.foot{border-top:var(--bw) solid var(--ink)}
+@media (max-width:42rem){.summary,.sticker{padding-inline:1rem}tr{border-top-width:2px}}
+
+</style>
+</head>
+<body class="terms">
+<a class="skip" href="#main">Skip to the text</a>
+<nav class="top" aria-label="Legal pages">
+<a href="../index.html">All nine apps</a>
+<span class="pages"><a href="privacy.html">Privacy</a><a href="terms.html" aria-current="page">Terms</a><a href="delete-account.html">Delete account</a></span>
+</nav>
+<header class="head">
+<div class="sticker">
+<p class="app"><img src="../../assets/apps/minime.webp" alt="" width="40" height="40"><span>Mini Me: Avatar Pet &amp; Widget</span></p>
+<h1>Terms of service</h1>
+<p class="dates">In force since 19 October 2026. Last changed 29 November 2026. Published by Carthage Studio.</p>
+<fieldset class="switch">
+<legend>Page colours</legend>
+<label><input type="radio" name="world" id="w-mimi" checked><span>Mimi's</span></label>
+<label><input type="radio" name="world" id="w-kai"><span>Kai's</span></label>
+</fieldset>
+</div>
+</header>
+<main id="main">
+<section class="summary" aria-labelledby="sum">
+<h2 id="sum">In short</h2>
+<ul><li>Mini Me is for people aged 13 and over.</li><li>It is a game, not a medical app. Never use its cycle estimates for birth control or to plan a pregnancy.</li><li>You need no account. Your data is on your phone, and we cannot bring it back unless you backed it up. Only the optional Friends and Duo need a Google sign-in.</li><li>Be kind in Friends. Block and Report are always there.</li><li>Coins are earned in the game. They cannot be bought, sold or cashed out.</li><li>Mini Me Plus is optional: by the month or the year, renewing until you cancel in Google Play, or lifetime, paid once.</li><li>There are no ads, no random items and no loot boxes.</li><li>Google Play decides refunds. Tunisian law applies, with the consumer law of your own country.</li></ul>
+</section>
+<nav class="contents" aria-labelledby="con">
+<h2 id="con">On this page</h2>
+<ol><li><a href="#s1">Agreeing to these terms</a></li><li><a href="#s2">Your age</a></li><li><a href="#s3">What you may do with Mini Me</a></li><li><a href="#s4">A game, not medical advice</a></li><li><a href="#s5">Your data and your Friends account</a></li><li><a href="#s6">Coins and items</a></li><li><a href="#s7">Mini Me Plus, packs and refunds</a></li><li><a href="#s8">Friends: be kind</a></li><li><a href="#s9">Fair use</a></li><li><a href="#s10">Your mini and its stickers</a></li><li><a href="#s11">Other services</a></li><li><a href="#s12">No warranty</a></li><li><a href="#s13">Limit of our liability</a></li><li><a href="#s14">Changes and ending</a></li><li><a href="#s15">Law that applies</a></li><li><a href="#s16">Contact</a></li></ol>
+</nav>
+<article>
+<section id="s1"><h2><span class="n">1</span> Agreeing to these terms</h2>
+<p>Mini Me: Avatar Pet &amp; Widget is published by Carthage Studio (Mehdi Snoussi), in Tunisia. These terms are the agreement between you and us, and they cover Mini Me for Wear OS too. You accept them by installing or using Mini Me. If you do not accept them, uninstall it. Google Play’s terms also apply, to the download and to anything you buy.</p>
+</section>
+<section id="s2"><h2><span class="n">2</span> Your age</h2>
+<p>You must be 13 or older to use Mini Me. If you are under the age of majority where you live, use it and buy things in it only with the permission of a parent or guardian.</p>
+</section>
+<section id="s3"><h2><span class="n">3</span> What you may do with Mini Me</h2>
+<p>You may install Mini Me on phones and watches you own or control, and use it for yourself. That permission is yours alone and cannot be sold or passed on. Please do not copy the app to other stores, take it apart to reuse it, or share a changed version, unless the law gives you that right whatever a licence says. We can end the permission if you break these terms.</p>
+</section>
+<section id="s4"><h2><span class="n">4</span> A game, not medical advice</h2>
+<p>Mini Me is a game. Nothing in it is medical advice, a diagnosis or a treatment, and it is not a medical device.</p>
+<ul><li><strong>Cycle log.</strong> The cosy days it shows are rough estimates from the days you logged. Never use them for birth control, or to plan or avoid a pregnancy. If something about your cycle worries you, talk to a doctor.</li><li><strong>Steps, sleep, workouts and period dates.</strong> These come from Health Connect and from the apps and devices that write to it. They can be missing or wrong. Mini Me’s goals are for fun and are not health targets.</li><li><strong>Water.</strong> The daily goal is a starting point you can change, not a recommendation for your body.</li><li><strong>Ramadan mode.</strong> Suhoor and Iftar are calculated on your phone for the city you pick. They can differ from your mosque or local authority by a few minutes. Follow your local times.</li></ul>
+</section>
+<section id="s5"><h2><span class="n">5</span> Your data and your Friends account</h2>
+<p>Mini Me has no account of its own. Everything you log lives on your phone, and what your watch shows lives on your watch. If you lose your phone, uninstall the app or use “Delete everything”, we cannot bring it back. Only a Google backup or an export file you made can, as the <a href="privacy.html">privacy policy</a> explains. “Restore purchases” returns what you bought through Google Play.</p>
+<p>Friends and Duo are optional and need a Google sign-in. Your Friends account (the name friends see, your friend code, your friends and your duo) lives on our server, so it comes back when you sign in on a new phone. Your mini and everything else you log do not. You can sign out or delete your Friends account in Settings whenever you like.</p>
+</section>
+<section id="s6"><h2><span class="n">6</span> Coins and items</h2>
+<p>Coins are earned by playing: caring for your mini, checking in, and the other things the app rewards. They cannot be bought with real money. Coins, and the items you get with them, have no cash value and cannot be sold, transferred or exchanged outside Mini Me. We may change prices in coins, rewards and the items on offer, for example to keep the game balanced.</p>
+</section>
+<section id="s7"><h2><span class="n">7</span> Mini Me Plus, packs and refunds</h2>
+<p>Mini Me is free to use. What is sold goes through Google Play, and the price and the billing period are shown before you confirm.</p>
+<table><thead><tr><th scope="col">What</th><th scope="col">How you pay</th><th scope="col">What to know</th></tr></thead><tbody><tr><th scope="row">Mini Me Plus, monthly or yearly</th><td data-th="How you pay">A subscription</td><td data-th="What to know">Renews by itself until you cancel in Google Play. The Plus screen lists what it includes before you buy</td></tr><tr><th scope="row">Mini Me Plus, lifetime</th><td data-th="How you pay">Once</td><td data-th="What to know">Not a subscription. It never renews</td></tr><tr><th scope="row">The Cosy pack and the season packs</th><td data-th="How you pay">Once each</td><td data-th="What to know">A pack you buy stays yours. Plus includes every season pack while your Plus is active</td></tr></tbody></table>
+<ul><li>Cancel a subscription in Google Play, under Payments and subscriptions, at least 24 hours before the period ends, to avoid the next charge. Uninstalling the app does not cancel it.</li><li>A free trial, when one is offered, turns into a paid subscription at its stated price unless you cancel before it ends.</li><li>We may add to Plus and change the items it brings each week. If we ever take a Plus perk away, we will say so in the app before your next renewal.</li><li>A purchase that is refunded or has ended is removed from the app.</li></ul>
+<p>Mini Me shows no ads and sells no random items or loot boxes.</p>
+<p>Refunds are handled under <a href="https://support.google.com/googleplay/answer/2479637">Google Play’s refund policy</a>. We can support a request you send to Google, and Google decides. If you live in the EU or the UK, the rights the law gives you over digital purchases, the right to withdraw among them, are not changed by these terms.</p>
+</section>
+<section id="s8"><h2><span class="n">8</span> Friends: be kind</h2>
+<ul><li>Do not pick a name that insults or threatens anyone, pretends to be someone else, or gives away private details such as a phone number or an address.</li><li>Do not use Friends to bother people. Do not send requests to people who do not want them, and do not try to get around a block.</li><li>Do not try to reach the Friends server other than through the app.</li></ul>
+<p>We may change a name that breaks these rules. We may close a Friends account that keeps breaking them, after looking at the reports about it. Closing a Friends account does not touch the rest of Mini Me or your purchases.</p>
+</section>
+<section id="s9"><h2><span class="n">9</span> Fair use</h2>
+<ul><li>Use Mini Me within the law of the place you are in.</li><li>Do not tamper with the app, or with coins, items or purchases.</li></ul>
+</section>
+<section id="s10"><h2><span class="n">10</span> Your mini and its stickers</h2>
+<p>Mini Me, its minis, clothes, rooms, artwork and interface belong to the publisher. You may send the WhatsApp stickers of your own mini in your personal chats. You may not sell them or use them to advertise anything.</p>
+</section>
+<section id="s11"><h2><span class="n">11</span> Other services</h2>
+<p>Mini Me works with services that others provide under their own terms: Google Play, Health Connect, Android backup, Wear OS, WhatsApp, and Google Sign-In and Firebase for Friends and Duo. We are not responsible for what they show, for whether they are available, or for their accuracy.</p>
+</section>
+<section id="s12"><h2><span class="n">12</span> No warranty</h2>
+<p>Mini Me is provided “as is” and “as available”. We may update it, change it or stop offering it or any part of it. Reminders and the mini over your apps depend on your phone’s settings and battery rules, and some phones delay or stop them. Your watch catches up with your phone when the two are connected. We do not promise that Mini Me is free of faults or fits a particular purpose.</p>
+</section>
+<section id="s13"><h2><span class="n">13</span> Limit of our liability</h2>
+<p>As far as the law allows, we are not liable for indirect or consequential loss, for lost data, or for any loss arising from the use of Mini Me or from what it shows. Our total liability for any claim is limited to what you paid us in the twelve months before it.</p>
+<p>Nothing in these terms limits liability that the law does not let us limit, and nothing takes away a right the consumer law of your country gives you.</p>
+</section>
+<section id="s14"><h2><span class="n">14</span> Changes and ending</h2>
+<p>We may change these terms, for example when Mini Me gains a feature. The date at the top of this page marks the current version, and we tell you in the app about a change that matters. Using Mini Me after a change means you accept it.</p>
+<p>You can stop whenever you like: cancel any subscription in Google Play, delete your Friends account if you have one, then uninstall. We can end your permission to use Mini Me if you break these terms.</p>
+</section>
+<section id="s15"><h2><span class="n">15</span> Law that applies</h2>
+<p>These terms follow the law of Tunisia, where the publisher lives. If you are a consumer, the mandatory protections of the law of your own country still apply to you, and you may bring a claim in your local courts where that law says so.</p>
+</section>
+<section id="s16"><h2><span class="n">16</span> Contact</h2>
+<p>Carthage Studio (Mehdi Snoussi), Tunisia. <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a></p>
+</section>
+</article>
+</main>
+<footer class="foot">
+<p>Mini Me is published by Carthage Studio (Mehdi Snoussi), Tunisia. Write to <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a>.</p>
+<p class="links"><a href="privacy.html">Privacy policy</a><a href="delete-account.html">Delete your Friends account</a><a href="../index.html">All nine apps</a><a href="https://play.google.com/store/apps/details?id=com.carthage.minime">Mini Me on Google Play</a></p>
+<p class="colophon">Set in Grandstander and DM Sans in Mimi's world, Lilita One and DM Sans in Kai's: the app's own faces, borders and colours. The colour switch at the top is the first choice the app asks you to make: Mimi or Kai.</p>
+</footer>
+
+</body>
+</html>

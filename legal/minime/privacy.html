@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy for Mini Me</title>
+<meta name="description" content="Mini Me has no ads and needs no account. What you log stays on your phone. This page says what Health Connect, your watch, WhatsApp, backups and the optional Friends server each receive.">
+<meta name="theme-color" content="#FFF0F6">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="../../assets/apps/minime.webp">
+<style>
+@font-face{font-family:"Grandstander";src:url(../fonts/Grandstander-Variable.woff2) format("woff2");font-weight:700 800;font-style:normal;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(../fonts/DMSans-Variable.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Lilita One";src:url(../fonts/LilitaOne-Regular.ttf) format("truetype");font-weight:400;font-style:normal;font-display:swap}
+/* What every legal page shares: how it reads. How it looks is each app's theme.css. */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:1.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--size,1.0625rem)/var(--lead,1.62) var(--body);overflow-wrap:break-word}
+img{max-width:100%;display:block}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--focus,var(--link));outline-offset:3px}
+.skip{position:absolute;left:-999rem}
+.skip:focus{left:1rem;top:1rem;z-index:9;background:var(--bg);color:var(--ink);padding:.5rem .8rem}
+.top,.head,main,.foot{max-width:var(--measure,43rem);margin-inline:auto;padding-inline:1.125rem}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem 1.25rem;flex-wrap:wrap;padding-block:1rem .9rem;font-size:.95rem}
+.top .pages{display:flex;gap:1.15rem;flex-wrap:wrap}
+.top [aria-current]{color:var(--ink);font-weight:700;text-decoration:none}
+h1,h2,h3{font-family:var(--title);line-height:1.18;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,2.8rem)}
+h2{font-size:1.42rem}
+h3{font-size:1.1rem;margin-top:1.6rem}
+p,ul,table{margin:.85rem 0 0}
+ul{padding-left:1.15rem}
+li+li{margin-top:.42rem}
+strong{font-weight:700}
+article section{margin-top:2.7rem}
+.summary{margin-top:2.2rem}
+.contents{margin-top:2.4rem}
+.contents ol{margin:.7rem 0 0;padding-left:1.5rem;columns:2 15rem;column-gap:2.5rem}
+.contents li{break-inside:avoid}
+.contents li+li{margin-top:.28rem}
+.note{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.96rem;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:.62rem .9rem .62rem 0;border-top:1px solid var(--rule);font-weight:400}
+th:last-child,td:last-child{padding-right:0}
+thead th{border-top:0;font-weight:700;padding-top:0}
+tbody th{font-weight:700}
+@media (max-width:42rem){
+  table,tbody,tr,th,td{display:block}
+  thead{position:absolute;left:-999rem}
+  tr{border-top:1px solid var(--rule);padding:.75rem 0 .8rem}
+  .summary h2+table tbody tr:first-child{border-top:0}
+  th,td{border:0;padding:0}
+  tbody th{font-size:1.02rem}
+  td{margin-top:.3rem}
+  td::before{content:attr(data-th) ": ";font-weight:700}
+}
+.foot{margin-top:3.6rem;padding-block:1.4rem 3.2rem;border-top:1px solid var(--rule);font-size:.95rem}
+.foot p{margin:0 0 .55rem}
+.foot .links{display:flex;flex-wrap:wrap;gap:.3rem 1.25rem}
+.foot .colophon{color:var(--muted);margin-top:1rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{
+  :root{--bg:#fff;--ink:#000;--muted:#333;--link:#000;--rule:#999}
+  body{background:#fff!important;color:#000;font-size:10.5pt}
+  .top,.skip,.contents,.head .deco,.switch{display:none!important}
+  .head,main,.foot{max-width:none;padding:0}
+  *{background-image:none!important;box-shadow:none!important;text-shadow:none!important}
+  .head *,.summary,.summary *{background:#fff!important;color:#000!important}
+  h2,h3{break-after:avoid}
+  tr,li{break-inside:avoid}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:8.5pt}
+}
+
+/* Mini Me: design-kit/design-tokens/tokens.json. Two worlds, as in the app: Mimi's candy (pink and yellow on
+   ink #1F1B2D, Grandstander) and Kai's street (orange and yellow on navy #14213D, Lilita One). Sticker
+   rules from the kit: 2.5px ink borders, hard offset shadows, no gradients, no glow, plain ground. The switch
+   in the header is the app's first screen, choosing Mimi or Kai, and repaints the page without a script. */
+:root{--bg:#FFF0F6;--ink:#1F1B2D;--muted:#4A4560;--s1:#FFFFFF;--s3:#FFE3EF;--acc:#FF5FA2;--sel:#FFE45C;--link:#1F1B2D;
+  --rule:rgba(31,27,45,.22);--focus:#1F1B2D;--r:24px;--bw:2.5px;
+  --body:"DM Sans","Segoe UI",system-ui,sans-serif;--title:"Grandstander","DM Sans",sans-serif;--tw:800;--size:1.04rem;--lead:1.62}
+:root:has(#w-kai:checked){--bg:#EEF4FF;--ink:#14213D;--muted:#4A5675;--s3:#DCE7FF;--acc:#FF7A1A;--sel:#FFD23F;--link:#14213D;
+  --rule:rgba(20,33,61,.22);--focus:#14213D;--r:22px;--title:"Lilita One","DM Sans",sans-serif;--tw:400}
+a{text-decoration-color:var(--acc);text-decoration-thickness:2px}
+a:hover{text-decoration-thickness:3px}
+.top [aria-current]{background:var(--sel);border:var(--bw) solid var(--ink);border-radius:999px;padding:.05rem .6rem}
+.top{align-items:center}
+.sticker,.summary{background:var(--s1);border:var(--bw) solid var(--ink);border-radius:var(--r);box-shadow:4px 4px 0 var(--ink)}
+.sticker{margin-top:.4rem;padding:1.3rem 1.25rem 1.2rem}
+.app{margin:0;display:flex;align-items:center;gap:.7rem;font-weight:700;line-height:1.25}
+.app img{border-radius:12px;border:var(--bw) solid var(--ink);flex:none}
+h1,h2{font-weight:var(--tw)}
+h1{margin-top:1.1rem;font-size:clamp(2rem,8vw,2.8rem);line-height:1.08}
+.dates{margin:.6rem 0 0;color:var(--muted)}
+.switch{margin:1.1rem 0 0;padding:0;border:0;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .6rem}
+.switch legend{float:left;padding:0;margin-right:.3rem;font-weight:700;font-size:.95rem}
+.switch label{position:relative;display:inline-block;cursor:pointer}
+.switch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.switch span{display:inline-block;padding:.5rem .95rem;border:var(--bw) solid var(--ink);border-radius:999px;background:var(--s1);font-weight:700;font-size:.95rem;line-height:1.3}
+.switch input:checked+span{background:var(--sel);box-shadow:3px 3px 0 var(--ink);transform:translate(-1px,-2px)}
+.switch input:focus-visible+span{outline:3px solid var(--ink);outline-offset:3px}
+h2{font-size:1.45rem}
+article h2{display:flex;align-items:center;gap:.65rem}
+.n{flex:none;display:inline-grid;place-items:center;min-width:2.1rem;height:2.1rem;padding:0 .4rem;background:var(--acc);color:var(--ink);
+  border:var(--bw) solid var(--ink);border-radius:999px;box-shadow:2px 2px 0 var(--ink);font:var(--tw) 1rem/1 var(--title)}
+h3{font-family:var(--body);font-weight:800;font-size:1.06rem}
+strong,tbody th,thead th{font-weight:700}
+.summary{margin-top:2.1rem;padding:1.25rem 1.2rem 1.3rem}
+thead th{color:var(--muted);font-size:.9rem}
+th,td{border-top-width:2px}
+.contents ol{padding-left:1.6rem}
+.contents a{text-decoration:none}
+.contents a:hover{text-decoration:underline;text-decoration-color:var(--acc)}
+.contents li::marker{font-weight:800;color:var(--ink)}
+ul{list-style:none;padding-left:0}
+article li,.summary li{position:relative;padding-left:1.35rem}
+article li::before,.summary li::before{content:"";position:absolute;left:.05rem;top:.5em;width:.5rem;height:.5rem;border-radius:50%;background:var(--acc);border:2px solid var(--ink)}
+.note{background:var(--s3);border:var(--bw) solid var(--ink);border-radius:18px;padding:.75rem 1rem;color:var(--ink)}
+.foot{border-top:var(--bw) solid var(--ink)}
+@media (max-width:42rem){.summary,.sticker{padding-inline:1rem}tr{border-top-width:2px}}
+
+</style>
+</head>
+<body class="privacy">
+<a class="skip" href="#main">Skip to the text</a>
+<nav class="top" aria-label="Legal pages">
+<a href="../index.html">All nine apps</a>
+<span class="pages"><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a></span>
+</nav>
+<header class="head">
+<div class="sticker">
+<p class="app"><img src="../../assets/apps/minime.webp" alt="" width="40" height="40"><span>Mini Me: Avatar Pet &amp; Widget</span></p>
+<h1>Privacy policy</h1>
+<p class="dates">In force since 19 October 2026. Last changed 29 November 2026. Published by Carthage Studio.</p>
+<fieldset class="switch">
+<legend>Page colours</legend>
+<label><input type="radio" name="world" id="w-mimi" checked><span>Mimi's</span></label>
+<label><input type="radio" name="world" id="w-kai"><span>Kai's</span></label>
+</fieldset>
+</div>
+</header>
+<main id="main">
+<section class="summary" aria-labelledby="sum">
+<h2 id="sum">What leaves Mini Me</h2>
+<table><thead><tr><th scope="col">What</th><th scope="col">Where it goes</th><th scope="col">When</th><th scope="col">How to stop it</th></tr></thead><tbody><tr><th scope="row">A purchase: Mini Me Plus or a pack</th><td data-th="Where it goes">Google Play</td><td data-th="When">When you buy or restore</td><td data-th="How to stop it">Nothing is sent until you buy</td></tr><tr><th scope="row">Your mini’s pictures and needs, today’s steps, and whether today is a cosy day</th><td data-th="Where it goes">Your own Wear OS watch</td><td data-th="When">Once Mini Me is on your watch</td><td data-th="How to stop it">Remove it from the watch</td></tr><tr><th scope="row">Twelve sticker pictures of your mini</th><td data-th="Where it goes">WhatsApp, on the same phone</td><td data-th="When">When you tap Add to WhatsApp</td><td data-th="How to stop it">Don’t add the pack</td></tr><tr><th scope="row">Each drink you log</th><td data-th="Where it goes">Health Connect, on the same phone</td><td data-th="When">Only with Save to Health Connect on</td><td data-th="How to stop it">Switch it off on the Water screen</td></tr><tr><th scope="row">A backup of your mini and your logs</th><td data-th="Where it goes">Your own Google account, and only end-to-end encrypted</td><td data-th="When">While Back up to Google is on</td><td data-th="How to stop it">Switch it off in Settings</td></tr><tr><th scope="row">An export file</th><td data-th="Where it goes">Your phone’s Downloads folder</td><td data-th="When">When you tap Export my data</td><td data-th="How to stop it">Don’t export</td></tr><tr><th scope="row">Your Google email, name and picture link</th><td data-th="Where it goes">Firebase Authentication (Google), in the United States</td><td data-th="When">Only if you sign in to Friends</td><td data-th="How to stop it">Don’t sign in, or use Delete my Friends account</td></tr><tr><th scope="row">The name friends see, your friend code, your mini’s look, your friends, shared statuses, visits and your duo</th><td data-th="Where it goes">Our Friends server (Google Cloud Firestore), in the European Union</td><td data-th="When">Only if you sign in to Friends</td><td data-th="How to stop it">Don’t sign in, or use Delete my Friends account</td></tr></tbody></table>
+<p>Your steps, sleep, water, cycle log, check-ins, moods, workouts and coins are never sent to us. Mini Me has no ads, no advertising ID, no analytics and no crash reporting.</p>
+</section>
+<nav class="contents" aria-labelledby="con">
+<h2 id="con">On this page</h2>
+<ol><li><a href="#s1">Who publishes Mini Me</a></li><li><a href="#s2">What stays on your phone</a></li><li><a href="#s3">Health Connect</a></li><li><a href="#s4">Your cycle log</a></li><li><a href="#s5">What Mini Me can do on your phone</a></li><li><a href="#s6">Backups and your export file</a></li><li><a href="#s7">WhatsApp stickers</a></li><li><a href="#s8">Mini Me on your watch</a></li><li><a href="#s9">Friends and Duo</a></li><li><a href="#s10">Purchases and other services</a></li><li><a href="#s11">What we can see</a></li><li><a href="#s12">Children and teens</a></li><li><a href="#s13">Keeping and deleting</a></li><li><a href="#s14">Your rights</a></li><li><a href="#s15">Security</a></li><li><a href="#s16">Changes to this policy</a></li><li><a href="#s17">Contact</a></li></ol>
+</nav>
+<article>
+<section id="s1"><h2><span class="n">1</span> Who publishes Mini Me</h2>
+<p>Mini Me: Avatar Pet &amp; Widget is an Android app with a Wear OS watch app. Carthage Studio (Mehdi Snoussi), in Tunisia, publishes it; that is the name on its Google Play page. You can write to us at <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a>. On this page “Mini Me” covers the phone app and the watch app, and “we” is the publisher.</p>
+</section>
+<section id="s2"><h2><span class="n">2</span> What stays on your phone</h2>
+<p>Mini Me keeps what you do in its own private storage on your phone.</p>
+<table><thead><tr><th scope="col">What</th><th scope="col">What it is for</th></tr></thead><tbody><tr><th scope="row">Your mini: which one you chose, its looks, the clothes and room things you own, your coins, its needs, level and points</th><td data-th="What it is for">To run the game</td></tr><tr><th scope="row">The age group you pick: under 13, 13–15, 16–17, or 18 and over</th><td data-th="What it is for">To keep Mini Me to people aged 13 and over</td></tr><tr><th scope="row">Check-ins and statuses: your morning mood and its tags, your evening answer, the status you set and any words you write for it</th><td data-th="What it is for">To show your days and your status on Home. Words you write are always private to you</td></tr><tr><th scope="row">Your cycle log, if you switch it on</th><td data-th="What it is for">See <a href="#s4">section 4</a></td></tr><tr><th scope="row">Water: each drink (when, the cup, what it was), your daily goal, your sip reminders</th><td data-th="What it is for">To show today’s water, your week and your streak</td></tr><tr><th scope="row">Workouts, focus sessions, your mini’s trips and postcards</th><td data-th="What it is for">To reward you and show your week</td></tr><tr><th scope="row">Ramadan mode: the city you pick from a built-in list, and fasts you mark to make up</th><td data-th="What it is for">To work out Suhoor and Iftar on your phone. No location permission is used</td></tr><tr><th scope="row">Which Plus plan or packs you own</th><td data-th="What it is for">To give you what you paid for</td></tr><tr><th scope="row">Settings: language, light or dark, background, reminders, the mini over your apps, backup, where your mini was left on the screen</th><td data-th="What it is for">To remember your choices</td></tr></tbody></table>
+<p>Unless you sign in to Friends, we do not collect your name or your email address. We never collect your phone number, contacts, location, photos, camera, microphone audio, messages or advertising ID.</p>
+<p>A photo you take with your duo is a picture of the two minis. It is saved to your phone’s own pictures and goes nowhere else.</p>
+</section>
+<section id="s3"><h2><span class="n">3</span> Health Connect</h2>
+<p>Health Connect is Android’s own store for health data, on your phone. Mini Me asks it only for what you allow, one permission at a time.</p>
+<p><strong>Steps and Sleep.</strong> If you choose to connect, Mini Me asks for read access to Steps and Sleep. It reads your steps for the last 7 days and last night’s sleep when you open My day or your mini’s trip, and again when you come back to them. It uses them to show your day, and to unlock your mini’s trip on an active day or after a good night.</p>
+<p><strong>Exercise.</strong> Read only if you turn on “Read workouts from Health Connect” on the Workouts screen. Mini Me reads when this week’s workouts from your other apps started and ended, and what kind they were. Walks are left out. They show in your week and earn no coins.</p>
+<p><strong>Menstruation.</strong> Read only if you allow “Period dates” on Connect your day, which is offered only when the cycle log is on. Mini Me reads which days your other apps marked as period days, shows them on the cycle screen and counts them in its estimates. Outside the cycle screen they follow the same rule as your own log: they are only ever “cosy days”.</p>
+<p><strong>Hydration.</strong> If you turn on “Save to Health Connect” on the Water screen, Mini Me asks for write access to Hydration. It then writes each drink you log there (how much, and when) and removes it again if you undo it. It writes nothing else and reads no hydration data.</p>
+<p>What Mini Me reads from Health Connect is held in memory while it is on screen, and read again each time you come back. It is not stored by the app, not put in a backup or an export file, and never sent to us or to anyone else. No person reads it. There is one exception, and it is yours to make: if you tap “It ended” while period days from Health Connect run up to today, Mini Me writes those days into your own cycle log, as if you had marked them.</p>
+<p>If you use Mini Me on a Wear OS watch, today’s step count is also sent to that watch, your own device, so its tile, and the complication you may put on your watch face, can show it. The watch keeps only today’s count, until the next one replaces it. Your sleep, workouts and period dates never go to the watch. It is told only whether today is a cosy day.</p>
+<p>Mini Me’s use of information received from Health Connect adheres to the <a href="https://support.google.com/googleplay/android-developer/answer/12991134">Health Connect Permissions policy</a>, including the Limited Use requirements. Health data is never used for advertising, never sold, never transferred to anyone (today’s steps and the cosy-day yes or no go only to your own watch, as above), and never used to decide creditworthiness or for lending.</p>
+<p>You can take back any of these permissions in Health Connect’s own settings, from Settings, then Health Connect, inside Mini Me, or with the switches on the Water and Workouts screens. The app keeps working without them.</p>
+</section>
+<section id="s4"><h2><span class="n">4</span> Your cycle log</h2>
+<p>The cycle log is off until you switch it on. What you log is the days you mark as period days, their flow, how you felt and how strongly, your mood, and whether you packed your kit. It is used to estimate your next cosy days and, with Plus, to show your patterns. It stays in the app’s private storage on your phone.</p>
+<p>Everywhere outside the cycle screen, Mini Me says “cosy days”. Cycle words never appear on the home-screen widget, on the mini that walks over your apps, on your watch or in a notification. The two cycle reminders say only “Time to pack your kit” and “Cosy days over?”. Your watch learns one thing, whether today is a cosy day, so your mini can wear its cosy look there.</p>
+<p>You can tap a past day on the cycle screen’s month to log it, and tap it again to take it back. Days read from Health Connect are drawn with a ring so you can tell them from your own. Mini Me does not save them.</p>
+<p><strong>Lock Cycle</strong> asks for your phone’s own lock (fingerprint, face, PIN or pattern) before the cycle screen opens. Android does the checking. Mini Me never sees your fingerprint, face or PIN, and stores only that the lock is on.</p>
+<p>Your cycle log goes into your Google backup only when that backup is end-to-end encrypted, and into an export file only when you make one. “Delete everything” in Settings removes it from your phone.</p>
+</section>
+<section id="s5"><h2><span class="n">5</span> What Mini Me can do on your phone</h2>
+<ul><li><strong>Notifications.</strong> Reminders are planned and scheduled on your phone, at most one a day. Outside that limit come water’s sip reminders if you choose them, “Focus done” when a focus you started ends, and a note two days before a Plus free trial you started on this phone runs out. Nothing is sent to us to make them work. Each reminder has a switch in Reminders, and sips also on the Water screen.</li><li><strong>Alarms and reminders.</strong> If you allow it, timed reminders such as Iftar and “Focus done” arrive on the minute. Without it they can be a little late.</li><li><strong>Display over other apps.</strong> Lets your mini walk over your apps once you switch that on, now and then with a friend’s mini that came to say hi or a cheer for your steps, and lets it cover other apps during a focus if you turn on “Hide other apps”. Mini Me only draws your mini. It does not see, read or record what other apps show.</li><li><strong>Usage access.</strong> Used only with “Hide other apps” on, and only while a focus you started is running. Mini Me checks which app is in front so your mini can cover it. It never sees what is inside an app, keeps no record of the apps you use and sends nothing. Home, calls, alarms and Settings are never covered.</li><li><strong>Fingerprint or screen lock.</strong> Used only for Lock Cycle.</li><li><strong>Home-screen widgets.</strong> Pictures of your mini, drawn on your phone.</li><li><strong>Start after a restart.</strong> Puts your reminders and the walking mini back when the phone restarts.</li></ul>
+<p>You can take any of these back in Mini Me’s Settings or in Android’s.</p>
+</section>
+<section id="s6"><h2><span class="n">6</span> Backups and your export file</h2>
+<p><strong>Back up to Google.</strong> Android can back up Mini Me’s data to your Google account. Mini Me allows this only when the backup is end-to-end encrypted with your phone’s screen lock (Android 9 and later), so that neither Google nor we can read it. The backup holds your mini, your logs and your settings, your cycle log included. It never holds data from Health Connect. Mini Me on your watch is not backed up: your phone sends it everything again. The switch is in Settings. Google stores and deletes backups under its own terms.</p>
+<p><strong>Export my data.</strong> This writes a file named mini-me-backup.json to your phone’s Downloads folder, and only when you tap it. The file holds your mini, your logs and your settings, your cycle log included. It is not encrypted: anyone who has the file can read it, so keep it somewhere safe. “Restore from a file” checks a file before it replaces anything.</p>
+</section>
+<section id="s7"><h2><span class="n">7</span> WhatsApp stickers</h2>
+<p>Mini Me draws twelve sticker pictures of your mini on your phone. When you tap “Add to WhatsApp”, WhatsApp on the same phone receives those pictures, the pack’s name, and our contact and policy links. When your mini’s look changes, the pack is drawn again so WhatsApp can update it. Nothing else is shared with WhatsApp. Once a sticker is in WhatsApp, WhatsApp’s own privacy policy covers it, and that includes the stickers you send in chats.</p>
+</section>
+<section id="s8"><h2><span class="n">8</span> Mini Me on your watch</h2>
+<p>The Wear OS app, with its tile and its complications, is optional. If you install it on a watch paired with your phone, the phone sends it what it needs to show your mini:</p>
+<ul><li>your mini’s pictures, needs, coins and level;</li><li>today’s mood and your streak;</li><li>your status, but never words you wrote for it;</li><li>your trips, workouts, focus sessions and Iftar times, if you use them;</li><li>whether today is a cosy day;</li><li>today’s step count.</li></ul>
+<p>What you do on the watch (a check-in, a status, a workout, a focus session, playing with your mini) goes back to your phone, which saves it as if you had done it there.</p>
+<p>All of this travels between your own phone and your own watch, over the Wear OS link that Google Play services provides. It never reaches us. The watch keeps only the latest copy, and “Delete everything” on your phone clears the watch too.</p>
+</section>
+<section id="s9"><h2><span class="n">9</span> Friends and Duo</h2>
+<p>Friends and Duo are optional. The rest of Mini Me works without them and without an account. They are the only part that uses a server: Google’s Firebase, set up by us for Mini Me.</p>
+<h3>Signing in</h3>
+<p>Friends asks you to sign in with your Google account, so that each Friends account belongs to a real person. Firebase Authentication then keeps your Google email address, your name and the link to your profile picture, a Firebase user ID, and when you signed up and last signed in. It also logs IP addresses for a few weeks, to stop abuse. It processes all of this in the United States. Mini Me shows your email in Settings and offers your Google name as a first draft of the name friends see. Your friends never see your email, your Google name or your picture.</p>
+<h3>What our Friends server keeps</h3>
+<p>The server is Cloud Firestore, and its data is stored in the European Union.</p>
+<ul><li><strong>Your profile.</strong> The name you choose (letters only, up to 16), your friend code, whether your mini is Mimi or Kai, your mini’s look, and when Mini Me was last open. You and your friends see it.</li><li><strong>Friend requests.</strong> When you type someone’s code, they receive a request with your name, code and mini. Nobody can search for people or list them. A request needs the exact code, and you become friends only when the other person says yes.</li><li><strong>Your friends</strong> and since when, your close friends, and the people you block. Only you see your close friends and your blocks.</li><li><strong>Statuses you share.</strong> The preset status, whether it is for all your friends or your close friends, and until when. A status set to “Only me”, and any words you write for a status, never leave your phone.</li><li><strong>Visits.</strong> Which of six preset phrases your mini brought, and when. The friend you visited sees it until they put it away.</li><li><strong>Your duo</strong>, if you have one: the two of you, since when, the last hug and snack, and the Together bar. Only the two of you see it.</li><li><strong>Reports.</strong> When you tap Report: who sent it, about whom, and the last preset phrase that person sent you. Only we read reports.</li></ul>
+<p>Never on the server: your steps, sleep, water, cycle log, check-ins, moods, workouts, coins, room, or anything else you log. Nobody can type a message to anybody. Minis talk in preset phrases only, with no chat, no photos and no free text.</p>
+<h3>On your phone</h3>
+<p>Mini Me keeps a copy of what your friends share with you (their names, codes, minis and statuses) in its private storage, so the Friends tab still works offline. That copy is never put in your Google backup or your export file. With a duo, your home-screen widget shows your duo friend’s name and mini.</p>
+<h3>The real app only</h3>
+<p>With its requests to the server, Mini Me sends a Google Play Integrity check, through Firebase App Check, so that our server can turn away requests that do not come from the real Mini Me. Firebase uses this check only to protect the server.</p>
+<h3>Signing out and deleting</h3>
+<p>“Sign out”, under Friends account in Settings, keeps your Friends data on the server for when you come back.</p>
+<p>“Delete my Friends account” deletes your profile, friend code, requests, friendships, close friends, blocks, statuses, the visits you sent and received, your duo, and your Firebase account with its Google email. Google may ask you to sign in again first. “Delete everything” does the same. Google then removes the account from Firebase Authentication’s backups within 180 days.</p>
+<p>A report is not removed with an account. We delete each report once we have looked at it, and within 90 days at the latest.</p>
+<p>If you uninstalled Mini Me without deleting your Friends account, <a href="delete-account.html">this page says how to ask us</a>.</p>
+<h3>Who else can see it</h3>
+<p>Google runs Firebase for us as our service provider, under the Firebase Data Processing and Security Terms. We can open the server’s data in the Firebase console, and we do so only to look at a report, to answer a request from you or to fix a problem. Friends data is never sold, never shared with anyone else and never used for advertising.</p>
+</section>
+<section id="s10"><h2><span class="n">10</span> Purchases and other services</h2>
+<ul><li><strong>Google Play Billing</strong> takes the payment for Mini Me Plus and for packs, and tells the app which ones you own. We never see how you paid. Mini Me keeps only the list of what you own, on your phone.</li><li><strong>Google Play</strong> also shows its own rating card now and then, and offers a newer version of the app when there is one. A review you write goes to Google Play under Google’s terms; Mini Me sends nothing with it.</li><li><strong>Health Connect</strong>, <strong>Android backup</strong>, <strong>Wear OS</strong>, <strong>WhatsApp</strong>, <strong>Google Sign-In</strong> and <strong>Firebase</strong> (Authentication, Cloud Firestore and App Check) do what the sections above describe, and nothing more.</li></ul>
+<p><a href="https://policies.google.com/privacy">Google’s privacy policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase’s page on privacy and security</a> cover those services. Mini Me uses no other service.</p>
+</section>
+<section id="s11"><h2><span class="n">11</span> What we can see</h2>
+<p>Google Play gives us totals: installs, uninstalls, ratings, sales, and crash rates from phones that share diagnostics with Google. They name no one. In the Firebase console we can see Friends data, as <a href="#s9">section 9</a> says. We see nothing else of how you use Mini Me.</p>
+</section>
+<section id="s12"><h2><span class="n">12</span> Children and teens</h2>
+<p>Mini Me is for people aged 13 and over. It asks for an age group before it starts and does not open for anyone who picks “under 13”. We do not knowingly collect personal data from children under 13.</p>
+<p>There are no ads and there is no chat. Friends is built to be safe for teens: you become friends only with a code and a yes, minis speak in preset phrases, there are no photos, and every friend has Block and Report.</p>
+</section>
+<section id="s13"><h2><span class="n">13</span> Keeping and deleting</h2>
+<p>Your data lives on your phone until you remove it. “Delete everything” in Settings erases your mini, coins, check-ins, cycle log and every other record at once, clears your watch and deletes your Friends account. Uninstalling Mini Me, or clearing its data in Android’s settings, does the same on your phone. Uninstalling it from your watch removes what the watch kept. An export file stays where you put it until you delete it.</p>
+<p>Our server holds Friends and Duo data only, and keeps it until you delete your Friends account or ask us to. We have no copy of anything else. Emails you send us stay in our support mailbox until the matter is settled or you ask us to delete them.</p>
+</section>
+<section id="s14"><h2><span class="n">14</span> Your rights</h2>
+<p>You can ask us what we hold about you and ask us to delete it. We answer within 30 days.</p>
+<p>What is on your phone you can see in the app, export and delete yourself. Your Friends data is shown in the app: you can change your name there, and “Delete my Friends account” removes it. For a copy of what our server holds about you, write to us.</p>
+<p>The GDPR in the EU and the UK, and laws in California and other places, give you rights to see, correct, delete and move your data, to object to its use and to withdraw a consent. You withdraw a permission in Android’s settings or in Health Connect, whenever you like. For the GDPR, our grounds are:</p>
+<ul><li>your consent, for every permission you grant, for Health Connect and for your cycle log;</li><li>a contract with you, for Friends and Duo, which you chose to use, and for purchases;</li><li>our legitimate interest in keeping Friends safe, for reports and the Play Integrity check.</li></ul>
+<p>We do not sell personal data. You can complain to the data protection authority where you live.</p>
+</section>
+<section id="s15"><h2><span class="n">15</span> Security</h2>
+<p>Your data sits in Mini Me’s private storage, which other apps cannot read, on your phone and on your watch. What your watch shows travels only over the Wear OS link between your own devices. Google backups are end-to-end encrypted. Purchases are verified by Google Play. An export file is not encrypted.</p>
+<p>The Friends server accepts only Google sign-ins and checks every read and write against strict rules: only your friends can read your profile and the statuses you share with them, only you can change or delete your own records, and anything else is refused. Friends data travels over HTTPS, and Google encrypts it where it is stored.</p>
+<p>If Mini Me runs into an error, it notes the last few in a small file in its own folder on your phone, so a problem can be traced on the phone it happened on. The file holds the app’s error messages, not your entries. It is never sent anywhere and goes when you uninstall. If Mini Me cannot open its saved data, it offers to put a copy of that data in your Downloads, for you to keep.</p>
+</section>
+<section id="s16"><h2><span class="n">16</span> Changes to this policy</h2>
+<p>When Mini Me changes what it does with data, we change this page and the date at its top. For a change that matters, we also tell you in the app.</p>
+</section>
+<section id="s17"><h2><span class="n">17</span> Contact</h2>
+<p>Carthage Studio (Mehdi Snoussi), Tunisia. <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a></p>
+</section>
+</article>
+</main>
+<footer class="foot">
+<p>Mini Me is published by Carthage Studio (Mehdi Snoussi), Tunisia. Write to <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a>.</p>
+<p class="links"><a href="terms.html">Terms of service</a><a href="delete-account.html">Delete your Friends account</a><a href="../index.html">All nine apps</a><a href="https://play.google.com/store/apps/details?id=com.carthage.minime">Mini Me on Google Play</a></p>
+<p class="colophon">Set in Grandstander and DM Sans in Mimi's world, Lilita One and DM Sans in Kai's: the app's own faces, borders and colours. The colour switch at the top is the first choice the app asks you to make: Mimi or Kai.</p>
+</footer>
+
+</body>
+</html>

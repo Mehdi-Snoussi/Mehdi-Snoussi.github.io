@@ -1,0 +1,83 @@
+@font-face { font-family: Saira; src: url(fonts/saira-thin.woff2); font-weight: 200 400; font-display: swap; }
+@font-face { font-family: Barlow; src: url(fonts/barlow-regular.woff2); font-weight: 400; font-display: swap; }
+@font-face { font-family: Barlow; src: url(fonts/barlow-semibold.woff2); font-weight: 600; font-display: swap; }
+@font-face { font-family: Tajawal; src: url(fonts/tajawal-regular.woff2); font-weight: 200 400; unicode-range: U+600-6FF, U+750-77F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: Tajawal; src: url(fonts/tajawal-bold.woff2); font-weight: 600 700; unicode-range: U+600-6FF, U+750-77F, U+FB50-FDFF, U+FE70-FEFF; }
+
+/* The grounds are the app's own sky, hour by hour (lib/core/sun.dart), its sign blue and its lamp orange. */
+:root {
+  --noon: #A9CBE8; --golden: #F3A160; --dusk: #24357A; --night: #0D1020; --sign: #1B3C86; --deep: #0B1236; --dawn: #E8875F; --morning: #BCD6EC;
+  --lamp: #FF9F43; --white: #F2F4F7; --warm: #F6E2C4; --earth: #2A1206;
+  --read: Barlow, Tajawal, system-ui, sans-serif; --show: Saira, Tajawal, system-ui, sans-serif;
+  --edge: clamp(20px, 5vw, 96px); --unit: min(54vw, 150vh);
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; } @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--deep); color: var(--white); font: 400 19px/1.55 var(--read); }
+a { color: inherit; text-decoration: none; font-weight: 600; }
+:focus-visible { outline: 3px solid var(--lamp); outline-offset: 4px; }
+img { display: block; }
+h1, h2 { font-family: var(--show); font-weight: 400; text-wrap: balance; }
+p { max-width: 60ch; text-wrap: pretty; }
+
+/* One day, one screen. Each band holds the same unit at the same spot of the
+   window, in its own light; scrolling moves the edge between two hours across it. */
+.hour { position: relative; min-height: 100vh; min-height: 100svh; clip-path: inset(0); display: flex; align-items: center; padding: 92px var(--edge) 48px; }
+.hour .unit { position: fixed; top: calc(50vh - var(--unit) * 9 / 32); inset-inline-end: calc(var(--edge) * .8); width: var(--unit); aspect-ratio: 16 / 9; }
+.hour .unit img { width: 100%; height: 100%; border: 10px solid #080A14; border-radius: 14px; }
+.hour .say { width: calc(100vw - var(--unit) - var(--edge) * 2.7); position: relative; }
+.hour { background: var(--ground); }
+.noon { --ground: var(--noon); color: var(--deep); } .golden { --ground: var(--golden); color: var(--earth); }
+.blue { --ground: var(--dusk); color: var(--white); } .rain { --ground: var(--night); color: var(--warm); }
+h1 { font-size: clamp(32px, 3.5vw, 60px); line-height: 1.1; }
+.noon p { margin-top: 18px; }
+.clock { display: block; font: 200 clamp(64px, 8.6vw, 148px)/1 var(--show); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.clock small { font-size: .28em; font-weight: 400; }
+.hour h2 { font-size: clamp(25px, 2.3vw, 38px); line-height: 1.2; margin-top: 8px; }
+.hour h2 + p { margin-top: 12px; max-width: 40ch; }
+.noon h2 { font: 600 19px/1.4 var(--read); margin-top: 22px; } .noon h2 + p { margin-top: 2px; }
+.get { display: inline-block; margin: 24px 18px 0 0; margin-inline: 0 18px; padding: 17px 26px; border-radius: 9px; background: var(--deep); color: var(--white); font: 600 19px/1 var(--read); }
+.rest .get { background: var(--lamp); color: #1A1206; }
+.free { display: inline-block; margin-top: 24px; font-weight: 600; }
+
+header { position: absolute; z-index: 2; inset: 0 0 auto; padding: 24px var(--edge); display: flex; justify-content: space-between; align-items: center; gap: 20px; color: var(--deep); }
+header .name { display: flex; align-items: center; gap: 11px; font: 400 21px/1 var(--show); } header .name img { width: 36px; height: 36px; border-radius: 9px; }
+header .blog { margin-inline-start: auto; font-size: 17px; }
+.langs { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 16px; } .langs a { font-weight: 400; padding: 4px 0; } .langs [aria-current] { font-weight: 600; }
+
+/* After dark: how to, then the drive home, dawn and morning. */
+.rest section { position: relative; padding: clamp(64px, 9vw, 130px) var(--edge); }
+.rest h2 { font-size: clamp(29px, 3.1vw, 50px); line-height: 1.14; max-width: 22ch; }
+.split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px clamp(32px, 6vw, 110px); align-items: start; }
+.how { background: var(--sign); } .units { background: var(--deep); } .parked { background: var(--night); color: var(--warm); }
+.price { background: var(--dawn); color: var(--earth); } .qs { background: var(--morning); color: var(--deep); } .now { background: var(--dusk); }
+ol { list-style: none; padding: 0; counter-reset: s; }
+ol li { counter-increment: s; display: grid; grid-template-columns: 58px 1fr; align-items: start; padding-bottom: 26px; font-size: 22px; line-height: 1.42; max-width: 36em; }
+ol li::before { content: counter(s); width: 38px; height: 38px; border-radius: 7px; background: var(--white); color: var(--sign); font: 600 22px/38px var(--read); text-align: center; }
+.how ol + p { padding-inline-start: 58px; }
+h3 { font: 600 22px/1.3 var(--read); }
+.units h2 + p { margin-top: 18px; font-size: 21px; max-width: 46ch; }
+.family { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px clamp(32px, 6vw, 110px); margin-top: 60px; }
+.family p { margin-top: 8px; } .family .wide { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: start; }
+.family ol li { font-size: 19px; padding-bottom: 16px; } .family ol { margin-top: 2px; }
+.ask { margin-top: 52px; } .ask a { white-space: nowrap; }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px clamp(28px, 4vw, 72px); } .two img { width: 100%; height: auto; border-radius: 10px; }
+.two h2 { font-size: clamp(25px, 2.3vw, 38px); margin-top: 26px; } .two p { margin-top: 12px; }
+.price .split { margin-top: 44px; grid-template-columns: repeat(2, minmax(0, 1fr)); } .price h3 { font: 400 clamp(25px, 2.3vw, 38px)/1.2 var(--show); } .price h3 + p { margin-top: 12px; }
+.price .week { margin-top: 40px; font-weight: 600; } .price .get { background: var(--earth); color: var(--white); }
+dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px clamp(32px, 6vw, 110px); margin-top: 52px; } dt { font: 600 22px/1.3 var(--read); } dd { margin: 8px 0 0; max-width: 56ch; }
+.reads { background: var(--noon); color: var(--deep); } .reads ul { list-style: none; padding: 0; margin-top: 40px; columns: 2; column-gap: clamp(32px, 6vw, 110px); } .reads li { break-inside: avoid; padding-bottom: 18px; font-size: 21px; line-height: 1.35; } .reads a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.now .split { align-items: center; } .now img { width: 100%; height: auto; border-radius: 10px; } .now p { margin-top: 14px; font-size: 21px; }
+footer { background: var(--deep); padding: 40px var(--edge) 56px; display: flex; flex-wrap: wrap; gap: 14px 34px; justify-content: space-between; } footer nav { display: flex; flex-wrap: wrap; gap: 8px 26px; } .social a { display: inline-flex; align-items: center; gap: 9px; }
+
+@media (max-width: 900px), (max-aspect-ratio: 1/1) {
+  body { font-size: 18px; } :root { --unit: calc(100vw - 2 * var(--edge)); }
+  header { padding-block: 14px; } header .langs { display: none; } /* they are in the foot too */
+  .hour { min-height: 84vh; min-height: 84svh; align-items: start; padding-top: calc(66px + var(--unit) * 9 / 16 + 26px); padding-bottom: 40px; }
+  .hour .unit { top: 66px; inset-inline: var(--edge); } .hour .unit img { border-width: 6px; border-radius: 11px; } .hour .say { width: auto; }
+  /* The words pass behind the screen and do not come out above it. */
+  .hour .unit::before { content: ""; position: absolute; z-index: -1; inset: -90px calc(var(--edge) * -1) -8px; background: var(--ground); }
+  h1 { font-size: 31px; } .clock { font-size: 74px; } .hour h2 + p { max-width: none; } .free { display: block; margin-top: 14px; }
+  .split, .price .split, .two, dl, .family, .family .wide { grid-template-columns: 1fr; } .reads ul { columns: 1; } .family .wide { row-gap: 18px; }
+  ol li { font-size: 19px; grid-template-columns: 50px 1fr; } .how ol + p { padding-inline-start: 50px; }
+}
