@@ -10,6 +10,7 @@ article > .fig { grid-column: 1 / -1; margin-top: 34px; } article > .cap { color
 article .note { grid-column: 1; }
 
 .scroll { overflow-x: auto; } table { width: 100%; border-collapse: collapse; font-variant-numeric: lining-nums tabular-nums; border-block: 2px solid var(--gold); background: var(--leaf); } th, td { text-align: start; padding: 10px 16px; white-space: nowrap; } tbody tr { border-top: 1px solid var(--hair); } thead th { font-weight: 400; color: var(--goldink); font-size: 18px; } tbody th { font: 700 20px/1.4 var(--head); color: var(--green); }
+.wraps :is(th, td) { white-space: normal; vertical-align: top; } .wraps tbody th { font-size: 19px; } .scroll:has(.wraps) { margin-top: 16px; } /* a table of words: its lines may break */
 .white td svg { display: inline-block; vertical-align: -4px; margin-inline-end: 9px; } .white .not { color: var(--red); } .white .not svg { opacity: .35; }
 
 /* Dawn over New York: the later the star, the lighter the sky it stands in. */
@@ -25,5 +26,6 @@ article .unwan { margin: 4px 6px; display: flex; flex-wrap: wrap; align-items: b
 @media (max-width: 880px) { article { font-size: 19px; } .sura, .by, .tell { margin-inline: 20px; } .roses { grid-template-columns: repeat(3, minmax(0, 1fr)); } .more { grid-template-columns: 1fr; } .more a + a { border: 0; border-top: 1px solid var(--hair); } .dawns > div { grid-template-columns: 1fr auto auto auto; gap: 4px 12px; } .dawns .sky { grid-column: 1 / -1; grid-row: 2; height: 24px; } .dawns .star { top: 3px; } }
 @media (max-width: 700px) { /* each row of a table becomes an entry: the name, and its days or hours under it */
   table, tbody { display: block; } thead { display: none; } tbody tr { display: grid; grid-template-columns: repeat(2, 1fr); padding: 10px 12px 12px; } tbody th { grid-column: 1 / -1; padding: 0 0 3px; } td { padding: 1px 0; font-size: 18px; } .white tbody tr { grid-template-columns: repeat(3, 1fr); } .white td svg { display: none; } .white .not { white-space: normal; line-height: 1.25; }
+  .wraps { display: table; } .wraps thead { display: table-header-group; } .wraps tbody { display: table-row-group; } .wraps tbody tr { display: table-row; } .wraps tbody :is(th, td), .wraps thead th { padding: 8px 10px; font-size: 17px; } .wraps thead th { font-size: 15px; } /* its columns need their heads */
   .hours td:nth-of-type(odd)::before { content: attr(data-day) " "; color: var(--goldink); }
 }
