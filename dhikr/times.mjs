@@ -38,7 +38,8 @@ export const METHODS = {
   egyptian: { name: 'Egyptian Survey Authority', fajr: 19.5, isha: 17.5, add: { dhuhr: 1 } },
   umm_al_qura: { name: 'Umm al-Qura, Makkah', fajr: 18.5, after: 90, add: {} },
   karachi: { name: 'University of Karachi', fajr: 18, isha: 18, add: { dhuhr: 1 } },
-  singapore: { name: 'Singapore, Malaysia, Indonesia', fajr: 20, isha: 18, up: true, add: { dhuhr: 1 } },
+  singapore: { name: 'Singapore, Indonesia', fajr: 20, isha: 18, up: true, add: { dhuhr: 1 } },
+  malaysia: { name: 'JAKIM, Malaysia', fajr: 18, isha: 18, up: true, add: { fajr: 1, dhuhr: 2, asr: 1, maghrib: 1, isha: 1 } },
   turkiye: { name: 'Diyanet, Türkiye', fajr: 18, isha: 17, add: { sunrise: -7, dhuhr: 5, asr: 4, maghrib: 7 } },
   dubai: { name: 'Dubai', fajr: 18.2, isha: 18.2, add: { sunrise: -3, dhuhr: 3, asr: 3, maghrib: 3 } },
   kuwait: { name: 'Kuwait', fajr: 18, isha: 17.5, add: {} },
@@ -50,7 +51,7 @@ export const METHODS = {
   tehran: { name: 'University of Tehran', fajr: 17.7, isha: 14, maghrib: 4.5, add: {} },
 };
 const OF = { SA: 'umm_al_qura', AE: 'dubai', KW: 'kuwait', QA: 'qatar', EG: 'egyptian', SD: 'egyptian', LY: 'egyptian', MA: 'morocco', TN: 'tunisia', JO: 'jordan', RU: 'russia', TR: 'turkiye',
-  PK: 'karachi', IN: 'karachi', BD: 'karachi', AF: 'karachi', IR: 'tehran', SG: 'singapore', MY: 'singapore', BN: 'singapore', ID: 'singapore', US: 'isna', CA: 'isna' };
+  PK: 'karachi', IN: 'karachi', BD: 'karachi', AF: 'karachi', IR: 'tehran', SG: 'singapore', MY: 'malaysia', BN: 'singapore', ID: 'singapore', US: 'isna', CA: 'isna' };
 const HANAFI = new Set(['PK', 'IN', 'BD', 'AF', 'TR', 'UZ', 'KZ', 'KG', 'TJ', 'TM', 'BA', 'AL', 'XK', 'MK']);
 
 /** What the app's Automatic picks in a country. */
