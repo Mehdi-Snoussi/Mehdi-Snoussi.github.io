@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy for Capatina</title>
+<meta name="description" content="Capatina is a parent&#x27;s home screen and her family&#x27;s line to it. What her family sees, what Capatina never sends, where Google keeps the line, and the key that ends it with no code.">
+<link rel="canonical" href="https://mehdi-snoussi.github.io/legal/capatina/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Carthage Studio">
+<meta property="og:url" content="https://mehdi-snoussi.github.io/legal/capatina/privacy.html">
+<meta property="og:title" content="Privacy policy for Capatina">
+<meta property="og:description" content="Capatina is a parent&#x27;s home screen and her family&#x27;s line to it. What her family sees, what Capatina never sends, where Google keeps the line, and the key that ends it with no code.">
+<meta property="og:image" content="https://mehdi-snoussi.github.io/assets/share.jpg">
+<meta name="theme-color" content="#0B6B3A">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="../../assets/apps/capatina.webp">
+<style>
+@font-face{font-family:"Sofia Sans";src:url(../fonts/SofiaSans.woff2) format("woff2");font-weight:600 700;font-style:normal;font-display:swap}
+/* What every legal page shares: how it reads. How it looks is each app's theme.css. */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:1.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--size,1.0625rem)/var(--lead,1.62) var(--body);overflow-wrap:break-word}
+img{max-width:100%;display:block}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--focus,var(--link));outline-offset:3px}
+.skip{position:absolute;left:-999rem}
+.skip:focus{left:1rem;top:1rem;z-index:9;background:var(--bg);color:var(--ink);padding:.5rem .8rem}
+.top,.head,main,.foot{max-width:var(--measure,43rem);margin-inline:auto;padding-inline:1.125rem}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem 1.25rem;flex-wrap:wrap;padding-block:1rem .9rem;font-size:.95rem}
+.top .pages{display:flex;gap:1.15rem;flex-wrap:wrap}
+.top [aria-current]{color:var(--ink);font-weight:700;text-decoration:none}
+h1,h2,h3{font-family:var(--title);line-height:1.18;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,2.8rem)}
+h2{font-size:1.42rem}
+h3{font-size:1.1rem;margin-top:1.6rem}
+p,ul,table{margin:.85rem 0 0}
+ul{padding-left:1.15rem}
+li+li{margin-top:.42rem}
+strong{font-weight:700}
+article section{margin-top:2.7rem}
+.summary{margin-top:2.2rem}
+.contents{margin-top:2.4rem}
+.contents ol{margin:.7rem 0 0;padding-left:1.5rem;columns:2 15rem;column-gap:2.5rem}
+.contents li{break-inside:avoid}
+.contents li+li{margin-top:.28rem}
+.note{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.96rem;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:.62rem .9rem .62rem 0;border-top:1px solid var(--rule);font-weight:400}
+th:last-child,td:last-child{padding-right:0}
+thead th{border-top:0;font-weight:700;padding-top:0}
+tbody th{font-weight:700}
+@media (max-width:42rem){
+  table,tbody,tr,th,td{display:block}
+  thead{position:absolute;left:-999rem}
+  tr{border-top:1px solid var(--rule);padding:.75rem 0 .8rem}
+  .summary h2+table tbody tr:first-child{border-top:0}
+  th,td{border:0;padding:0}
+  tbody th{font-size:1.02rem}
+  td{margin-top:.3rem}
+  td::before{content:attr(data-th) ": ";font-weight:700}
+}
+.foot{margin-top:3.6rem;padding-block:1.4rem 3.2rem;border-top:1px solid var(--rule);font-size:.95rem}
+.foot p{margin:0 0 .55rem}
+.foot .links{display:flex;flex-wrap:wrap;gap:.3rem 1.25rem}
+.foot .colophon{color:var(--muted);margin-top:1rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{
+  :root{--bg:#fff;--ink:#000;--muted:#333;--link:#000;--rule:#999}
+  body{background:#fff!important;color:#000;font-size:10.5pt}
+  .top,.skip,.contents,.head .deco,.switch{display:none!important}
+  .head,main,.foot{max-width:none;padding:0}
+  *{background-image:none!important;box-shadow:none!important;text-shadow:none!important}
+  .head *,.summary,.summary *{background:#fff!important;color:#000!important}
+  h2,h3{break-after:avoid}
+  tr,li{break-inside:avoid}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:8.5pt}
+}
+
+/* Capatina: lib/core/ink.dart (four colours taken from the telephone, and the white plate of whatever is
+   pressed or chosen), her home screen in lib/features/her/her_home.dart (the hour, the white line under it,
+   her keys, the red bar last), a relative's pages in lib/features/kin/kin_pages.dart (small headings in the
+   yellow of the keys, deep plates, the tab bar whose chosen tab is a white plate) and mark 1 from
+   android/app/src/main/res/drawable/ic_mark.xml, drawn in head.html with the same numbers.
+   The page is read as her screen is, from the top: the title stands where the hour stands, the white line
+   holds what has to be said first, and the red bar closes it. Her screen's rules hold: nothing grey, nothing
+   underlined, one face at 600 and 700, large words. What can be pressed is a key, so a link is drawn as one. */
+:root{--green:#0B6B3A;--deep:#06311C;--yolk:#FFD21F;--red:#D7261E;--white:#FFFFFF;
+  --bg:var(--green);--ink:var(--white);--muted:var(--white);--link:var(--deep);--rule:var(--deep);--focus:var(--white);
+  --body:"Sofia Sans","Bahnschrift","DIN Alternate","Segoe UI",sans-serif;--title:var(--body);
+  --size:1.2rem;--lead:1.42;--measure:45rem}
+body{font-weight:600}
+html{scrollbar-color:var(--yolk) var(--deep)}
+::selection{background:var(--yolk);color:var(--deep)}
+a{text-decoration:none;font-weight:700;color:var(--deep);background:var(--yolk);padding:.02em .34em .08em;border-radius:.34em;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone}
+a:hover{background:var(--white)}
+:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+.summary a:hover{background:var(--deep);color:var(--white)}
+.summary :focus-visible{outline-color:var(--deep)}
+
+/* the tab bar of a relative's phone */
+.top{background:var(--deep);box-shadow:0 0 0 100vmax var(--deep);clip-path:inset(0 -100vmax);align-items:stretch;gap:.4rem;
+  padding-block:.45rem;font-size:1.05rem}
+.top .pages{gap:.4rem}
+.top a{display:inline-flex;align-items:center;min-height:2.9rem;padding:.3rem .95rem;border-radius:.7rem;background:var(--green);color:var(--white);line-height:1.1}
+.top a:hover{background:var(--yolk);color:var(--deep)}
+.top [aria-current]{background:var(--white);color:var(--deep)}
+
+/* the top of her screen: the mark with its name, the title where the hour stands, the dates where the day stands */
+.hour{padding-top:1.7rem}
+.app{margin:0;display:flex;align-items:center;gap:.7rem;font-size:1.5rem;font-weight:700;line-height:1}
+.app svg{flex:none;display:block}
+h1,h2,h3,strong,thead th,tbody th{font-weight:700}
+h1{margin-top:1.1rem;font-size:clamp(2.7rem,12.5vw,5rem);line-height:.98;letter-spacing:-.02em}
+.dates{margin:.75rem 0 0}
+
+/* the white line */
+.summary{margin-top:1.5rem;background:var(--white);color:var(--deep);border-radius:1rem;padding:1.15rem 1.25rem 1.4rem}
+.summary h2{color:var(--deep)}
+
+h2{font-size:1.62rem;color:var(--yolk)}
+h3{font-size:1.3rem;color:var(--yolk);margin-top:1.7rem}
+article h2{display:flex;align-items:center;gap:.7rem}
+.n{flex:none;display:inline-grid;place-items:center;min-width:2.35rem;height:2.35rem;padding:0 .35rem;border-radius:.6rem;
+  background:var(--deep);color:var(--white);font:700 1.25rem/1 var(--title)}
+article section{margin-top:3rem}
+/* a label that runs into its sentence is set as the labels on a relative's pages are: in the yellow of the keys */
+article strong{color:var(--yolk)}
+
+ul{list-style:none;padding-left:0}
+article li,.summary li{position:relative;padding-left:1.35rem}
+article li::before,.summary li::before{content:"";position:absolute;left:.05rem;top:.42em;width:.62em;height:.62em;border-radius:.17em;background:var(--yolk)}
+.summary li::before{background:var(--deep)}
+
+.contents ol{padding-left:2rem}
+.contents li::marker{color:var(--yolk);font-weight:700}
+.contents a{background:none;color:var(--white);padding:0;font-weight:600}
+.contents a:hover{background:var(--white);color:var(--deep);box-shadow:0 0 0 .2em var(--white)}
+
+/* a table is a row of deep plates on a phone, and a deep head over ruled rows on a desk */
+table{font-size:1.07rem;line-height:1.36}
+th,td{padding:.62rem .8rem .68rem;border-top:2px solid var(--deep)}
+th:last-child,td:last-child{padding-right:.8rem}
+thead th{background:var(--deep);color:var(--white);padding-block:.5rem .55rem;border-top:0}
+thead th:first-child{border-radius:.75rem 0 0 .75rem}
+thead th:last-child{border-radius:0 .75rem .75rem 0}
+tbody tr:first-child th,tbody tr:first-child td{border-top:0}
+.summary th,.summary td{border-top-color:var(--yolk)}
+.note{background:var(--deep);color:var(--white);border-radius:.9rem;padding:.8rem 1rem .9rem;font-weight:700}
+
+.foot{border-top:2px solid var(--deep);font-size:1.05rem;padding-bottom:2.4rem}
+.foot .links{gap:.55rem .6rem}
+.foot::after{content:"";display:block;height:1.6rem;margin-top:1.8rem;border-radius:.6rem;background:var(--red)}
+
+@media (max-width:42rem){
+  .top{padding-inline:.5rem}
+  .top a{padding-inline:.8rem}
+  .summary{padding-inline:1rem}
+  th,td,th:last-child,td:last-child{padding:0;border:0}
+  thead th{padding:0}
+  tr{border:0;border-radius:.9rem;background:var(--deep);padding:.8rem .95rem .95rem;margin-top:.6rem}
+  tbody th{font-size:1.2rem;line-height:1.25}
+  td{margin-top:.45rem}
+  td::before{color:var(--yolk)}
+  .summary tr{background:none;border-radius:0;border-top:2px solid var(--yolk);padding:.85rem 0 .9rem;margin-top:0}
+  .summary td::before{color:var(--deep)}
+}
+@media print{
+  .top{box-shadow:none;clip-path:none}
+  a,.n,thead th,.note,tr{background:#fff!important;color:#000!important}
+  h2,h3,article strong,.contents a,.contents li::marker,td::before{color:#000!important}
+  .foot::after{display:none}
+}
+
+</style>
+</head>
+<body class="privacy">
+<a class="skip" href="#main">Skip to the text</a>
+<nav class="top" aria-label="Legal pages">
+<a href="../index.html">The studio's other apps</a>
+<span class="pages"><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="delete-data.html">Delete data</a></span>
+</nav>
+<header class="head">
+<div class="hour">
+<p class="app"><svg viewBox="34 25 40 58" width="29" height="42" aria-hidden="true" focusable="false"><rect x="34" y="25" width="18" height="18" rx="4" fill="#FFD21F"/><rect x="56" y="25" width="18" height="18" rx="4" fill="#FFD21F"/><rect x="34" y="47" width="18" height="18" rx="4" fill="#FFD21F"/><rect x="56" y="47" width="18" height="18" rx="4" fill="#FFD21F"/><rect x="34" y="70" width="40" height="13" rx="4" fill="#D7261E"/></svg><span>Capatina: Senior Launcher</span></p>
+<h1>Privacy policy</h1>
+<p class="dates">In force since 27 December 2026. Last changed 27 December 2026. Published by Carthage Studio.</p>
+</div>
+</header>
+<main id="main">
+<section class="summary" aria-labelledby="sum">
+<h2 id="sum">What her family sees, and what it never sees</h2>
+<p>Capatina is a home screen for a parent’s phone, with a line from that phone to her family’s phones. On this page “she” is the person whose phone it is, a mother, say, or a father. “A relative” is somebody she let in, on a phone of their own.</p>
+<p>No relative’s phone reads her faces, or anything else of her screen, before her own yes on her home screen. With that yes a relative sees what the table lists. That relative can also change her faces, the size of her words and whether her ringer is kept loud, and can send her photos and words. She ends it alone and with no code. She presses “What your family sees”, then “Stop sharing with my family”, and that key once more within five seconds. Every relative is out, and her line is deleted from the server, at once if the phone has a connection.</p>
+<table><thead><tr><th scope="col">What a relative sees</th><th scope="col">From when</th><th scope="col">How it ends</th></tr></thead><tbody><tr><th scope="row">The faces on her screen: every name, number and photo, hidden ones too</th><td data-th="From when">Her own yes to that relative</td><td data-th="How it ends">“Stop sharing with my family”, for everyone at once</td></tr><tr><th scope="row">The size of her words, and whether her ringer is kept loud</th><td data-th="From when">Her own yes</td><td data-th="How it ends">“Stop sharing with my family”</td></tr><tr><th scope="row">That she held Help, and the hour her phone said so</th><td data-th="From when">Her own yes, then each time she holds it</td><td data-th="How it ends">She presses “I am fine”</td></tr><tr><th scope="row">Her battery</th><td data-th="From when">Once the battery key is on</td><td data-th="How it ends">The key is switched off</td></tr><tr><th scope="row">When she last touched Capatina, and when she opened what was sent</th><td data-th="From when">Once that key is on</td><td data-th="How it ends">The key is switched off. An hour already written beside a photo or a message stays until that one goes</td></tr><tr><th scope="row">The first names of the other relatives, and the words each of them sent her</th><td data-th="From when">Her own yes</td><td data-th="How it ends">That relative leaves or is removed</td></tr></tbody></table>
+<p><strong>Her two keys.</strong> The battery and her last use are shown only while their keys are on. The keys are pressed on her phone. Before the first phone is connected the family can press them too, behind the family code, and her page of the question says how they stand before she answers.</p>
+<p><strong>What her family never sees.</strong> Where she is: Capatina asks the phone for no location. Whom she rings and who rings her. Her text messages. The photos in her gallery. The rest of her contacts. What she does in other apps. What is said on a call.</p>
+<p><strong>How a phone gets in.</strong> The family puts six numbers up on her phone, behind the family code, and from that moment her faces are on the server. A relative’s phone asks with those numbers, which work for ten minutes. The family compares two digits on both phones. After that the question stands on the white line of her home screen, and only her yes there lets that phone in. That yes needs no code. Her no ends the request.</p>
+<p><strong>The sign on her screen.</strong> For as long as somebody looks after her phone, her home screen carries the key “What your family sees”. When the white line has no other news it says who looks after the phone: one or two first names, or “Your family looks after this phone”.</p>
+<p><strong>Who else can read it.</strong> The studio, one person in Tunisia, can open a line on Google’s server. He opens one to delete it when somebody asks.</p>
+<p>Capatina shows her no advertisement. It has no account, so nobody gives it a mail address or a password. Nothing in it counts what she does, it carries no crash reporter, and it never reads the advertising ID.</p>
+<p>This page exists in English only. The app itself says in six languages what a relative will see, before anybody is let in.</p>
+</section>
+<nav class="contents" aria-labelledby="con">
+<h2 id="con">On this page</h2>
+<ol><li><a href="#s1">Who is behind Capatina</a></li><li><a href="#s2">Two phones and one line</a></li><li><a href="#s3">What Capatina keeps on her phone</a></li><li><a href="#s4">What her line holds</a></li><li><a href="#s5">Her own yes</a></li><li><a href="#s6">Her two keys</a></li><li><a href="#s7">Help</a></li><li><a href="#s8">Photos and words from a relative</a></li><li><a href="#s9">On a relative’s phone</a></li><li><a href="#s10">The look round</a></li><li><a href="#s11">Who can read a line</a></li><li><a href="#s12">How long it stays</a></li><li><a href="#s13">Adults only</a></li><li><a href="#s14">What you can ask, and the key that does it</a></li><li><a href="#s15">Google Firebase, and where it runs</a></li><li><a href="#s16">Google Play and the family’s year</a></li><li><a href="#s17">What Android lets Capatina do</a></li><li><a href="#s18">Other apps Capatina opens</a></li><li><a href="#s19">Backups made by Android</a></li><li><a href="#s20">When this page changes</a></li></ol>
+</nav>
+<article>
+<section id="s1"><h2><span class="n">1</span> Who is behind Capatina</h2>
+<p>Capatina is made and published by Carthage Studio (Mehdi Snoussi), in Tunisia. Carthage Studio is the developer name Google Play shows. “We” on this page is the studio.</p>
+<p>There is one address for everything: <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a>. The studio has no office elsewhere and has named no representative in another country.</p>
+</section>
+<section id="s2"><h2><span class="n">2</span> Two phones and one line</h2>
+<p>Capatina is one app with two sides. A phone is one or the other.</p>
+<ul><li><strong>Her phone.</strong> Capatina is the home screen: the hour, the white line, up to six faces, four keys and the red Help bar. The family sets it up on a page behind the family code, four numbers of their choosing.</li><li><strong>A relative’s phone.</strong> Capatina has four tabs there: Today, Screen, Family and Plan.</li><li><strong>Her line.</strong> What her phone keeps on a server, a computer that Google runs for the studio, so that her family’s phones can reach it. It exists only while the six numbers are up, while a phone waits for her yes, or while a relative looks after her phone.</li><li><strong>A sign-in.</strong> Capatina has no account. When a phone opens a line or asks to join one, Google gives it a random number, so that the server can tell the phones apart. This page calls that number the phone’s sign-in. Her line is filed under the sign-in of her phone, and “the id of her line” further down means that number. No screen shows it.</li></ul>
+<p>Without a line Capatina is a home screen and a phone. It sends what it knows nowhere, and it starts no call to the server.</p>
+</section>
+<section id="s3"><h2><span class="n">3</span> What Capatina keeps on her phone</h2>
+<p>Before somebody presses “Yes, show the six numbers”, Capatina sends nothing of her phone to any server. Four things it never sends at all:</p>
+<ul><li><strong>The family code.</strong> Capatina keeps a scrambled mark of the four numbers and never the numbers themselves. The mark keeps the code out of plain sight. It does not hold against somebody who has the file and tries all ten thousand.</li><li><strong>Missed calls.</strong> The four latest, each with its number and hour, so that the white line can offer to ring back.</li><li><strong>Who Help rang.</strong></li><li><strong>What the word Messages opens</strong>, the phone’s own messages or WhatsApp.</li></ul>
+<p>Android’s own backup is another matter. It can copy these four to her Google account, and <a href="#s19">section 19</a> says when.</p>
+<p><strong>Calls.</strong> When the family makes Capatina the phone app, Android hands it every call. Capatina learns the number, shows who is calling, and keeps the four latest missed calls. It holds no permission to read the phone’s call log, and it reports no call to her family.</p>
+<p><strong>Contacts.</strong> If Capatina may read her contacts, it does three things with them, all on her phone. It finds the WhatsApp video entry of a face. It fills the page of names behind the word Phone: a thousand at most, held in memory while that page is open. And it takes the photo of a contact who is chosen for a face. Of all that, only the photo leaves the phone, as the picture on that face’s key. The face’s page says so above “Choose from the contacts”.</p>
+<p><strong>Photos on the keys.</strong> To cut a photo square round a face, Capatina asks Android where the eyes are. The answer is used once, on the phone, and is not kept.</p>
+<p>Once a line is open, her phone also keeps the first names of her relatives and what they sent, words and photos, so that she can look at them with no connection. These follow the server. What a relative took back disappears from her phone at the next word from it.</p>
+</section>
+<section id="s4"><h2><span class="n">4</span> What her line holds</h2>
+<p>From “Yes, show the six numbers” on, the server holds the following. The battery and her last touch are one value each, replaced by the next, and no history of them is kept.</p>
+<h3>Her screen and her phone</h3>
+<table><thead><tr><th scope="col">What</th><th scope="col">Written when</th><th scope="col">Who can read it</th><th scope="col">Until when</th></tr></thead><tbody><tr><th scope="row">The faces: for each of six at most, a name, a phone number, how it rings and whether it is shown</th><td data-th="Written when">The six numbers go up, and at every change</td><td data-th="Who can read it">Her phone, and each relative after her own yes</td><td data-th="Until when">Her line is closed</td></tr><tr><th scope="row">The photo on a face: a square picture of 480 dots</th><td data-th="Written when">With the face</td><td data-th="Who can read it">Her phone and her relatives</td><td data-th="Until when">The face is replaced or removed, or her line is closed</td></tr><tr><th scope="row">The size of her words, and the ringer kept loud or left free</th><td data-th="Written when">With the faces</td><td data-th="Who can read it">Her phone and her relatives</td><td data-th="Until when">Her line is closed</td></tr><tr><th scope="row">Which phone last changed her screen, and when</th><td data-th="Written when">At every change</td><td data-th="Who can read it">Her phone and her relatives</td><td data-th="Until when">The next change</td></tr><tr><th scope="row">The battery: a number from 0 to 100</th><td data-th="Written when">Only while the battery key is on</td><td data-th="Who can read it">Her phone and her relatives</td><td data-th="Until when">The key is switched off. The server then holds 0</td></tr><tr><th scope="row">Her last touch on a page of Capatina: one moment</th><td data-th="Written when">Only while that key is on, every ten minutes at most</td><td data-th="Who can read it">Her phone and her relatives</td><td data-th="Until when">The key is switched off. The server then holds 1 January 2000, a day that stands for “not told”</td></tr><tr><th scope="row">How the two keys stand: on or off</th><td data-th="Written when">The six numbers go up, and at every press of a key</td><td data-th="Who can read it">Her phone and her relatives</td><td data-th="Until when">Her line is closed</td></tr><tr><th scope="row">That she held Help: the hour the mark reached the server</th><td data-th="Written when">She holds the red bar for three seconds</td><td data-th="Who can read it">Her phone and her relatives</td><td data-th="Until when">She presses “I am fine”</td></tr><tr><th scope="row">The first of the fourteen free days, and the day the year is paid until</th><td data-th="Written when">The six numbers go up; a relative buys the year</td><td data-th="Who can read it">Her phone and her relatives</td><td data-th="Until when">Her line is closed</td></tr></tbody></table>
+<h3>Her family</h3>
+<table><thead><tr><th scope="col">What</th><th scope="col">Written when</th><th scope="col">Who can read it</th><th scope="col">Until when</th></tr></thead><tbody><tr><th scope="row">The six numbers, with the id of her line</th><td data-th="Written when">“Yes, show the six numbers”</td><td data-th="Who can read it">Nobody can list them. A signed-in phone that types them within ten minutes learns the id of her line and nothing more</td><td data-th="Until when">Her phone takes them down: the page is left, ten minutes pass, the family answers, or her line is closed</td></tr><tr><th scope="row">A relative’s question: the first name typed, the six numbers typed, the hour, and the moment the two digits were compared</th><td data-th="Written when">“Ask to look after this phone”</td><td data-th="Who can read it">Her phone, and the phone that asked</td><td data-th="Until when">Her yes or her no, the family’s no, the six numbers coming down before the digits were compared, or the asking phone gives up</td></tr><tr><th scope="row">Her family: for each relative, five at most, the sign-in of that phone and a first name</th><td data-th="Written when">Her own yes</td><td data-th="Who can read it">Her phone and every relative</td><td data-th="Until when">That relative leaves or is removed</td></tr><tr><th scope="row">Words from a relative: 160 letters at most, with the sender’s first name and the hour</th><td data-th="Written when">“Send”</td><td data-th="Who can read it">Her phone and every relative</td><td data-th="Until when">Taken back, taken away, or pushed out by twelve newer ones</td></tr><tr><th scope="row">A photo from a relative</th><td data-th="Written when">“Send”</td><td data-th="Who can read it">Her phone alone. The others see that a photo was sent</td><td data-th="Until when">With its words</td></tr><tr><th scope="row">When she opened what was sent</th><td data-th="Written when">She opens it while the key for her last use is on</td><td data-th="Who can read it">Her phone and every relative</td><td data-th="Until when">With what was sent</td></tr></tbody></table>
+<p>Capatina does not encrypt the words or the pictures before they go. What protects them, and what does not, is in <a href="#s11">section 11</a>.</p>
+</section>
+<section id="s5"><h2><span class="n">5</span> Her own yes</h2>
+<p>A phone gets in by two yeses on her phone, in this order.</p>
+<ul><li><strong>The six numbers.</strong> Somebody opens the family’s page on her phone, behind the family code, and presses “Connect a relative’s phone”. The page “What your family will see” comes first, every time, because the person holding the phone may not be the one who read it before. “Yes, show the six numbers” signs her phone in, opens her line and shows six numbers that work for ten minutes.</li><li><strong>The question.</strong> On the relative’s phone: “Family: connect my own phone”, the six numbers, a first name, and “Ask to look after this phone”. That phone now reads its own question and nothing of hers.</li><li><strong>The first yes is the family’s.</strong> Behind the family code, her phone shows who asks and two digits. The relative’s phone shows the same two. Each phone makes them from the asking phone’s sign-in and the name it asked with, so a phone that asks again under another name is compared again. A yes here says that the digits match. It lets nobody in.</li><li><strong>The second yes is hers.</strong> The white line of her home screen now reads, with the relative’s first name, “Anna asks to look after this phone. Press here to answer.” It keeps that place until she answers. Her page says who asks, what that person will see and can change, how her two keys stand at that moment, and how to end it. It has three keys: “Yes”, “No”, and “Back”, which leaves the question on the white line for later.</li></ul>
+<p>Only her yes lets that phone in. The server takes it from her phone alone, and only for a question her phone has marked as compared. One answer is for one question, so a second phone that waits is asked separately.</p>
+<p>With her yes, that relative:</p>
+<ul><li>reads the first table of <a href="#s4">section 4</a>, the photos on her faces, and the words her family sent;</li><li>can change her faces, the size of her words and the ringer, from the Screen tab;</li><li>can send her photos and words;</li><li>sees the first names of the other relatives, reads the words they sent her, and sees which phone last changed her screen and when. Her page of the question does not say these three things, so this page does.</li></ul>
+<p>Her no ends the request, and the asking phone reads “The other phone said no.” If nobody else looks after her phone, her line is closed and deleted.</p>
+<p>The key “What your family sees” then stays on her home screen. The white line says who looks after the phone when it has no other news, by name while they are one or two.</p>
+</section>
+<section id="s6"><h2><span class="n">6</span> Her two keys</h2>
+<p>Her battery and her last use are hers to show. On a new phone both keys are switched off. They stay as she left them when a line is closed. Before the next six numbers, “What your family will see” then says that the two are as they were left on this phone, and shows which is on.</p>
+<p>Before any phone is connected they are pressed on “What your family will see”, behind the family code. Once a relative is in, they are pressed on her own page, “What your family sees”. In between, while a first phone waits for her yes, they can be pressed nowhere, and her page of the question says how they stand.</p>
+<p><strong>The battery.</strong> While the key is on and her line is open, her phone sends the level: at the press that switches it on, with her touches (every ten minutes at most), when Capatina comes to the front, and at once when the level falls to 15 or under and when that is over.</p>
+<p>About once an hour the phone also looks at the battery by itself, with the screen off and Capatina closed. That look reads the level and whether the phone is on its charger. It sends the level alone, in two cases only. The battery is at 15 or under, off its charger, and her family has not been told yet. Or it is above 15 again after they were told. It never sends that she used the phone. The key itself says, switched on or off, that the phone looks about once an hour by itself.</p>
+<p>Capatina sets the hourly look up only while her line is open, a relative is in and the key is on. It cancels the look when one of the three ends. The hourly look does not check those three again. If the last relative has taken her line away and her phone has not heard yet, it still wakes each hour. What it sends is then refused, because there is no line, and nothing is kept.</p>
+<p><strong>Her last use.</strong> Switched on, her phone sends the moment of her last touch on a page of Capatina, every ten minutes at most. A call that lights the screen does not count. When she opens a photo or a message, the hour is written beside it for every relative to read. Something she opened while the key was off is marked later as looked at, with no hour.</p>
+<p>Switched off, a key wipes its value on the server. The battery then reads 0, and her last touch reads 1 January 2000, a day long before Capatina. The hours already written beside what she opened are not wiped. Each stays until that photo or message goes. So the key for her last use, switched off, reads “From now on they do not see when you use the phone or open what they send”.</p>
+</section>
+<section id="s7"><h2><span class="n">7</span> Help</h2>
+<p>She holds the red bar for three seconds, and the phone rings the first face shown on her screen that has a number. Capatina tells her family nothing of who it rang.</p>
+<p>If her line is open, her phone also writes a mark onto it. No key switches this off: every relative she let in sees that she asked for help, and at what hour. They do not see where she is or why she asked. With no connection the mark waits, and her page says “Your family will see it when this phone has a connection.” The hour her family then reads is the hour the mark reached the server, which can be later than her press. When she presses “I am fine”, the mark is taken off her line.</p>
+</section>
+<section id="s8"><h2><span class="n">8</span> Photos and words from a relative</h2>
+<ul><li><strong>A photo</strong> is chosen in Android’s own picker on the relative’s phone, so Capatina is handed that one picture and no other. Capatina draws it anew before it goes, 1,280 dots on the long side at most, in a file of about 0.7 megabytes. The notes inside the original file (place, camera, date) are not carried over.</li><li><strong>Words</strong> hold 160 letters, or 80 under a photo.</li><li><strong>Who reads them.</strong> Her phone and every relative read the words, the sender’s first name and the hour. So each relative reads what the others sent her. The photo itself goes to her phone alone, and the sender’s phone keeps its own copy to show it again.</li><li><strong>How many.</strong> Her pages show the twelve newest. Her phone takes older ones off the server, each with its photo, when it next hears the full list. The server sets no number of its own, so more than twelve can stand there until her phone has a connection.</li><li><strong>Taking back.</strong> The sender presses “Take back”, then “Sure?”. The key stands beside the sender’s own among the six newest on the Today tab. She presses “Take this away”, then “Sure?”. Either way the words and the photo are deleted together. Everything a relative sent goes when that relative leaves or is removed.</li><li><strong>Reading aloud.</strong> “Read it aloud” hands the words of one message to the phone’s own voice (Android’s text to speech), in the app’s language. Which voice that is, and whether it speaks on the phone or by way of its maker’s servers, is set in the phone’s settings. Capatina cannot tell.</li></ul>
+<p>Sending photos and words is part of the family’s year. The <a href="terms.html">terms of use</a> say what stays free.</p>
+</section>
+<section id="s9"><h2><span class="n">9</span> On a relative’s phone</h2>
+<ul><li><strong>Two names are typed</strong> before asking. “Your name”, 40 letters at most, goes to the server: into the question, into her family at her yes, and onto everything that phone sends. Her phone shows it, and so do the other relatives’ phones. The second name is what the relative calls her, such as Mum. Capatina sends that one nowhere.</li><li><strong>Her number</strong> is asked once, typed or chosen from that phone’s contacts, for the key that rings her. Capatina sends it nowhere either.</li><li><strong>A face for her screen</strong> can be chosen from the relative’s own contacts, in Android’s picker. Its name and number go to her line like any face. Capatina never asks that phone for leave to read its contacts, so no contact photo comes with it.</li><li><strong>The sign-in</strong> happens when the sixth number is typed. Until then that phone has sent nothing to Firebase, the service of Google’s that keeps the lines.</li><li><strong>The notices.</strong> Under “Tell me when”, a relative can switch on three: “The battery is low”, “A day without use” and “Help is asked”. No server sends them. About once an hour that phone reads her line by itself, also with Capatina closed, and again after a restart. It writes nothing to the server. Of her line it keeps one thing, the moment she last asked for help, so that it says so once. Beside that the phone keeps the id of her line, what the relative calls her, the three switches, the words of the notices, and marks of what it has already said. On Android 13 and later, the phone asks whether Capatina may show notices when the first one is switched on.</li><li><strong>When that look stops.</strong> When all three notices are off, when the relative leaves, or when the phone learns that it was removed. After her line has refused it at two looks an hour apart, it stops by itself with one last notice. When the free days are over and no year is paid, it says so once and shows nothing more, yet it goes on reading her line each hour.</li></ul>
+</section>
+<section id="s10"><h2><span class="n">10</span> The look round</h2>
+<p>“Look round first” stands on the first page of a relative’s side. It opens all four tabs with a made-up mother, and a band at the foot says that she is made up. No word goes to Firebase and nobody is signed in. What is typed there is not saved, and the year cannot be bought. A photo tried there is written to Capatina’s own folder and deleted at “End”, or at the next start.</p>
+<p>Google Play is not asked for anything there either. The Plan tab names no price: where the price would stand, it says that this is only a look round, and “I have already paid” asks no store.</p>
+</section>
+<section id="s11"><h2><span class="n">11</span> Who can read a line</h2>
+<p><strong>Phones.</strong> Rules on the server decide which phone reads what: her own phone, and the phones her phone said yes to. Nobody can list lines. A relative’s phone can change her faces and their photos, the size and the ringer. It can send photos and words and take its own back, take its own name out of her family, and write the day the year is paid until. The last relative to leave takes her whole line away. A relative’s phone can change nothing else. How her two keys stand is hers alone to write.</p>
+<p><strong>On the way.</strong> Everything travels encrypted, over HTTPS, and the published app speaks to no server in clear. Google encrypts what it stores of a line and of a sign-in.</p>
+<p><strong>The studio.</strong> Capatina does not encrypt names, numbers, words or pictures before they go, and the rules above bind phones. They do not bind whoever runs the project on Google’s server. That is the studio: one person, in Tunisia, who can open a line in Google’s console and read it. He opens one to delete it when somebody asks, as <a href="delete-data.html">Delete your data</a> describes.</p>
+<p><strong>Her phone itself.</strong> Her yes and “Stop sharing with my family” need no code, on purpose. Whoever holds her phone unlocked can press them.</p>
+</section>
+<section id="s12"><h2><span class="n">12</span> How long it stays</h2>
+<p>No clock deletes anything on the server. There is no time after which a line goes by itself. It stays until one of these happens.</p>
+<table><thead><tr><th scope="col">What happens</th><th scope="col">What is deleted</th><th scope="col">What can be left for a while</th></tr></thead><tbody><tr><th scope="row">She presses “Stop sharing with my family” twice</th><td data-th="What is deleted">Every relative is out. Then the waiting questions, what her family sent, the photos on her faces and her line. Last, her phone’s sign-in</td><td data-th="What can be left for a while">On the server, nothing of her line once her phone has had a connection. Each relative’s phone keeps the id of her line, her number, its pictures and its sign-in until Capatina is next opened on it</td></tr><tr><th scope="row">She says no and nobody else is in. Or the family removes the last relative. Or the six numbers come down with nobody let in</th><td data-th="What is deleted">The waiting questions, what her family sent, the photos on her faces, her line, and her phone’s sign-in</td><td data-th="What can be left for a while">On the server, nothing of her line once her phone has had a connection. A relative the family removed keeps that phone’s copy until Capatina is next opened on it</td></tr><tr><th scope="row">A relative presses “Stop looking after this phone” twice</th><td data-th="What is deleted">What that phone sent, its first name in her family, and its sign-in. On that phone: whose phone it looked after, its hourly look and its pictures</td><td data-th="What can be left for a while">That phone’s sign-in at Google, if the last step fails. It opens nothing</td></tr><tr><th scope="row">The last relative leaves</th><td data-th="What is deleted">Her whole line, with what her family sent and the photos on her faces</td><td data-th="What can be left for a while">Her phone’s sign-in, the question of a phone that still waits, and six numbers that were up. Her phone clears all three when it next has a connection</td></tr><tr><th scope="row">The family removes one relative, on the family’s page</th><td data-th="What is deleted">That phone’s first name in her family, then what it sent</td><td data-th="What can be left for a while">The removed phone keeps its copy of her screen, its pictures and its sign-in until Capatina is next opened on it</td></tr></tbody></table>
+<p>Some smaller things can outlast their moment.</p>
+<ul><li><strong>With no connection</strong> when she presses “Stop sharing with my family”, her phone remembers the press, cancels its hourly look and reports nothing new. It closes her line the next time the phone is used with a connection. A change that was pressed before and was still waiting to go can go out first.</li><li><strong>Six numbers</strong> stay on the server if Capatina is stopped, or has no connection, at the moment they should come down. No phone can read them after ten minutes, and the next phone to draw the same six writes over them.</li><li><strong>A photo on a face</strong> stays until her line goes, if the call that should remove it fails.</li><li><strong>A lost phone</strong>, or one that was reset or replaced, tells the server nothing. Neither does uninstalling Capatina. Her line then stays until the last relative leaves. That phone’s sign-in stays at Google too, a random number with the day it was made and the day it was last used. No clock deletes it. We delete it by hand when somebody writes. The same holds for a phone that typed the six numbers and was put away before “Back” was pressed. If no phone can reach a line any more, write to us, as <a href="delete-data.html">Delete your data</a> describes.</li><li><strong>Google</strong> keeps what its own page says it keeps: logged internet addresses for a few weeks, and a deleted sign-in in its backups for up to 180 days.</li><li><strong>Mail</strong> you send us stays in the support mailbox until the matter is closed, or until you ask us to delete it.</li></ul>
+<p>On a phone, what Capatina keeps stays until one of the keys above deletes it, until Capatina’s data is cleared in Android’s settings, or until Capatina is uninstalled. A backup made by Android can hold a copy longer, and <a href="#s19">section 19</a> says which.</p>
+</section>
+<section id="s13"><h2><span class="n">13</span> Adults only</h2>
+<p>Capatina is made for adults: a parent and her grown-up family. It asks nobody’s age and has no page for a child. If a child’s phone has been connected to a line, write to us and we take that phone off it.</p>
+</section>
+<section id="s14"><h2><span class="n">14</span> What you can ask, and the key that does it</h2>
+<p>Most of what the law lets you ask of us, a key in Capatina already does.</p>
+<table><thead><tr><th scope="col">What you may ask</th><th scope="col">On her phone</th><th scope="col">On the phone of a relative</th></tr></thead><tbody><tr><th scope="row">To see what is kept</th><td data-th="On her phone">Her screen shows her faces. “What your family sees” shows how the two keys stand. The family’s page lists who looks after her phone</td><td data-th="On the phone of a relative">Today, Screen and Family show what that phone reads of her line</td></tr><tr><th scope="row">To correct it</th><td data-th="On her phone">The family’s page changes the faces, the size and the ringer</td><td data-th="On the phone of a relative">The Screen tab does the same from afar</td></tr><tr><th scope="row">To take a yes back</th><td data-th="On her phone">The two keys, and “Stop sharing with my family”</td><td data-th="On the phone of a relative">The three notices, and “Stop looking after this phone”</td></tr><tr><th scope="row">To delete it</th><td data-th="On her phone">“Take this away” for one photo or message. “Stop sharing with my family” for all of it</td><td data-th="On the phone of a relative">“Take back” for what was sent. “Stop looking after this phone” for all of it</td></tr></tbody></table>
+<p>For the rest, write to <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a>: a copy of what the server holds about you, an objection, a limit on what we do with it, or a line that no phone can reach. We answer within 30 days. If you write from Brazil and ask what we hold, we answer within 15. No screen shows the id of a line, so we will ask you for what lets us find the line and be sure that it is yours.</p>
+<p>The GDPR in the European Union and in the United Kingdom and Brazil’s LGPD give people these rights. We answer the same way wherever you live. For the GDPR, our grounds are:</p>
+<ul><li>her consent, given by her own yes and by the two keys, for what her family sees of her phone. She takes it back with the same keys;</li><li>a contract, with each relative for carrying what they send, and with the relative who buys the year;</li><li>a legitimate interest, hers and her family’s, in a phone that shows and rings the people she knows: for the names, numbers and photos on her faces;</li><li>a legitimate interest of ours in keeping copies of the app that are not the real one away from the lines: for App Check.</li></ul>
+<p>We sell nothing of a line, and no advertiser gets any of it. You can complain to the data protection office of your country: the ICO in Britain, the ANPD in Brazil, and in the European Union the office of the country you live in.</p>
+</section>
+<section id="s15"><h2><span class="n">15</span> Google Firebase, and where it runs</h2>
+<p class="note">This section and the four after it are the workings, for readers who want them: Google’s services, Android’s permissions and its backups.</p>
+<p>Her line is kept by Firebase, a service of Google’s, in a project that belongs to the studio. Capatina uses three parts of it.</p>
+<table><thead><tr><th scope="col">Part</th><th scope="col">What it is for</th><th scope="col">What it receives</th><th scope="col">Where Google runs it</th></tr></thead><tbody><tr><th scope="row">Sign-in with no account (Firebase Authentication)</th><td data-th="What it is for">A random number for each phone, so that the server knows which phone may read which line</td><td data-th="What it receives">Nothing about the person: Capatina has no name, mail address, phone number or password to hand over. Google’s library sends the phone’s internet address, its own version, the platform and the app’s Firebase id</td><td data-th="Where Google runs it">In the United States only</td></tr><tr><th scope="row">The database (Cloud Firestore)</th><td data-th="What it is for">Keeping her line</td><td data-th="What it receives">Everything listed in <a href="#s4">section 4</a>. Each request carries the phone’s sign-in</td><td data-th="Where Google runs it">In Europe: the project keeps it in Google’s European multi-region, eur3</td></tr><tr><th scope="row">App Check with Play Integrity</th><td data-th="What it is for">Google Play’s word that the app is the real one, on a real phone</td><td data-th="What it receives">The proof Google Play makes, and the pass it earns</td><td data-th="Where Google runs it">Wherever Google has data centres</td></tr></tbody></table>
+<p>The database’s place was chosen when the project was made. The other two places are Google’s own statements on <a href="https://firebase.google.com/support/privacy">Firebase’s page on privacy and security</a>, as it read on 26 December 2026. Her page before the six numbers says that the faces “are kept on Google’s servers in Europe”. That is the database. The sign-in carries nothing that names her, and Google runs it in the United States.</p>
+<p><strong>Outside Europe.</strong> The European Commission has decided that American companies in the EU-U.S. Data Privacy Framework protect data well enough, and Google says on the same page that it follows that framework. For Tunisia, where the studio sits and can read a line, the Commission has made no such decision.</p>
+<p><strong>App Check.</strong> It is in the app and asks Google Play for that word. The server does not yet refuse a phone that comes without it.</p>
+<p><strong>What Google’s libraries add by themselves.</strong> With each Firebase library goes what Google calls the Firebase user agent: the Android version, the phone’s name, model, brand and form, the app that installed Capatina, and which Firebase libraries it holds. Google says it links this to no user and to no device id.</p>
+<p><strong>How long Google keeps it.</strong> By the same page, the sign-in service keeps the internet addresses it logged for a few weeks, and clears the rest of a deleted sign-in from its live and backup systems within 180 days. App Check does not keep the proof it passes on, and a pass lasts seven days at most.</p>
+<p><strong>On the phone</strong>, Firebase’s library keeps the sign-in in a small settings file of its own. Capatina tells the database’s library to keep nothing of a line on a phone’s disk.</p>
+<p>Firebase’s libraries and Google Play’s bring other pieces of Google’s along: reCAPTCHA, Google sign-in, passkeys, a location library. Capatina calls none of them. It holds no location permission, and without one Android gives that library nothing. No Google Analytics library and no Crashlytics library is in the app.</p>
+</section>
+<section id="s16"><h2><span class="n">16</span> Google Play and the family’s year</h2>
+<p>The year is bought on a relative’s phone and never on hers: nothing on her phone opens the store. On the relative’s phone Capatina asks Google Play for the price, opens Google Play’s own page for the purchase, and tells Google Play that a purchase was received. Google takes the payment. Capatina never learns how it was paid.</p>
+<p>Capatina also asks Google Play what that store account has bought. It asks at the key “I have already paid”. It asks by itself too while it is open, once a day at most, as long as no year is paid or the paid day is less than a month off. If it finds a year, it writes the day onto her line with no key pressed.</p>
+<p>Of a purchase, her line gets one thing: the day the year is paid until. Every relative’s phone reads it there.</p>
+<p>Google’s billing library comes with Google’s own transport for reports to Google. No line of Capatina uses it. What that library reports about its own working is Google’s to say, under <a href="https://policies.google.com/privacy">Google’s privacy policy</a>. We found no page of Google’s that lists it, and we have not measured it.</p>
+</section>
+<section id="s17"><h2><span class="n">17</span> What Android lets Capatina do</h2>
+<p>Capatina asks for eight permissions.</p>
+<table><thead><tr><th scope="col">Permission</th><th scope="col">On which phone</th><th scope="col">What for</th></tr></thead><tbody><tr><th scope="row">Ring a number at one press (CALL_PHONE)</th><td data-th="On which phone">Hers. Asked on the family’s page, with “Allow calls with one press on a face”</td><td data-th="What for">A face, the white line, the keypad and Help ring at one press. Without it the phone’s dialler opens with the number typed in</td></tr><tr><th scope="row">Read the contacts (READ_CONTACTS)</th><td data-th="On which phone">Hers. Asked when WhatsApp video is chosen for a face</td><td data-th="What for">The three uses under <a href="#s3">section 3</a></td></tr><tr><th scope="row">Keep the phone awake for a moment (WAKE_LOCK)</th><td data-th="On which phone">Hers, and the hourly look on both</td><td data-th="What for">The screen goes dark at her ear during a call</td></tr><tr><th scope="row">Use the internet, and know whether there is a connection (INTERNET, ACCESS_NETWORK_STATE)</th><td data-th="On which phone">Both</td><td data-th="What for">Her line, and Google Play’s shop on a relative’s phone</td></tr><tr><th scope="row">Show notices (POST_NOTIFICATIONS)</th><td data-th="On which phone">A relative’s. Asked when a notice is first switched on</td><td data-th="What for">The three notices</td></tr><tr><th scope="row">Start again after a restart (RECEIVE_BOOT_COMPLETED)</th><td data-th="On which phone">Both</td><td data-th="What for">The hourly look</td></tr><tr><th scope="row">Google Play billing (BILLING)</th><td data-th="On which phone">A relative’s</td><td data-th="What for">The family’s year</td></tr></tbody></table>
+<p>Once Capatina is the phone app, the phone can give it the contacts without asking. The face’s page says so before the choice is made.</p>
+<p>From the family’s page the family can also give Capatina two roles on her phone: the home app and the phone app. Three things need no permission. The contact picker and the photo picker hand over the one contact or the one picture that was chosen, and Android tells any app the battery level.</p>
+<p><strong>What Capatina holds no permission for.</strong> Location. The call log. Text messages: the word Messages opens the phone’s own messages app, or WhatsApp if the family chose so. The microphone: the sound of a call is Android’s. The camera: the word Camera opens the phone’s camera app and gets nothing back. Her photos and her files. The list of her other apps: Capatina may only see whether WhatsApp, the phone’s voice and Google Play’s shop are there. The advertising ID.</p>
+</section>
+<section id="s18"><h2><span class="n">18</span> Other apps Capatina opens</h2>
+<p>WhatsApp, for a video call to a face or for the word Messages. The phone’s dialler, its messages, its gallery and its camera. Android’s settings. A browser or a mail app, for five addresses: this page, the terms of use, the page <a href="delete-data.html">Delete your data</a> from the key “How to delete data”, Google Play’s page of the year, and a mail to us from the key “Report a photo or a message”. What happens inside each of them is under that app’s own policy.</p>
+</section>
+<section id="s19"><h2><span class="n">19</span> Backups made by Android</h2>
+<p>Capatina lets Android back its settings up. That is Android’s service to the owner of each phone, kept under that person’s Google account. No copy comes to us.</p>
+<table><thead><tr><th scope="col">Path</th><th scope="col">What goes</th><th scope="col">On what condition</th></tr></thead><tbody><tr><th scope="row">Google’s cloud backup, Android 12 and later</th><td data-th="What goes">Capatina’s settings folder</td><td data-th="On what condition">Only on a phone that can encrypt the backup</td></tr><tr><th scope="row">A move from an old phone to a new one, Android 12 and later</th><td data-th="What goes">The settings folder and the folder of pictures</td><td data-th="On what condition">None is set</td></tr><tr><th scope="row">A backup on Android 10 and 11</th><td data-th="What goes">The settings folder</td><td data-th="On what condition">Only when the backup is encrypted on the phone</td></tr></tbody></table>
+<p>On her phone the settings folder holds her faces with their names and numbers, the size and the ringer, what the word Messages opens, the scrambled mark of the family code (a salted SHA-256 hash, with its salt beside it), up to four missed calls with their numbers, whether she asked for help and who it rang, her family’s messages with sender, words and hour, which of them she opened, her relatives’ sign-ins and first names, a question that waits, how her two keys stand, and the first free day.</p>
+<p>On a relative’s phone it holds the id of her line, what that relative calls her, the relative’s first name, her number, the notice switches, a question that waits, the words of the notices, and the marks of what it has already said, the moment she last asked for help among them.</p>
+<p>The settings files of Google’s libraries go with it, the one that holds the Firebase sign-in among them. A phone set up from such a backup can come up with the old phone’s sign-in. To the server it is then the same phone. It reads what the old one read, with no new six numbers and no new yes.</p>
+<p>Pictures never go to the cloud backup. Capatina’s other files and its databases go to no backup at all. Android’s own settings switch the backup off.</p>
+</section>
+<section id="s20"><h2><span class="n">20</span> When this page changes</h2>
+<p>When a new version of Capatina does something else with data, this page changes with it, and so does the date at its top. A change that matters is named in the app’s notes on Google Play as well.</p>
+</section>
+</article>
+</main>
+<footer class="foot">
+<p>Capatina is published by Carthage Studio (Mehdi Snoussi), Tunisia. Write to <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a>.</p>
+<p class="links"><a href="terms.html">Terms of use</a><a href="delete-data.html">Delete your data</a><a href="../index.html">The studio's other apps</a></p>
+<p class="colophon">Set in Sofia Sans at the two weights the app uses, in its four colours taken from the telephone: the green of the call key, the yellow of the keys, the red of the Help bar, and one deep ink on yellow and on white. The row of pages at the top is the tab bar from the phone of a relative, the white box is the white line of the home screen, and the mark is that home screen made small. As in the app, nothing is grey and nothing is underlined.</p>
+</footer>
+
+</body>
+</html>

@@ -21,6 +21,7 @@ Marcellus: Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (as
 Poppins: Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
 Reem Kufi: Copyright 2015-2022 The Reem Kufi Project Authors (https://github.com/aliftype/reem-kufi).
 Saira: Copyright 2020 The Saira Project Authors (https://github.com/Omnibus-Type/Saira)
+Sofia Sans: Copyright 2019 The Sofia Sans Project Authors (https://github.com/lettersoup/Sofia-Sans)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

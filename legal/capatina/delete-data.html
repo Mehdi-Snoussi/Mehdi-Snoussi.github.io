@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capatina: delete your data</title>
+<meta name="description" content="How to delete what Capatina keeps on its server: one key on her phone, one key on a relative&#x27;s phone, and an address for whoever has no key left.">
+<link rel="canonical" href="https://mehdi-snoussi.github.io/legal/capatina/delete-data.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Carthage Studio">
+<meta property="og:url" content="https://mehdi-snoussi.github.io/legal/capatina/delete-data.html">
+<meta property="og:title" content="Capatina: delete your data">
+<meta property="og:description" content="How to delete what Capatina keeps on its server: one key on her phone, one key on a relative&#x27;s phone, and an address for whoever has no key left.">
+<meta property="og:image" content="https://mehdi-snoussi.github.io/assets/share.jpg">
+<meta name="theme-color" content="#0B6B3A">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="../../assets/apps/capatina.webp">
+<style>
+@font-face{font-family:"Sofia Sans";src:url(../fonts/SofiaSans.woff2) format("woff2");font-weight:600 700;font-style:normal;font-display:swap}
+/* What every legal page shares: how it reads. How it looks is each app's theme.css. */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:1.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--size,1.0625rem)/var(--lead,1.62) var(--body);overflow-wrap:break-word}
+img{max-width:100%;display:block}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--focus,var(--link));outline-offset:3px}
+.skip{position:absolute;left:-999rem}
+.skip:focus{left:1rem;top:1rem;z-index:9;background:var(--bg);color:var(--ink);padding:.5rem .8rem}
+.top,.head,main,.foot{max-width:var(--measure,43rem);margin-inline:auto;padding-inline:1.125rem}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem 1.25rem;flex-wrap:wrap;padding-block:1rem .9rem;font-size:.95rem}
+.top .pages{display:flex;gap:1.15rem;flex-wrap:wrap}
+.top [aria-current]{color:var(--ink);font-weight:700;text-decoration:none}
+h1,h2,h3{font-family:var(--title);line-height:1.18;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,2.8rem)}
+h2{font-size:1.42rem}
+h3{font-size:1.1rem;margin-top:1.6rem}
+p,ul,table{margin:.85rem 0 0}
+ul{padding-left:1.15rem}
+li+li{margin-top:.42rem}
+strong{font-weight:700}
+article section{margin-top:2.7rem}
+.summary{margin-top:2.2rem}
+.contents{margin-top:2.4rem}
+.contents ol{margin:.7rem 0 0;padding-left:1.5rem;columns:2 15rem;column-gap:2.5rem}
+.contents li{break-inside:avoid}
+.contents li+li{margin-top:.28rem}
+.note{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.96rem;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:.62rem .9rem .62rem 0;border-top:1px solid var(--rule);font-weight:400}
+th:last-child,td:last-child{padding-right:0}
+thead th{border-top:0;font-weight:700;padding-top:0}
+tbody th{font-weight:700}
+@media (max-width:42rem){
+  table,tbody,tr,th,td{display:block}
+  thead{position:absolute;left:-999rem}
+  tr{border-top:1px solid var(--rule);padding:.75rem 0 .8rem}
+  .summary h2+table tbody tr:first-child{border-top:0}
+  th,td{border:0;padding:0}
+  tbody th{font-size:1.02rem}
+  td{margin-top:.3rem}
+  td::before{content:attr(data-th) ": ";font-weight:700}
+}
+.foot{margin-top:3.6rem;padding-block:1.4rem 3.2rem;border-top:1px solid var(--rule);font-size:.95rem}
+.foot p{margin:0 0 .55rem}
+.foot .links{display:flex;flex-wrap:wrap;gap:.3rem 1.25rem}
+.foot .colophon{color:var(--muted);margin-top:1rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{
+  :root{--bg:#fff;--ink:#000;--muted:#333;--link:#000;--rule:#999}
+  body{background:#fff!important;color:#000;font-size:10.5pt}
+  .top,.skip,.contents,.head .deco,.switch{display:none!important}
+  .head,main,.foot{max-width:none;padding:0}
+  *{background-image:none!important;box-shadow:none!important;text-shadow:none!important}
+  .head *,.summary,.summary *{background:#fff!important;color:#000!important}
+  h2,h3{break-after:avoid}
+  tr,li{break-inside:avoid}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:8.5pt}
+}
+
+/* Capatina: lib/core/ink.dart (four colours taken from the telephone, and the white plate of whatever is
+   pressed or chosen), her home screen in lib/features/her/her_home.dart (the hour, the white line under it,
+   her keys, the red bar last), a relative's pages in lib/features/kin/kin_pages.dart (small headings in the
+   yellow of the keys, deep plates, the tab bar whose chosen tab is a white plate) and mark 1 from
+   android/app/src/main/res/drawable/ic_mark.xml, drawn in head.html with the same numbers.
+   The page is read as her screen is, from the top: the title stands where the hour stands, the white line
+   holds what has to be said first, and the red bar closes it. Her screen's rules hold: nothing grey, nothing
+   underlined, one face at 600 and 700, large words. What can be pressed is a key, so a link is drawn as one. */
+:root{--green:#0B6B3A;--deep:#06311C;--yolk:#FFD21F;--red:#D7261E;--white:#FFFFFF;
+  --bg:var(--green);--ink:var(--white);--muted:var(--white);--link:var(--deep);--rule:var(--deep);--focus:var(--white);
+  --body:"Sofia Sans","Bahnschrift","DIN Alternate","Segoe UI",sans-serif;--title:var(--body);
+  --size:1.2rem;--lead:1.42;--measure:45rem}
+body{font-weight:600}
+html{scrollbar-color:var(--yolk) var(--deep)}
+::selection{background:var(--yolk);color:var(--deep)}
+a{text-decoration:none;font-weight:700;color:var(--deep);background:var(--yolk);padding:.02em .34em .08em;border-radius:.34em;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone}
+a:hover{background:var(--white)}
+:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+.summary a:hover{background:var(--deep);color:var(--white)}
+.summary :focus-visible{outline-color:var(--deep)}
+
+/* the tab bar of a relative's phone */
+.top{background:var(--deep);box-shadow:0 0 0 100vmax var(--deep);clip-path:inset(0 -100vmax);align-items:stretch;gap:.4rem;
+  padding-block:.45rem;font-size:1.05rem}
+.top .pages{gap:.4rem}
+.top a{display:inline-flex;align-items:center;min-height:2.9rem;padding:.3rem .95rem;border-radius:.7rem;background:var(--green);color:var(--white);line-height:1.1}
+.top a:hover{background:var(--yolk);color:var(--deep)}
+.top [aria-current]{background:var(--white);color:var(--deep)}
+
+/* the top of her screen: the mark with its name, the title where the hour stands, the dates where the day stands */
+.hour{padding-top:1.7rem}
+.app{margin:0;display:flex;align-items:center;gap:.7rem;font-size:1.5rem;font-weight:700;line-height:1}
+.app svg{flex:none;display:block}
+h1,h2,h3,strong,thead th,tbody th{font-weight:700}
+h1{margin-top:1.1rem;font-size:clamp(2.7rem,12.5vw,5rem);line-height:.98;letter-spacing:-.02em}
+.dates{margin:.75rem 0 0}
+
+/* the white line */
+.summary{margin-top:1.5rem;background:var(--white);color:var(--deep);border-radius:1rem;padding:1.15rem 1.25rem 1.4rem}
+.summary h2{color:var(--deep)}
+
+h2{font-size:1.62rem;color:var(--yolk)}
+h3{font-size:1.3rem;color:var(--yolk);margin-top:1.7rem}
+article h2{display:flex;align-items:center;gap:.7rem}
+.n{flex:none;display:inline-grid;place-items:center;min-width:2.35rem;height:2.35rem;padding:0 .35rem;border-radius:.6rem;
+  background:var(--deep);color:var(--white);font:700 1.25rem/1 var(--title)}
+article section{margin-top:3rem}
+/* a label that runs into its sentence is set as the labels on a relative's pages are: in the yellow of the keys */
+article strong{color:var(--yolk)}
+
+ul{list-style:none;padding-left:0}
+article li,.summary li{position:relative;padding-left:1.35rem}
+article li::before,.summary li::before{content:"";position:absolute;left:.05rem;top:.42em;width:.62em;height:.62em;border-radius:.17em;background:var(--yolk)}
+.summary li::before{background:var(--deep)}
+
+.contents ol{padding-left:2rem}
+.contents li::marker{color:var(--yolk);font-weight:700}
+.contents a{background:none;color:var(--white);padding:0;font-weight:600}
+.contents a:hover{background:var(--white);color:var(--deep);box-shadow:0 0 0 .2em var(--white)}
+
+/* a table is a row of deep plates on a phone, and a deep head over ruled rows on a desk */
+table{font-size:1.07rem;line-height:1.36}
+th,td{padding:.62rem .8rem .68rem;border-top:2px solid var(--deep)}
+th:last-child,td:last-child{padding-right:.8rem}
+thead th{background:var(--deep);color:var(--white);padding-block:.5rem .55rem;border-top:0}
+thead th:first-child{border-radius:.75rem 0 0 .75rem}
+thead th:last-child{border-radius:0 .75rem .75rem 0}
+tbody tr:first-child th,tbody tr:first-child td{border-top:0}
+.summary th,.summary td{border-top-color:var(--yolk)}
+.note{background:var(--deep);color:var(--white);border-radius:.9rem;padding:.8rem 1rem .9rem;font-weight:700}
+
+.foot{border-top:2px solid var(--deep);font-size:1.05rem;padding-bottom:2.4rem}
+.foot .links{gap:.55rem .6rem}
+.foot::after{content:"";display:block;height:1.6rem;margin-top:1.8rem;border-radius:.6rem;background:var(--red)}
+
+@media (max-width:42rem){
+  .top{padding-inline:.5rem}
+  .top a{padding-inline:.8rem}
+  .summary{padding-inline:1rem}
+  th,td,th:last-child,td:last-child{padding:0;border:0}
+  thead th{padding:0}
+  tr{border:0;border-radius:.9rem;background:var(--deep);padding:.8rem .95rem .95rem;margin-top:.6rem}
+  tbody th{font-size:1.2rem;line-height:1.25}
+  td{margin-top:.45rem}
+  td::before{color:var(--yolk)}
+  .summary tr{background:none;border-radius:0;border-top:2px solid var(--yolk);padding:.85rem 0 .9rem;margin-top:0}
+  .summary td::before{color:var(--deep)}
+}
+@media print{
+  .top{box-shadow:none;clip-path:none}
+  a,.n,thead th,.note,tr{background:#fff!important;color:#000!important}
+  h2,h3,article strong,.contents a,.contents li::marker,td::before{color:#000!important}
+  .foot::after{display:none}
+}
+
+</style>
+</head>
+<body class="delete-data">
+<a class="skip" href="#main">Skip to the text</a>
+<nav class="top" aria-label="Legal pages">
+<a href="../index.html">The studio's other apps</a>
+<span class="pages"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-data.html" aria-current="page">Delete data</a></span>
+</nav>
+<header class="head">
+<div class="hour">
+<p class="app"><svg viewBox="34 25 40 58" width="29" height="42" aria-hidden="true" focusable="false"><rect x="34" y="25" width="18" height="18" rx="4" fill="#FFD21F"/><rect x="56" y="25" width="18" height="18" rx="4" fill="#FFD21F"/><rect x="34" y="47" width="18" height="18" rx="4" fill="#FFD21F"/><rect x="56" y="47" width="18" height="18" rx="4" fill="#FFD21F"/><rect x="34" y="70" width="40" height="13" rx="4" fill="#D7261E"/></svg><span>Capatina: Senior Launcher</span></p>
+<h1>Delete your data</h1>
+<p class="dates">Last changed 27 December 2026. Published by Carthage Studio.</p>
+</div>
+</header>
+<main id="main">
+<section class="summary" aria-labelledby="sum">
+<h2 id="sum">A key on each phone, and an address</h2>
+<p>Capatina has no account. Nobody gives it a mail address or a password. When a phone opens a line or asks to join one, Google gives it a random number, so that the server can tell the phones apart. This page calls that number the phone’s sign-in.</p>
+<p>What Capatina keeps on a server is her line: the faces on her screen, who looks after her phone, and what they sent her. This page says how to delete it.</p>
+<ul><li>On her phone: “What your family sees”, then “Stop sharing with my family”, pressed twice. No code is asked.</li><li>On a relative’s phone: the Family tab, then “Stop looking after this phone”, pressed twice.</li><li>Anybody who cannot use a key writes to us: a relative who uninstalled first, somebody whose name is on a face, or a family whose phones are gone. We answer within 30 days, and what has to go is deleted by hand within them.</li><li>Uninstalling Capatina deletes nothing on the server. Press the key first.</li></ul>
+<p>This page exists in English only.</p>
+</section>
+<nav class="contents" aria-labelledby="con">
+<h2 id="con">On this page</h2>
+<ol><li><a href="#s1">On her phone</a></li><li><a href="#s2">On a relative’s phone</a></li><li><a href="#s3">What goes, and what stays on a phone</a></li><li><a href="#s4">Whoever has no key</a></li><li><a href="#s5">How long it takes</a></li></ol>
+</nav>
+<article>
+<section id="s1"><h2><span class="n">1</span> On her phone</h2>
+<p>On the home screen, press “What your family sees”. At the foot of that page, press “Stop sharing with my family”. The key turns red and reads “Press again to stop it for everyone”. Press it again within five seconds.</p>
+<p>No code is asked. Every relative is out at once. Her phone then takes off the server the questions of phones that were waiting, what her family sent with its photos, the photos on her faces and her line. Last, it deletes its own sign-in. Each relative’s phone clears its own copy and deletes its sign-in when Capatina is next opened on it.</p>
+<p>The key “What your family sees” is on her home screen for as long as somebody looks after her phone. The same deletion happens by itself when she says no to a phone and nobody else is in, when the family removes the last relative on the family’s page, and when the six numbers come down with nobody let in.</p>
+<p>With no connection, her phone remembers the press. It reports nothing new from then on, and it closes her line the next time the phone is used with a connection. A change that was pressed earlier and was still waiting to go can go out first.</p>
+</section>
+<section id="s2"><h2><span class="n">2</span> On a relative’s phone</h2>
+<p>Open the Family tab and press “Stop looking after this phone”. The key turns red and reads “Press again to stop”. Press it again within five seconds.</p>
+<p>This needs a connection. Without one the page says that it did not work, and the key is pressed again later.</p>
+<p>What that phone sent is taken off the server, its first name is taken out of her family, and its sign-in is deleted. The phone forgets whose phone it looked after, stops its hourly look and deletes its pictures.</p>
+<p>The last relative to leave takes her whole line along: what her family sent, the photos on her faces and the line itself. So when her own phone is lost, her line is deleted once every relative has left.</p>
+<p>The family can also remove a relative, on the family’s page of her phone. The removed phone learns it when Capatina is next opened there, and clears its copy then. That is also the way for a relative who uninstalled before pressing the key: the family removes that phone, and what it sent goes with its first name.</p>
+<p>To delete one thing only, press “Take back” beside what you sent on the Today tab, then “Sure?”. The tab lists the six newest things her family sent. Something older of yours has no key there. It goes when twelve newer ones have pushed it out, when she takes it away, or when you stop looking after her phone.</p>
+</section>
+<section id="s3"><h2><span class="n">3</span> What goes, and what stays on a phone</h2>
+<table><thead><tr><th scope="col">What is done</th><th scope="col">Goes from the server</th><th scope="col">Stays on that phone</th></tr></thead><tbody><tr><th scope="row">“Stop sharing with my family”, on her phone</th><td data-th="Goes from the server">Her line, with all it held: the faces as the server had them, her family’s first names, what they sent, how her two keys stood, her battery and her last touch, the day the year is paid until. Then her phone’s sign-in</td><td data-th="Stays on that phone">Her own screen as it was: her faces with their numbers and photos, the size of her words, the ringer, what the word Messages opens, the family code, her missed calls, how her two keys stand and the first free day. What her family sent, and their first names, go from her phone too</td></tr><tr><th scope="row">“Stop looking after this phone”, on a relative’s phone</th><td data-th="Goes from the server">What that phone sent, its first name in her family, its sign-in</td><td data-th="Stays on that phone">Capatina, as it was before the six numbers. Nothing of her</td></tr><tr><th scope="row">Uninstalling Capatina, or clearing its data in Android’s settings</th><td data-th="Goes from the server">Nothing</td><td data-th="Stays on that phone">Nothing of Capatina. A backup made by Android can still hold a copy: the <a href="privacy.html">privacy policy</a> says which</td></tr></tbody></table>
+<p class="note">Uninstalling tells the server nothing. Press the key first, then uninstall.</p>
+<p>Her two keys stay as she left them. A battery key left on shows the battery to the next relative she lets in. Before the next six numbers, the page “What your family will see” says that the two are as they were left, and shows which is on.</p>
+<p>A few things can be left for a while.</p>
+<ul><li><strong>On a relative’s phone, after her stop:</strong> the id of her line, her number, what that relative calls her, the pictures of her faces and that phone’s own photos. They go when Capatina is next opened there, and its sign-in at Google goes with them. On a phone where Capatina is never opened again they stay until it is uninstalled, and the sign-in stays at Google. We delete it by hand when somebody writes.</li><li><strong>When the last relative leaves while her phone is off or gone:</strong> her phone’s sign-in at Google, the question of a phone that was still waiting, and six numbers that were up. Her phone clears them when it next has a connection. If it never will, write to us.</li><li><strong>Google</strong> keeps the internet addresses its sign-in service logged for a few weeks, and clears a deleted sign-in from its backups within 180 days.</li><li><strong>The year</strong>, if one was bought, is Google Play’s. Deleting a line does not cancel it: cancel it in Google Play.</li></ul>
+</section>
+<section id="s4"><h2><span class="n">4</span> Whoever has no key</h2>
+<p>Her phone is lost or was reset, and the relatives’ phones are gone as well. Or Capatina was uninstalled everywhere before a key was pressed. Her line is then still on the server, and no key is left to delete it. A relative who uninstalled first has no key either, and neither has somebody whose name and number stand on a face of her screen.</p>
+<p>Write to <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a> with the subject “Delete a Capatina line”. No screen shows the id of a line. So tell us what is in the line: the first names of the relatives, the names on her faces, and about when it was opened. We may ask a question back, to be sure that the line is the one you mean and that the request is yours to make. Then we delete by hand what has to go, with the sign-ins that belonged to it, and write back once it is gone.</p>
+</section>
+<section id="s5"><h2><span class="n">5</span> How long it takes</h2>
+<p>A key in the app works at once when the phone has a connection. A request by mail is done within 30 days.</p>
+<p>Everything Capatina keeps, and for how long, is in the <a href="privacy.html">privacy policy</a>.</p>
+</section>
+</article>
+</main>
+<footer class="foot">
+<p>Capatina is published by Carthage Studio (Mehdi Snoussi), Tunisia. Write to <a href="mailto:apps.contact.supports@gmail.com">apps.contact.supports@gmail.com</a>.</p>
+<p class="links"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="../index.html">The studio's other apps</a></p>
+<p class="colophon">Set in Sofia Sans at the two weights the app uses, in its four colours taken from the telephone: the green of the call key, the yellow of the keys, the red of the Help bar, and one deep ink on yellow and on white. The row of pages at the top is the tab bar from the phone of a relative, the white box is the white line of the home screen, and the mark is that home screen made small. As in the app, nothing is grey and nothing is underlined.</p>
+</footer>
+
+</body>
+</html>
